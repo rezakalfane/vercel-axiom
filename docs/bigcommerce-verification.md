@@ -106,20 +106,20 @@ Ten sequential requests were executed against `$BC_GRAPHQL_URL` querying `site.p
 | 9 | 200 | `0.390988s` | `0.393987s` |
 | 10 | 200 | `0.313449s` | `0.316782s` |
 
-- **TTFB range:** `293 ms` min / `317 ms` median / `391 ms` max.
-- **Total time range:** `294 ms` min / `343 ms` median / `394 ms` max.
-- **Takeaway:** ~300–394 ms per direct GraphQL round-trip reinforces the value of caching stable product content with Next.js Cache Components while keeping dynamic price/inventory reads targeted and bounded.
+- **TTFB statistics (n = 10):** `293 ms` min / `317 ms` median / `332 ms` mean / `391 ms` max.
+- **Total time statistics (n = 10):** `294 ms` min / `343 ms` median / `342 ms` mean / `394 ms` max.
+- **Takeaway:** ~294–394 ms per direct GraphQL round-trip reinforces the value of caching stable product content with Next.js Cache Components while keeping dynamic price/inventory reads targeted and bounded.
 
 ---
 
 ## 7. Separately Tracked Open Items (Non-Blocking for Checkpoint 2)
 
-The following items were observed during verification and are tracked separately from application foundation work:
+Detailed affected product IDs, SKUs, distributions, normalization rules, and provenance findings are documented in `docs/catalog-quality.md`. Key open items tracked separately from application foundation work:
 
-1. **Catalog quality & custom-field cleanup:** Observed noisy or inconsistent values in Storefront GraphQL responses (e.g., `Measurement range` containing `"Yes"`/`"No"`, `Connectivity` containing `"English"`/`"Soft Touch Keypad"`, duplicate `"Conductivity / TDS / TDS"`, missing space in `"AXIOM P-SeriesStandard Laboratory or Rugged Field"`, HTML `<br />` inside `Accuracy`).
-2. **Content provenance:** Ongoing review to ensure all demonstration product copy and media are clearly identified synthetic or permitted demo content.
-3. **Complete visibility reconciliation:** Full accounting of the 18-product difference between the 120-record catalog export and the 102 products visible in Storefront GraphQL.
-4. **Multi-valued custom-field normalization:** Multi-valued attributes (such as `"pH, Conductivity"` or `"Groundwater, Influent for Wastewater, Municipal Water"`) are stored as comma-delimited strings, causing `ProductAttributeSearchFilter` to treat each combination as a distinct facet value rather than atomic values.
+1. **Catalog quality & custom-field cleanup:** Semantically invalid values (`Measurement range` with `Yes`/`No`, copied operating temperatures, mismatched units; `Connectivity` with keypad/language values; HTML tags in 39 custom-field entries across 33 products; typos/duplicates).
+2. **Content provenance:** All 120 export records (`303` image URLs) reference `cdn.hach.com`, and third-party product/trademark strings appear in names, descriptions, and custom fields; requires remediation before public sharing.
+3. **Complete visibility reconciliation:** Full Storefront GraphQL verification of the 18-product difference between the 120-record catalog export (which contains exactly 18 zero-inventory products: 6 product-tracked + 12 variant-tracked) and the 102 products visible in Storefront GraphQL.
+4. **Multi-valued custom-field normalization:** Multi-valued attributes (`Measurement parameter` 50/120, `Application` 100/120, `Environment` 51/120) use composite strings; requires the isolated single-product indexing experiment in `docs/catalog-quality.md` before any batch normalization.
 
 ---
 
