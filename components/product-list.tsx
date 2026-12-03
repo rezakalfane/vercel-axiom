@@ -26,7 +26,7 @@ export default async function ProductList({
 
   const after =
     typeof params.after === "string" &&
-    params.after.length <= 2048
+      params.after.length <= 2048
       ? params.after || undefined
       : undefined;
 
@@ -101,21 +101,21 @@ export default async function ProductList({
             aria-label="Product pagination"
           >
             {after && (
-              <a href={createPageUrl(params)}>
+              <Link href={createPageUrl(params)}>
                 First page
-              </a>
+              </Link>
             )}
 
             {result.pageInfo.hasNextPage &&
               result.pageInfo.endCursor && (
-                <a
+                <Link
                   href={createPageUrl(
                     params,
                     result.pageInfo.endCursor
                   )}
                 >
                   Next page →
-                </a>
+                </Link>
               )}
           </nav>
         </div>

@@ -1,4 +1,5 @@
 import type { Product } from "@/lib/products";
+import Link from "next/link";
 
 export default function ProductCard({
   product,
@@ -21,25 +22,28 @@ export default function ProductCard({
 
   const formattedPrice = price
     ? new Intl.NumberFormat("en-IE", {
-        style: "currency",
-        currency: price.currencyCode,
-      }).format(price.value)
+      style: "currency",
+      currency: price.currencyCode,
+    }).format(price.value)
     : "Price unavailable";
 
   return (
     <article className="product-card">
       <div className="product-image">
         {product.defaultImage ? (
-
-          // BigCommerce already provides resized CDN images.
-          // eslint-disable-next-line @next/next/no-img-element
-          <img
-            src={product.defaultImage.url}
-            alt={product.defaultImage.altText || product.name}
-            width={640}
-            height={480}
-            loading="lazy"
-          />
+          <Link
+            href={`/products/${product.entityId}`}
+            aria-label={`View ${product.name}`}
+          >
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={product.defaultImage.url}
+              alt={product.defaultImage.altText || product.name}
+              width={640}
+              height={480}
+              loading="lazy"
+            />
+          </Link>
         ) : (
           <span>No image available</span>
         )}
@@ -48,7 +52,11 @@ export default function ProductCard({
       <div className="product-info">
         <p className="product-sku">{product.sku}</p>
 
-        <h3>{product.name}</h3>
+        <h3>
+          <Link href={`/products/${product.entityId}`}>
+            {product.name}
+          </Link>
+        </h3>
 
         <strong className="product-price">
           {formattedPrice}

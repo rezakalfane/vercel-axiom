@@ -16,6 +16,8 @@ export async function bcQuery<T>(
     throw new Error("Missing BigCommerce configuration");
   }
 
+  const startedAt = performance.now();
+  
   const response = await fetch(url, {
     method: "POST",
     headers: {
@@ -32,6 +34,12 @@ export async function bcQuery<T>(
   }
 
   const result: GraphQLResponse<T> = await response.json();
+
+  console.info(
+    `[BigCommerce] ${Math.round(
+      performance.now() - startedAt
+    )}ms`
+  );
 
   if (result.errors?.length || result.data == null) {
     throw new Error("BigCommerce GraphQL request failed");
