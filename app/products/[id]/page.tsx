@@ -4,7 +4,8 @@ import { connection } from "next/server";
 import { notFound } from "next/navigation";
 
 import {
-  getProduct,
+  getProductContent,
+  getProductCommercialData,
   type ProductDetail,
 } from "@/lib/products";
 
@@ -40,7 +41,19 @@ async function ProductContent({
   let product: ProductDetail | null;
 
   try {
-    product = await getProduct(productId);
+    const [content, commercial] = await Promise.all([
+      getProductContent(productId),
+      getProductCommercialData(productId),
+    ]);
+
+    if (content === null || commercial === null) {
+      product = null;
+    } else {
+      product = {
+        ...content,
+        ...commercial,
+      };
+    }
   } catch (error) {
     console.error("Product retrieval failed:", error);
 

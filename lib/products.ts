@@ -1,5 +1,6 @@
 import "server-only";
 import { bcQuery } from "./bigcommerce";
+import { cacheLife, cacheTag } from "next/cache";
 
 export type Money = {
   value: number;
@@ -333,6 +334,25 @@ export type ProductDetail = Product & {
   };
 };
 
+export type ProductContent = Pick<
+  ProductDetail,
+  | "entityId"
+  | "name"
+  | "sku"
+  | "description"
+  | "defaultImage"
+  | "images"
+  | "customFields"
+>;
+
+export type ProductCommercialData = Pick<
+  ProductDetail,
+  | "entityId"
+  | "prices"
+  | "inventory"
+  | "variants"
+>;
+
 
 type ProductDetailResponse = {
   site: {
@@ -422,6 +442,148 @@ export async function getProduct(
 ): Promise<ProductDetail | null> {
   const data = await bcQuery<ProductDetailResponse>(
     PRODUCT_DETAIL_QUERY,
+    { id }
+  );
+
+  return data.site.product;
+}
+
+type ProductContentResponse = {
+  site: {
+    product: ProductContent | null;
+  };
+};
+
+const PRODUCT_CONTENT_QUERY = `
+  query ProductContent($id: Int!) {
+    site {
+      product(entityId: $id) {
+        entityId
+        name
+        sku
+
+        description: plainTextDescription
+
+        defaultImage {
+          url(width: 800)
+          altText
+        }
+
+        images(first: 10) {
+          edges {
+            node {
+              url(width: 800)
+              altText
+            }
+          }
+        }
+
+        customFields(first: 30) {
+          edges {
+            node {
+              name
+              value
+            }
+          }
+        }
+      }
+    }
+  }
+`;
+
+export async function getProductContent(
+  id: number
+): Promise<ProductContent | null> {
+  "use cache";
+
+  cacheTag("product-content", `product:${id}`);
+
+  const data = await bcQuery<ProductContentResponse>(
+    PRODUCT_CONTENT_QUERY,
+    { id }
+  );
+
+  const product = data.site.product;
+
+  if (product === null) {
+    cacheLife({
+      stale: 30,
+      revalidate: 30,
+      expire: 60,
+    });
+  } else {
+    cacheLife({
+      stale: 300,
+      revalidate: 3600,
+      expire: 86400,
+    });
+  }
+
+  return product;
+}
+
+type ProductCommercialResponse = {
+  site: {
+    product: ProductCommercialData | null;
+  };
+};
+
+const PRODUCT_COMMERCIAL_QUERY = `
+  query ProductCommercialData($id: Int!) {
+    site {
+      product(entityId: $id) {
+        entityId
+
+        prices {
+          price {
+            value
+            currencyCode
+          }
+        }
+
+        inventory {
+          isInStock
+          aggregated {
+            availableToSell
+          }
+        }
+
+        variants(first: 20) {
+          pageInfo {
+            hasNextPage
+          }
+
+          edges {
+            node {
+              entityId
+              sku
+
+              prices {
+                price {
+                  value
+                  currencyCode
+                }
+              }
+
+              inventory {
+                isInStock
+                aggregated {
+                  availableToSell
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+`;
+
+export async function getProductCommercialData(
+  id: number
+): Promise<ProductCommercialData | null> {
+  const data = await bcQuery<ProductCommercialResponse>(
+    PRODUCT_COMMERCIAL_QUERY,
     { id }
   );
 
