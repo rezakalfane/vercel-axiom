@@ -6,10 +6,17 @@ export type Money = {
   currencyCode: string;
 };
 
+export type ProductImage = {
+  url: string;
+  altText?: string;
+};
+
 export type Product = {
   entityId: number;
   name: string;
   sku: string;
+
+  defaultImage: ProductImage | null;
 
   prices: {
     price: Money | null;
@@ -43,6 +50,11 @@ const PRODUCTS_QUERY = `
             entityId
             name
             sku
+
+            defaultImage {
+              url(width: 640)
+              altText
+            }
 
             prices {
               price {
@@ -78,48 +90,48 @@ export async function getProducts(
 }
 
 export type SearchFilters = {
-    searchTerm?: string;
-  
-    categoryEntityId?: number;
-  
-    searchSubCategories?: boolean;
-  
-    price?: {
-      minPrice?: number;
-      maxPrice?: number;
-    };
-  
-    hideOutOfStock?: boolean;
-  
-    productAttributes?: {
-      attribute: string;
-      values: string[];
-    }[];
+  searchTerm?: string;
+
+  categoryEntityId?: number;
+
+  searchSubCategories?: boolean;
+
+  price?: {
+    minPrice?: number;
+    maxPrice?: number;
   };
-  
-  type SearchResponse = {
-    site: {
-      search: {
-        searchProducts: {
-          products: {
-            collectionInfo: {
-              totalItems: number;
-            };
-            edges: {
-              node: Product;
-            }[];
+
+  hideOutOfStock?: boolean;
+
+  productAttributes?: {
+    attribute: string;
+    values: string[];
+  }[];
+};
+
+type SearchResponse = {
+  site: {
+    search: {
+      searchProducts: {
+        products: {
+          collectionInfo: {
+            totalItems: number;
           };
+          edges: {
+            node: Product;
+          }[];
         };
       };
     };
   };
-  
-  export type ProductSearchResult = {
-    products: Product[];
-    totalItems: number;
-  };
-  
-  const SEARCH_QUERY = `
+};
+
+export type ProductSearchResult = {
+  products: Product[];
+  totalItems: number;
+};
+
+const SEARCH_QUERY = `
     query SearchProducts(
       $filters: SearchProductsFiltersInput!
       $first: Int!
@@ -138,6 +150,11 @@ export type SearchFilters = {
                   name
                   sku
   
+                  defaultImage {
+                    url(width: 640)
+                    altText
+                  }
+
                   prices {
                     price {
                       value
@@ -159,22 +176,21 @@ export type SearchFilters = {
       }
     }
   `;
-  
-  export async function searchProducts(
-    filters: SearchFilters,
-    first = 12
-  ): Promise<ProductSearchResult> {
-    const data = await bcQuery<SearchResponse>(
-      SEARCH_QUERY,
-      { filters, first }
-    );
-  
-    const result =
-      data.site.search.searchProducts.products;
-  
-    return {
-      products: result.edges.map(({ node }) => node),
-      totalItems: result.collectionInfo.totalItems,
-    };
-  }
-  
+
+export async function searchProducts(
+  filters: SearchFilters,
+  first = 12
+): Promise<ProductSearchResult> {
+  const data = await bcQuery<SearchResponse>(
+    SEARCH_QUERY,
+    { filters, first }
+  );
+
+  const result =
+    data.site.search.searchProducts.products;
+
+  return {
+    products: result.edges.map(({ node }) => node),
+    totalItems: result.collectionInfo.totalItems,
+  };
+}
