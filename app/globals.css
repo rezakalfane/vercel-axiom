@@ -133,3 +133,22 @@ footer {
   font-size: 13px;
   margin: 6px 0;
 }
+
+.stock-filter {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.stock-filter input {
+  flex: none;
+  width: 16px;
+  height: 16px;
+}
+
+form {
+  flex-wrap: wrap;
+  align-items: center;
+}

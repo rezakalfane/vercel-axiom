@@ -1,4 +1,5 @@
 import { connection } from "next/server";
+import type { SearchParams } from "@/lib/search-params";
 
 import {
   getProducts,
@@ -9,11 +10,6 @@ import {
 import Link from "next/link";
 import ProductCard from "./product-card";
 
-type SearchParams = {
-  q?: string | string[];
-  maxPrice?: string | string[];
-};
-
 export default async function ProductList({
   searchParams,
 }: {
@@ -22,6 +18,8 @@ export default async function ProductList({
   await connection();
 
   const params = await searchParams;
+
+  const inStockOnly = params.inStock === "true";
 
   // Validate keyword
   const query =
@@ -53,9 +51,15 @@ export default async function ProductList({
     filters.price = { maxPrice };
   }
 
+  if (inStockOnly) {
+    filters.hideOutOfStock = true;
+  }
+
   // Determine search mode
   const isSearch =
-    query !== "" || maxPrice !== undefined;
+    query !== "" ||
+    maxPrice !== undefined ||
+    inStockOnly;
 
   const heading = isSearch
     ? query
