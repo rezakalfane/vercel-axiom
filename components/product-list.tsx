@@ -1,6 +1,9 @@
 import { getProducts } from "@/lib/products";
+import { connection } from "next/server";
 
 export default async function ProductList() {
+  await connection();
+
   let products;
 
   try {
