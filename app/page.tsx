@@ -2,6 +2,7 @@ import { Suspense } from "react";
 import ProductList from "@/components/product-list";
 import type { SearchParams } from "@/lib/search-params";
 import SearchForm from "@/components/search-form";
+import Link from "next/link";
 
 export default async function Home({
   searchParams,
@@ -12,6 +13,9 @@ export default async function Home({
     <main>
       <header className="header">
         <strong>AXIOM</strong>
+        <Link href="/advisor">
+          AI Advisor
+        </Link>
         <span>Industrial Water Analysis</span>
       </header>
 

@@ -84,6 +84,9 @@ export default function ProductPage({
     <main>
       <header className="header">
         <Link href="/">AXIOM</Link>
+        <Link href="/advisor">
+          AI Advisor
+        </Link>
         <span>Industrial Water Analysis</span>
       </header>
 
