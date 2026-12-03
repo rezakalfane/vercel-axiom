@@ -637,3 +637,32 @@ export async function getProductCommercialData(
 
   return data.site.product;
 }
+
+type ProductVisibilityResponse = {
+  site: {
+    product: {
+      entityId: number;
+    } | null;
+  };
+};
+
+const PRODUCT_VISIBILITY_QUERY = `
+  query ProductVisibility($id: Int!) {
+    site {
+      product(entityId: $id) {
+        entityId
+      }
+    }
+  }
+`;
+
+export async function isProductVisible(
+  id: number
+): Promise<boolean> {
+  const data = await bcQuery<ProductVisibilityResponse>(
+    PRODUCT_VISIBILITY_QUERY,
+    { id }
+  );
+
+  return data.site.product !== null;
+}

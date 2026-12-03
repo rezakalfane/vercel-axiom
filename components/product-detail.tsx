@@ -1,20 +1,24 @@
-import type { ProductDetail } from "@/lib/products";
-import { formatInventory } from "@/lib/inventory";
+import { Suspense } from "react";
+
+import type {
+  ProductContent,
+  ProductCommercialData,
+} from "@/lib/products";
+
 import {
-  formatMoney,
-  formatProductPrice,
-  hasPriceVariation,
-} from "@/lib/pricing";
+  CommercialSummary,
+  CommercialSummaryFallback,
+  CommercialVariants,
+  CommercialVariantsFallback,
+} from "./product-commercial";
 
 export default function ProductDetailView({
   product,
+  commercialPromise,
 }: {
-  product: ProductDetail;
+  product: ProductContent;
+  commercialPromise: Promise<ProductCommercialData | null>;
 }) {
-  const formattedPrice = formatProductPrice(product.prices);
-  const priceVaries = hasPriceVariation(product.prices);
-  const inventory = formatInventory(product.inventory);
-
   const additionalImages = product.images.edges
     .map(({ node }) => node)
     .filter(
@@ -24,7 +28,6 @@ export default function ProductDetailView({
   return (
     <article className="product-detail">
       <div className="product-detail-layout">
-
         <div className="product-gallery">
           <div className="product-main-image">
             {product.defaultImage ? (
@@ -80,21 +83,11 @@ export default function ProductDetailView({
 
           <p>{product.description}</p>
 
-          <div className="commercial-info">
-            <strong className="detail-price">
-              {formattedPrice}
-            </strong>
-
-            {priceVaries && (
-              <p className="price-note">
-                Price varies by configuration
-              </p>
-            )}
-
-            <p>{inventory.statusLabel}</p>
-
-            <p>{inventory.quantityLabel}</p>
-          </div>
+          <Suspense fallback={<CommercialSummaryFallback />}>
+            <CommercialSummary
+              commercialPromise={commercialPromise}
+            />
+          </Suspense>
         </div>
       </div>
 
@@ -120,50 +113,11 @@ export default function ProductDetailView({
         )}
       </section>
 
-      <section className="variants">
-        <h2>Product variants</h2>
-
-        {product.variants.edges.length === 0 ? (
-          <p>No separate variants available.</p>
-        ) : (
-          <div className="variant-list">
-            {product.variants.edges.map(({ node }) => {
-              const variantInventory = formatInventory(
-                node.inventory
-              );
-
-              return (
-                <div
-                  className="variant-row"
-                  key={node.entityId}
-                >
-                  <strong>{node.sku}</strong>
-
-                  <span>
-                    {formatMoney(node.prices?.price)}
-                  </span>
-
-                  <span>
-                    {variantInventory.statusLabel}
-                  </span>
-
-                  <span>
-                    {variantInventory.quantityLabel}
-                  </span>
-                </div>
-              );
-            })}
-          </div>
-        )}
-
-        {product.variants.pageInfo.hasNextPage && (
-          <p>
-            Additional variants are available.
-            Showing the first 20.
-          </p>
-        )}
-      </section>
-
+      <Suspense fallback={<CommercialVariantsFallback />}>
+        <CommercialVariants
+          commercialPromise={commercialPromise}
+        />
+      </Suspense>
     </article>
   );
 }

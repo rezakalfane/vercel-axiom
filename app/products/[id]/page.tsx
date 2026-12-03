@@ -4,9 +4,10 @@ import { connection } from "next/server";
 import { notFound } from "next/navigation";
 
 import {
+  isProductVisible,
   getProductContent,
   getProductCommercialData,
-  type ProductDetail,
+  type ProductContent,
 } from "@/lib/products";
 
 import ProductDetailView from "@/components/product-detail";
@@ -15,8 +16,7 @@ type ProductParams = {
   id: string;
 };
 
-
-async function ProductContent({
+async function ProductSection({
   params,
 }: {
   params: Promise<ProductParams>;
@@ -38,22 +38,20 @@ async function ProductContent({
     notFound();
   }
 
-  let product: ProductDetail | null;
+  const visibilityPromise = isProductVisible(productId);
+  const contentPromise = getProductContent(productId);
+  const commercialPromise = getProductCommercialData(productId);
+
+  void commercialPromise.catch(() => {});
+
+  let visible: boolean;
+  let content: ProductContent | null;
 
   try {
-    const [content, commercial] = await Promise.all([
-      getProductContent(productId),
-      getProductCommercialData(productId),
+    [visible, content] = await Promise.all([
+      visibilityPromise,
+      contentPromise,
     ]);
-
-    if (content === null || commercial === null) {
-      product = null;
-    } else {
-      product = {
-        ...content,
-        ...commercial,
-      };
-    }
   } catch (error) {
     console.error("Product retrieval failed:", error);
 
@@ -65,13 +63,17 @@ async function ProductContent({
     );
   }
 
-  if (!product) {
+  if (!visible || !content) {
     notFound();
   }
 
-  return <ProductDetailView product={product} />;
+  return (
+    <ProductDetailView
+      product={content}
+      commercialPromise={commercialPromise}
+    />
+  );
 }
-
 
 export default function ProductPage({
   params,
@@ -90,7 +92,7 @@ export default function ProductPage({
       </p>
 
       <Suspense fallback={<p>Loading product…</p>}>
-        <ProductContent params={params} />
+        <ProductSection params={params} />
       </Suspense>
     </main>
   );

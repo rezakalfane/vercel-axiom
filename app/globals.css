@@ -403,3 +403,53 @@ form {
   height: 100%;
   object-fit: contain;
 }
+
+.loading-status {
+  font-size: 13px;
+  color: #737373;
+  margin: 8px 0 0;
+}
+
+.skeleton-line,
+.skeleton-variant-row {
+  background: #f0f0f0;
+  border-radius: 4px;
+  animation: skeleton-pulse 1.5s ease-in-out infinite;
+}
+
+.skeleton-line {
+  height: 16px;
+  margin-bottom: 10px;
+}
+
+.skeleton-price {
+  width: 180px;
+  height: 32px;
+}
+
+.skeleton-short {
+  width: 120px;
+}
+
+.skeleton-variant-row {
+  height: 44px;
+  margin-top: 12px;
+}
+
+@keyframes skeleton-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.45;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton-line,
+  .skeleton-variant-row {
+    animation: none;
+  }
+}
