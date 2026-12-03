@@ -77,7 +77,7 @@ const PRODUCTS_QUERY = `
 `;
 
 export async function getProducts(
-  first = 10
+  first = 12
 ): Promise<Product[]> {
   const data = await bcQuery<ProductsResponse>(
     PRODUCTS_QUERY,
@@ -109,6 +109,28 @@ export type SearchFilters = {
   }[];
 };
 
+export type FacetValue = {
+  value: string;
+  isSelected: boolean;
+  productCount: number;
+};
+
+export type ProductFacet = {
+  name: string;
+  values: FacetValue[];
+};
+
+type RawSearchFacet = {
+  __typename: string;
+  name: string;
+
+  attributes?: {
+    edges: {
+      node: FacetValue;
+    }[];
+  };
+};
+
 type SearchResponse = {
   site: {
     search: {
@@ -117,8 +139,15 @@ type SearchResponse = {
           collectionInfo: {
             totalItems: number;
           };
+
           edges: {
             node: Product;
+          }[];
+        };
+
+        filters: {
+          edges: {
+            node: RawSearchFacet;
           }[];
         };
       };
@@ -129,43 +158,65 @@ type SearchResponse = {
 export type ProductSearchResult = {
   products: Product[];
   totalItems: number;
+  facets: ProductFacet[];
 };
 
-const SEARCH_QUERY = `
-    query SearchProducts(
-      $filters: SearchProductsFiltersInput!
-      $first: Int!
-    ) {
-      site {
-        search {
-          searchProducts(filters: $filters) {
-            products(first: $first) {
-              collectionInfo {
-                totalItems
-              }
-  
-              edges {
-                node {
-                  entityId
-                  name
-                  sku
-  
-                  defaultImage {
-                    url(width: 640)
-                    altText
-                  }
 
-                  prices {
-                    price {
-                      value
-                      currencyCode
-                    }
+const SEARCH_QUERY = `
+  query SearchProducts(
+    $filters: SearchProductsFiltersInput!
+    $first: Int!
+  ) {
+    site {
+      search {
+        searchProducts(filters: $filters) {
+          products(first: $first) {
+            collectionInfo {
+              totalItems
+            }
+
+            edges {
+              node {
+                entityId
+                name
+                sku
+
+                defaultImage {
+                  url(width: 640)
+                  altText
+                }
+
+                prices {
+                  price {
+                    value
+                    currencyCode
                   }
-  
-                  inventory {
-                    isInStock
-                    aggregated {
-                      availableToSell
+                }
+
+                inventory {
+                  isInStock
+                  aggregated {
+                    availableToSell
+                  }
+                }
+              }
+            }
+          }
+
+          filters {
+            edges {
+              node {
+                __typename
+                name
+
+                ... on ProductAttributeSearchFilter {
+                  attributes(first: 50) {
+                    edges {
+                      node {
+                        value
+                        isSelected
+                        productCount
+                      }
                     }
                   }
                 }
@@ -175,22 +226,50 @@ const SEARCH_QUERY = `
         }
       }
     }
-  `;
+  }
+`;
 
 export async function searchProducts(
   filters: SearchFilters,
   first = 12
 ): Promise<ProductSearchResult> {
-  const data = await bcQuery<SearchResponse>(
-    SEARCH_QUERY,
-    { filters, first }
-  );
+  const effectiveFilters: SearchFilters =
+  Object.keys(filters).length > 0
+    ? filters
+    : { hideOutOfStock: false };
 
-  const result =
-    data.site.search.searchProducts.products;
+const data = await bcQuery<SearchResponse>(
+  SEARCH_QUERY,
+  { filters: effectiveFilters, first }
+);
+
+  const result = data.site.search.searchProducts;
+
+  const facets: ProductFacet[] = [];
+
+  for (const { node } of result.filters.edges) {
+    if (
+      node.__typename === "ProductAttributeSearchFilter" &&
+      node.attributes
+    ) {
+      facets.push({
+        name: node.name,
+
+        values: node.attributes.edges.map(
+          ({ node }) => node
+        ),
+      });
+    }
+  }
 
   return {
-    products: result.edges.map(({ node }) => node),
-    totalItems: result.collectionInfo.totalItems,
+    products: result.products.edges.map(
+      ({ node }) => node
+    ),
+
+    totalItems:
+      result.products.collectionInfo.totalItems,
+
+    facets,
   };
 }

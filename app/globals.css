@@ -152,3 +152,80 @@ form {
   flex-wrap: wrap;
   align-items: center;
 }
+
+
+.catalog-layout {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  align-items: start;
+  gap: 32px;
+  margin-top: 24px;
+}
+
+.catalog-layout .product-grid {
+  margin-top: 0;
+}
+
+.facet-sidebar {
+  border-right: 1px solid #e5e5e5;
+  padding-right: 24px;
+}
+
+.facet-sidebar h3 {
+  margin-top: 0;
+}
+
+.facet-sidebar form {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  margin-top: 16px;
+  gap: 20px;
+}
+
+.facet-sidebar fieldset {
+  padding: 0 0 16px;
+  margin: 0;
+  border: 0;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.facet-sidebar legend {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.facet-sidebar label {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 13px;
+  margin: 10px 0;
+  cursor: pointer;
+}
+
+.facet-sidebar input[type="checkbox"] {
+  flex: none;
+  width: 15px;
+  height: 15px;
+}
+
+.facet-sidebar label span {
+  flex: 1;
+}
+
+.facet-sidebar small {
+  color: #737373;
+}
+
+@media (max-width: 700px) {
+  .catalog-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .facet-sidebar {
+    border-right: 0;
+    padding-right: 0;
+  }
+}

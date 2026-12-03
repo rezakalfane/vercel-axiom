@@ -1,4 +1,8 @@
-import type { SearchParams } from "@/lib/search-params";
+import {
+  FACET_FIELDS,
+  getValues,
+  type SearchParams,
+} from "@/lib/search-params";
 
 export default async function SearchForm({
   searchParams,
@@ -48,6 +52,16 @@ export default async function SearchForm({
         In stock only
       </label>
 
+      {FACET_FIELDS.flatMap((field) =>
+        getValues(params[field.param]).map((value) => (
+          <input
+            key={`${field.param}:${value}`}
+            type="hidden"
+            name={field.param}
+            value={value}
+          />
+        ))
+      )}
       <button type="submit">Search</button>
     </form>
   );

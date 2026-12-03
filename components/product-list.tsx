@@ -1,14 +1,19 @@
+
 import { connection } from "next/server";
-import type { SearchParams } from "@/lib/search-params";
 
 import {
-  getProducts,
   searchProducts,
-  type Product,
-  type SearchFilters,
+  type ProductSearchResult,
 } from "@/lib/products";
-import Link from "next/link";
+
+import {
+  parseSearchFilters,
+  type SearchParams,
+} from "@/lib/search-params";
+
 import ProductCard from "./product-card";
+import FacetSidebar from "./facet-sidebar";
+import Link from "next/link";
 
 export default async function ProductList({
   searchParams,
@@ -19,67 +24,20 @@ export default async function ProductList({
 
   const params = await searchParams;
 
-  const inStockOnly = params.inStock === "true";
+  const filters = parseSearchFilters(params);
 
-  // Validate keyword
-  const query =
-    typeof params.q === "string"
-      ? params.q.trim().slice(0, 200)
-      : "";
+  const isSearch = Object.keys(filters).length > 0;
 
-  // Validate maximum price
-  const rawPrice = params.maxPrice;
+  const heading = filters.searchTerm
+    ? `Results for "${filters.searchTerm}"`
+    : isSearch
+      ? "Search results"
+      : "Explore our instruments";
 
-  const parsedPrice =
-    typeof rawPrice === "string" && rawPrice.trim() !== ""
-      ? Number(rawPrice)
-      : NaN;
+  let result: ProductSearchResult;
 
-  const maxPrice =
-    Number.isFinite(parsedPrice) && parsedPrice >= 0
-      ? parsedPrice
-      : undefined;
-
-  // Construct native BigCommerce filters
-  const filters: SearchFilters = {};
-
-  if (query) {
-    filters.searchTerm = query;
-  }
-
-  if (maxPrice !== undefined) {
-    filters.price = { maxPrice };
-  }
-
-  if (inStockOnly) {
-    filters.hideOutOfStock = true;
-  }
-
-  // Determine search mode
-  const isSearch =
-    query !== "" ||
-    maxPrice !== undefined ||
-    inStockOnly;
-
-  const heading = isSearch
-    ? query
-      ? `Results for "${query}"`
-      : "Search results"
-    : "Featured instruments";
-
-  let products: Product[];
-  let totalItems: number | null = null;
-
-  // Retrieve products
   try {
-    if (isSearch) {
-      const result = await searchProducts(filters);
-
-      products = result.products;
-      totalItems = result.totalItems;
-    } else {
-      products = await getProducts(10);
-    }
+    result = await searchProducts(filters, 12);
   } catch (error) {
     console.error("Product retrieval failed:", error);
 
@@ -91,38 +49,43 @@ export default async function ProductList({
           Products are temporarily unavailable.
           Please try again later.
         </p>
+
+        {isSearch && <Link href="/">Clear search</Link>}
       </section>
     );
   }
 
-  // Render products
   return (
     <section>
       <h2>{heading}</h2>
 
-      {maxPrice !== undefined && (
-        <p>Maximum price: €{maxPrice.toFixed(2)}</p>
-      )}
-
-      {totalItems !== null && (
-        <p>
-          Showing {products.length} of {totalItems} results
-        </p>
-      )}
+      <p>
+        Showing {result.products.length} of{" "}
+        {result.totalItems} matching products
+      </p>
 
       {isSearch && <Link href="/">Clear search</Link>}
 
-      {products.length === 0 && (
-        <p>No products found.</p>
-      )}
+      <div className="catalog-layout">
+        <FacetSidebar
+          facets={result.facets}
+          params={params}
+        />
 
-      <div className="product-grid">
-        {products.map((product) => (
-          <ProductCard 
-            key={product.entityId}
-            product={product}
-          />
-        ))}
+        <div>
+          {result.products.length === 0 && (
+            <p>No matching products found.</p>
+          )}
+
+          <div className="product-grid">
+            {result.products.map((product) => (
+              <ProductCard
+                key={product.entityId}
+                product={product}
+              />
+            ))}
+          </div>
+        </div>
       </div>
     </section>
   );
