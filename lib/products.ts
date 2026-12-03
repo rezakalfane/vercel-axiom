@@ -7,6 +7,16 @@ export type Money = {
   currencyCode: string;
 };
 
+export type PriceRange = {
+  min: Money | null;
+  max: Money | null;
+};
+
+export type ProductPrices = {
+  price: Money | null;
+  priceRange?: PriceRange | null;
+};
+
 export type ProductImage = {
   url: string;
   altText?: string;
@@ -19,9 +29,7 @@ export type Product = {
 
   defaultImage: ProductImage | null;
 
-  prices: {
-    price: Money | null;
-  } | null;
+  prices: ProductPrices | null;
 
   inventory: {
     isInStock: boolean | null;
@@ -61,6 +69,16 @@ const PRODUCTS_QUERY = `
               price {
                 value
                 currencyCode
+              }
+              priceRange {
+                min {
+                  value
+                  currencyCode
+                }
+                max {
+                  value
+                  currencyCode
+                }
               }
             }
 
@@ -205,6 +223,16 @@ const SEARCH_QUERY = `
                   price {
                     value
                     currencyCode
+                  }
+                  priceRange {
+                    min {
+                      value
+                      currencyCode
+                    }
+                    max {
+                      value
+                      currencyCode
+                    }
                   }
                 }
 
@@ -397,6 +425,16 @@ const PRODUCT_DETAIL_QUERY = `
             value
             currencyCode
           }
+          priceRange {
+            min {
+              value
+              currencyCode
+            }
+            max {
+              value
+              currencyCode
+            }
+          }
         }
 
         inventory {
@@ -538,6 +576,16 @@ const PRODUCT_COMMERCIAL_QUERY = `
           price {
             value
             currencyCode
+          }
+          priceRange {
+            min {
+              value
+              currencyCode
+            }
+            max {
+              value
+              currencyCode
+            }
           }
         }
 

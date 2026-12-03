@@ -1,30 +1,19 @@
 import type { ProductDetail } from "@/lib/products";
+import { formatInventory } from "@/lib/inventory";
+import {
+  formatMoney,
+  formatProductPrice,
+  hasPriceVariation,
+} from "@/lib/pricing";
 
 export default function ProductDetailView({
   product,
 }: {
   product: ProductDetail;
 }) {
-  const price = product.prices?.price;
-
-  const quantity =
-    product.inventory?.aggregated?.availableToSell;
-
-  const inStock = product.inventory?.isInStock;
-
-  const formattedPrice = price
-    ? new Intl.NumberFormat("en-IE", {
-      style: "currency",
-      currency: price.currencyCode,
-    }).format(price.value)
-    : "Price unavailable";
-
-  const stockStatus =
-    inStock === true
-      ? "In stock"
-      : inStock === false
-        ? "Out of stock"
-        : "Availability unknown";
+  const formattedPrice = formatProductPrice(product.prices);
+  const priceVaries = hasPriceVariation(product.prices);
+  const inventory = formatInventory(product.inventory);
 
   const additionalImages = product.images.edges
     .map(({ node }) => node)
@@ -96,13 +85,15 @@ export default function ProductDetailView({
               {formattedPrice}
             </strong>
 
-            <p>{stockStatus}</p>
+            {priceVaries && (
+              <p className="price-note">
+                Price varies by configuration
+              </p>
+            )}
 
-            <p>
-              {quantity != null
-                ? `${quantity} available`
-                : "Quantity unavailable"}
-            </p>
+            <p>{inventory.statusLabel}</p>
+
+            <p>{inventory.quantityLabel}</p>
           </div>
         </div>
       </div>
@@ -137,12 +128,9 @@ export default function ProductDetailView({
         ) : (
           <div className="variant-list">
             {product.variants.edges.map(({ node }) => {
-              const price = node.prices?.price;
-
-              const quantity =
-                node.inventory?.aggregated?.availableToSell;
-
-              const inStock = node.inventory?.isInStock;
+              const variantInventory = formatInventory(
+                node.inventory
+              );
 
               return (
                 <div
@@ -152,26 +140,15 @@ export default function ProductDetailView({
                   <strong>{node.sku}</strong>
 
                   <span>
-                    {price
-                      ? new Intl.NumberFormat("en-IE", {
-                        style: "currency",
-                        currency: price.currencyCode,
-                      }).format(price.value)
-                      : "Price unavailable"}
+                    {formatMoney(node.prices?.price)}
                   </span>
 
                   <span>
-                    {inStock === true
-                      ? "In stock"
-                      : inStock === false
-                        ? "Out of stock"
-                        : "Availability unknown"}
+                    {variantInventory.statusLabel}
                   </span>
 
                   <span>
-                    {quantity != null
-                      ? `${quantity} available`
-                      : "Quantity unavailable"}
+                    {variantInventory.quantityLabel}
                   </span>
                 </div>
               );

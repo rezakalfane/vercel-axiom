@@ -1,4 +1,9 @@
 import type { Product } from "@/lib/products";
+import { formatInventory } from "@/lib/inventory";
+import {
+  formatProductPrice,
+  hasPriceVariation,
+} from "@/lib/pricing";
 import Link from "next/link";
 
 export default function ProductCard({
@@ -6,26 +11,9 @@ export default function ProductCard({
 }: {
   product: Product;
 }) {
-  const price = product.prices?.price;
-
-  const quantity =
-    product.inventory?.aggregated?.availableToSell;
-
-  const inStock = product.inventory?.isInStock;
-
-  const stockStatus =
-    inStock === true
-      ? "In stock"
-      : inStock === false
-        ? "Out of stock"
-        : "Availability unknown";
-
-  const formattedPrice = price
-    ? new Intl.NumberFormat("en-IE", {
-      style: "currency",
-      currency: price.currencyCode,
-    }).format(price.value)
-    : "Price unavailable";
+  const formattedPrice = formatProductPrice(product.prices);
+  const priceVaries = hasPriceVariation(product.prices);
+  const inventory = formatInventory(product.inventory);
 
   return (
     <article className="product-card">
@@ -62,14 +50,18 @@ export default function ProductCard({
           {formattedPrice}
         </strong>
 
+        {priceVaries && (
+          <p className="price-note">
+            Price varies by configuration
+          </p>
+        )}
+
         <p className="product-stock">
-          {stockStatus}
+          {inventory.statusLabel}
         </p>
 
         <p className="product-quantity">
-          {quantity != null
-            ? `${quantity} available`
-            : "Quantity unavailable"}
+          {inventory.quantityLabel}
         </p>
       </div>
     </article>
