@@ -1,9 +1,14 @@
 import { connection } from "next/server";
 
 import {
+  getCatalogContent,
   searchProducts,
+  searchProductsCommercial,
   type ProductSearchResult,
+  type SearchFilters,
 } from "@/lib/products";
+
+import { mergeCatalogWithCommercial } from "@/lib/catalog-merge";
 
 import {
   parseSearchFilters,
@@ -14,6 +19,53 @@ import {
 import ProductCard from "./product-card";
 import FacetSidebar from "./facet-sidebar";
 import Link from "next/link";
+
+async function loadProductListing(
+  filters: SearchFilters,
+  first: number,
+  after?: string
+): Promise<ProductSearchResult> {
+  if (process.env.AXIOM_CATALOG_CACHE !== "true") {
+    return searchProducts(filters, first, after);
+  }
+
+  const [catalogOutcome, commercialOutcome] =
+    await Promise.allSettled([
+      getCatalogContent(),
+      searchProductsCommercial(filters, first, after),
+    ]);
+
+  if (commercialOutcome.status === "rejected") {
+    throw commercialOutcome.reason;
+  }
+
+  if (catalogOutcome.status === "rejected") {
+    console.warn(
+      "[AXIOM] Catalog content cache failed; falling back to full SearchProducts:",
+      catalogOutcome.reason
+    );
+
+    return searchProducts(filters, first, after);
+  }
+
+  const merged = mergeCatalogWithCommercial(
+    catalogOutcome.value,
+    commercialOutcome.value.products
+  );
+
+  if (merged.status === "missing_content") {
+    console.info(
+      `[AXIOM] Catalog content cache missed ${merged.missingEntityIds.length} product(s); falling back to full SearchProducts`
+    );
+
+    return searchProducts(filters, first, after);
+  }
+
+  return {
+    ...commercialOutcome.value,
+    products: merged.products,
+  };
+}
 
 export default async function ProductList({
   searchParams,
@@ -43,7 +95,7 @@ export default async function ProductList({
   let result: ProductSearchResult;
 
   try {
-    result = await searchProducts(
+    result = await loadProductListing(
       filters,
       12,
       after

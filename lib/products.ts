@@ -188,6 +188,43 @@ export type ProductSearchResult = {
   pageInfo: PageInfo;
 };
 
+export type CatalogProductContent = Pick<
+  Product,
+  "entityId" | "name" | "sku" | "defaultImage"
+>;
+
+export type ProductCommercialListing = Pick<
+  Product,
+  "entityId" | "prices" | "inventory"
+>;
+
+export type ProductCommercialSearchResult = {
+  products: ProductCommercialListing[];
+  totalItems: number;
+  facets: ProductFacet[];
+  pageInfo: PageInfo;
+};
+
+function normalizeFacets(
+  edges: { node: RawSearchFacet }[]
+): ProductFacet[] {
+  const facets: ProductFacet[] = [];
+
+  for (const { node } of edges) {
+    if (
+      node.__typename === "ProductAttributeSearchFilter" &&
+      node.attributes
+    ) {
+      facets.push({
+        name: node.name,
+        values: node.attributes.edges.map(({ node }) => node),
+      });
+    }
+  }
+
+  return facets;
+}
+
 
 const SEARCH_QUERY = `
   query SearchProducts(
@@ -292,34 +329,242 @@ export async function searchProducts(
     );
 
   const result = data.site.search.searchProducts;
-
-  const facets: ProductFacet[] = [];
-
-  for (const { node } of result.filters.edges) {
-    if (
-      node.__typename === "ProductAttributeSearchFilter" &&
-      node.attributes
-    ) {
-      facets.push({
-        name: node.name,
-
-        values: node.attributes.edges.map(
-          ({ node }) => node
-        ),
-      });
-    }
-  }
+  const facets = normalizeFacets(result.filters.edges);
 
   return {
     products: result.products.edges.map(
       ({ node }) => node
     ),
-  
+
     totalItems:
       result.products.collectionInfo.totalItems,
-  
+
     facets,
-  
+
+    pageInfo: result.products.pageInfo,
+  };
+}
+
+type CatalogContentResponse = {
+  site: {
+    products: {
+      pageInfo: PageInfo;
+      edges: {
+        node: CatalogProductContent;
+      }[];
+    };
+  };
+};
+
+const CATALOG_PAGE_SIZE = 50;
+const MAX_CATALOG_PAGES = 20;
+
+const CATALOG_CONTENT_QUERY = `
+  query CatalogContent($first: Int!, $after: String) {
+    site {
+      products(first: $first, after: $after) {
+        pageInfo {
+          hasNextPage
+          endCursor
+        }
+
+        edges {
+          node {
+            entityId
+            name
+            sku
+
+            defaultImage {
+              url(width: 640)
+              altText
+            }
+          }
+        }
+      }
+    }
+  }
+`;
+
+export async function getCatalogContent(): Promise<
+  CatalogProductContent[]
+> {
+  "use cache";
+
+  cacheLife({
+    stale: 300,
+    revalidate: 3600,
+    expire: 86400,
+  });
+
+  cacheTag("catalog-content");
+
+  const items: CatalogProductContent[] = [];
+  const seenCursors = new Set<string>();
+  let after: string | undefined;
+
+  for (let page = 0; page < MAX_CATALOG_PAGES; page++) {
+    const data = await bcQuery<CatalogContentResponse>(
+      CATALOG_CONTENT_QUERY,
+      {
+        first: CATALOG_PAGE_SIZE,
+        after,
+      }
+    );
+
+    const connection = data.site.products;
+
+    for (const { node } of connection.edges) {
+      items.push(node);
+    }
+
+    if (!connection.pageInfo.hasNextPage) {
+      return items;
+    }
+
+    const nextCursor = connection.pageInfo.endCursor;
+
+    if (!nextCursor || seenCursors.has(nextCursor)) {
+      throw new Error(
+        "Invalid or repeating catalog pagination cursor"
+      );
+    }
+
+    seenCursors.add(nextCursor);
+    after = nextCursor;
+  }
+
+  throw new Error(
+    "Catalog pagination exceeded maximum page limit"
+  );
+}
+
+type SearchCommercialResponse = {
+  site: {
+    search: {
+      searchProducts: {
+        products: {
+          collectionInfo: {
+            totalItems: number;
+          };
+
+          pageInfo: PageInfo;
+
+          edges: {
+            node: ProductCommercialListing;
+          }[];
+        };
+
+        filters: {
+          edges: {
+            node: RawSearchFacet;
+          }[];
+        };
+      };
+    };
+  };
+};
+
+const SEARCH_COMMERCIAL_QUERY = `
+  query SearchProductsCommercial(
+    $filters: SearchProductsFiltersInput!
+    $first: Int!
+    $after: String
+  ) {
+    site {
+      search {
+        searchProducts(filters: $filters) {
+          products(first: $first, after: $after) {
+            collectionInfo {
+              totalItems
+            }
+
+            pageInfo {
+              hasNextPage
+              endCursor
+            }
+
+            edges {
+              node {
+                entityId
+
+                prices {
+                  price {
+                    value
+                    currencyCode
+                  }
+                  priceRange {
+                    min {
+                      value
+                      currencyCode
+                    }
+                    max {
+                      value
+                      currencyCode
+                    }
+                  }
+                }
+
+                inventory {
+                  isInStock
+                  aggregated {
+                    availableToSell
+                  }
+                }
+              }
+            }
+          }
+
+          filters {
+            edges {
+              node {
+                __typename
+                name
+
+                ... on ProductAttributeSearchFilter {
+                  attributes(first: 50) {
+                    edges {
+                      node {
+                        value
+                        isSelected
+                        productCount
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+`;
+
+export async function searchProductsCommercial(
+  filters: SearchFilters,
+  first = 12,
+  after?: string
+): Promise<ProductCommercialSearchResult> {
+  const effectiveFilters: SearchFilters =
+    Object.keys(filters).length > 0
+      ? filters
+      : { hideOutOfStock: false };
+
+  const data = await bcQuery<SearchCommercialResponse>(
+    SEARCH_COMMERCIAL_QUERY,
+    {
+      filters: effectiveFilters,
+      first,
+      after,
+    }
+  );
+
+  const result = data.site.search.searchProducts;
+
+  return {
+    products: result.products.edges.map(({ node }) => node),
+    totalItems: result.products.collectionInfo.totalItems,
+    facets: normalizeFacets(result.filters.edges),
     pageInfo: result.products.pageInfo,
   };
 }
