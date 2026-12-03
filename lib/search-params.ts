@@ -8,6 +8,8 @@ export type SearchParams = {
   environment?: string | string[];
   parameter?: string | string[];
   application?: string | string[];
+
+  after?: string | string[];
 };
 
 export const FACET_FIELDS = [
@@ -91,4 +93,40 @@ export function parseSearchFilters(
   }
 
   return filters;
+}
+
+export function createPageUrl(
+  params: SearchParams,
+  after?: string
+): string {
+  const url = new URLSearchParams();
+
+  const fields = [
+    "q",
+    "maxPrice",
+    "inStock",
+    "environment",
+    "parameter",
+    "application",
+  ] as const;
+
+  for (const field of fields) {
+    const value = params[field];
+
+    if (Array.isArray(value)) {
+      for (const item of value) {
+        url.append(field, item);
+      }
+    } else if (typeof value === "string" && value) {
+      url.set(field, value);
+    }
+  }
+
+  if (after) {
+    url.set("after", after);
+  }
+
+  const query = url.toString();
+
+  return query ? `/?${query}` : "/";
 }

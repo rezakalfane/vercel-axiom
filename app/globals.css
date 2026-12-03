@@ -229,3 +229,19 @@ form {
     padding-right: 0;
   }
 }
+
+.pagination {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+  margin: 24px 0 48px;
+}
+
+.pagination a {
+  padding: 10px 16px;
+  border: 1px solid #d4d4d4;
+  border-radius: 6px;
+  color: #171717;
+  text-decoration: none;
+  font-size: 13px;
+}

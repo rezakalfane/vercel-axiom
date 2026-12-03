@@ -131,6 +131,11 @@ type RawSearchFacet = {
   };
 };
 
+export type PageInfo = {
+  hasNextPage: boolean;
+  endCursor: string | null;
+};
+
 type SearchResponse = {
   site: {
     search: {
@@ -139,6 +144,8 @@ type SearchResponse = {
           collectionInfo: {
             totalItems: number;
           };
+
+          pageInfo: PageInfo;
 
           edges: {
             node: Product;
@@ -159,6 +166,7 @@ export type ProductSearchResult = {
   products: Product[];
   totalItems: number;
   facets: ProductFacet[];
+  pageInfo: PageInfo;
 };
 
 
@@ -166,13 +174,19 @@ const SEARCH_QUERY = `
   query SearchProducts(
     $filters: SearchProductsFiltersInput!
     $first: Int!
+    $after: String
   ) {
     site {
       search {
         searchProducts(filters: $filters) {
-          products(first: $first) {
+          products(first: $first, after: $after) {
             collectionInfo {
               totalItems
+            }
+
+            pageInfo {
+              hasNextPage
+              endCursor
             }
 
             edges {
@@ -231,17 +245,22 @@ const SEARCH_QUERY = `
 
 export async function searchProducts(
   filters: SearchFilters,
-  first = 12
+  first = 12,
+  after?: string
 ): Promise<ProductSearchResult> {
   const effectiveFilters: SearchFilters =
-  Object.keys(filters).length > 0
-    ? filters
-    : { hideOutOfStock: false };
+    Object.keys(filters).length > 0
+      ? filters
+      : { hideOutOfStock: false };
 
-const data = await bcQuery<SearchResponse>(
-  SEARCH_QUERY,
-  { filters: effectiveFilters, first }
-);
+    const data = await bcQuery<SearchResponse>(
+      SEARCH_QUERY,
+      {
+        filters: effectiveFilters,
+        first,
+        after,
+      }
+    );
 
   const result = data.site.search.searchProducts;
 
@@ -266,10 +285,12 @@ const data = await bcQuery<SearchResponse>(
     products: result.products.edges.map(
       ({ node }) => node
     ),
-
+  
     totalItems:
       result.products.collectionInfo.totalItems,
-
+  
     facets,
+  
+    pageInfo: result.products.pageInfo,
   };
 }

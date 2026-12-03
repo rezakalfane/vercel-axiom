@@ -1,4 +1,3 @@
-
 import { connection } from "next/server";
 
 import {
@@ -8,6 +7,7 @@ import {
 
 import {
   parseSearchFilters,
+  createPageUrl,
   type SearchParams,
 } from "@/lib/search-params";
 
@@ -24,6 +24,12 @@ export default async function ProductList({
 
   const params = await searchParams;
 
+  const after =
+    typeof params.after === "string" &&
+    params.after.length <= 2048
+      ? params.after || undefined
+      : undefined;
+
   const filters = parseSearchFilters(params);
 
   const isSearch = Object.keys(filters).length > 0;
@@ -37,7 +43,11 @@ export default async function ProductList({
   let result: ProductSearchResult;
 
   try {
-    result = await searchProducts(filters, 12);
+    result = await searchProducts(
+      filters,
+      12,
+      after
+    );
   } catch (error) {
     console.error("Product retrieval failed:", error);
 
@@ -50,7 +60,7 @@ export default async function ProductList({
           Please try again later.
         </p>
 
-        {isSearch && <Link href="/">Clear search</Link>}
+        {(isSearch || after) && <Link href="/">Clear search</Link>}
       </section>
     );
   }
@@ -64,7 +74,7 @@ export default async function ProductList({
         {result.totalItems} matching products
       </p>
 
-      {isSearch && <Link href="/">Clear search</Link>}
+      {(isSearch || after) && <Link href="/">Clear search</Link>}
 
       <div className="catalog-layout">
         <FacetSidebar
@@ -85,6 +95,29 @@ export default async function ProductList({
               />
             ))}
           </div>
+
+          <nav
+            className="pagination"
+            aria-label="Product pagination"
+          >
+            {after && (
+              <a href={createPageUrl(params)}>
+                First page
+              </a>
+            )}
+
+            {result.pageInfo.hasNextPage &&
+              result.pageInfo.endCursor && (
+                <a
+                  href={createPageUrl(
+                    params,
+                    result.pageInfo.endCursor
+                  )}
+                >
+                  Next page →
+                </a>
+              )}
+          </nav>
         </div>
       </div>
     </section>
