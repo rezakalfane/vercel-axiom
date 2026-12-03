@@ -76,3 +76,105 @@ export async function getProducts(
     ({ node }) => node
   );
 }
+
+export type SearchFilters = {
+    searchTerm?: string;
+  
+    categoryEntityId?: number;
+  
+    searchSubCategories?: boolean;
+  
+    price?: {
+      minPrice?: number;
+      maxPrice?: number;
+    };
+  
+    hideOutOfStock?: boolean;
+  
+    productAttributes?: {
+      attribute: string;
+      values: string[];
+    }[];
+  };
+  
+  type SearchResponse = {
+    site: {
+      search: {
+        searchProducts: {
+          products: {
+            collectionInfo: {
+              totalItems: number;
+            };
+            edges: {
+              node: Product;
+            }[];
+          };
+        };
+      };
+    };
+  };
+  
+  export type ProductSearchResult = {
+    products: Product[];
+    totalItems: number;
+  };
+  
+  const SEARCH_QUERY = `
+    query SearchProducts(
+      $filters: SearchProductsFiltersInput!
+      $first: Int!
+    ) {
+      site {
+        search {
+          searchProducts(filters: $filters) {
+            products(first: $first) {
+              collectionInfo {
+                totalItems
+              }
+  
+              edges {
+                node {
+                  entityId
+                  name
+                  sku
+  
+                  prices {
+                    price {
+                      value
+                      currencyCode
+                    }
+                  }
+  
+                  inventory {
+                    isInStock
+                    aggregated {
+                      availableToSell
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  `;
+  
+  export async function searchProducts(
+    filters: SearchFilters,
+    first = 12
+  ): Promise<ProductSearchResult> {
+    const data = await bcQuery<SearchResponse>(
+      SEARCH_QUERY,
+      { filters, first }
+    );
+  
+    const result =
+      data.site.search.searchProducts.products;
+  
+    return {
+      products: result.edges.map(({ node }) => node),
+      totalItems: result.collectionInfo.totalItems,
+    };
+  }
+  
