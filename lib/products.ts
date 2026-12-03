@@ -294,3 +294,136 @@ export async function searchProducts(
     pageInfo: result.products.pageInfo,
   };
 }
+
+export type CustomField = {
+  name: string;
+  value: string;
+};
+
+export type ProductVariant = {
+  entityId: number;
+  sku: string;
+  prices: Product["prices"];
+  inventory: Product["inventory"];
+};
+
+export type ProductDetail = Product & {
+  description: string;
+
+  images: {
+    edges: {
+      node: ProductImage;
+    }[];
+  };
+
+  customFields: {
+    edges: {
+      node: CustomField;
+    }[];
+  };
+
+  variants: {
+    pageInfo: {
+      hasNextPage: boolean;
+    };
+  
+    edges: {
+      node: ProductVariant;
+    }[];
+  };
+};
+
+
+type ProductDetailResponse = {
+  site: {
+    product: ProductDetail | null;
+  };
+};
+
+const PRODUCT_DETAIL_QUERY = `
+  query ProductDetail($id: Int!) {
+    site {
+      product(entityId: $id) {
+        entityId
+        name
+        sku
+        description: plainTextDescription
+
+        defaultImage {
+          url(width: 800)
+          altText
+        }
+
+        images(first: 10) {
+          edges {
+            node {
+              url(width: 800)
+              altText
+            }
+          }
+        }
+
+        customFields(first: 30) {
+          edges {
+            node {
+              name
+              value
+            }
+          }
+        }
+
+        prices {
+          price {
+            value
+            currencyCode
+          }
+        }
+
+        inventory {
+          isInStock
+          aggregated {
+            availableToSell
+          }
+        }
+
+        variants(first: 20) {
+          pageInfo {
+            hasNextPage
+          }
+
+          edges {
+            node {
+              entityId
+              sku
+
+              prices {
+                price {
+                  value
+                  currencyCode
+                }
+              }
+
+              inventory {
+                isInStock
+                aggregated {
+                  availableToSell
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+`;
+
+export async function getProduct(
+  id: number
+): Promise<ProductDetail | null> {
+  const data = await bcQuery<ProductDetailResponse>(
+    PRODUCT_DETAIL_QUERY,
+    { id }
+  );
+
+  return data.site.product;
+}
