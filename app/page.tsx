@@ -1,7 +1,16 @@
 import { Suspense } from "react";
 import ProductList from "@/components/product-list";
 
-export default function Home() {
+type SearchParams = {
+  q?: string | string[];
+  maxPrice?: string | string[];
+};
+
+export default async function Home({
+  searchParams,
+}: {
+  searchParams: Promise<SearchParams>;
+}) {
   return (
     <main>
       <header className="header">
@@ -19,18 +28,28 @@ export default function Home() {
           equipment for industrial water quality.
         </p>
 
-        <form action="/">
+        <form action="/" method="get">
           <input
             name="q"
             placeholder="Search instruments..."
             aria-label="Search instruments"
           />
+
+          <input
+            type="number"
+            name="maxPrice"
+            placeholder="Max price (€)"
+            aria-label="Maximum price in euros"
+            min="0"
+            step="0.01"
+          />
+
           <button type="submit">Search</button>
         </form>
       </section>
 
       <Suspense fallback={<p>Loading instruments…</p>}>
-        <ProductList />
+        <ProductList searchParams={searchParams}  />
       </Suspense>
 
       <footer>
