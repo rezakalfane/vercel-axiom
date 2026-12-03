@@ -1,107 +1,72 @@
+import { getProducts } from "@/lib/products";
+
 export default async function ProductList() {
-  const url = process.env.BC_GRAPHQL_URL;
-  const token = process.env.BC_STOREFRONT_TOKEN;
+  let products;
 
-  if (!url || !token) {
-    throw new Error("Missing BigCommerce configuration");
+  try {
+    products = await getProducts(10);
+  } catch (error) {
+    console.error("Product retrieval failed:", error);
+
+    return (
+      <section>
+        <h2>Featured instruments</h2>
+        <p role="status">
+          Products are temporarily unavailable.
+          Please try again later.
+        </p>
+      </section>
+    );
   }
-
-  // await new Promise(resolve => setTimeout(resolve, 2000));
-
-  const response = await fetch(url, {
-    method: "POST",
-    headers: {
-      Authorization: `Bearer ${token}`,
-      "Content-Type": "application/json",
-    },
-    body: JSON.stringify({
-      query: `
-        query FirstProducts {
-          site {
-            products(first: 10) {
-              edges {
-                node {
-                  entityId
-                  name
-                  sku
-                  prices {
-                    price {
-                      value
-                      currencyCode
-                    }
-                  }
-                  inventory {
-                    isInStock
-                    aggregated {
-                      availableToSell
-                    }
-                  }
-                }
-              }
-            }
-          }
-        }
-      `,
-    }),
-    cache: "no-store",
-    signal: AbortSignal.timeout(10000),
-  });
-
-  if (!response.ok) {
-    throw new Error(`BigCommerce HTTP ${response.status}`);
-  }
-
-  const result = await response.json();
-
-  if (result.errors?.length || !result.data) {
-    throw new Error("BigCommerce GraphQL request failed");
-  }
-
-  const products = result.data.site.products.edges;
 
   return (
     <section>
       <h2>Featured instruments</h2>
 
+      {products.length === 0 && (
+        <p>No products found.</p>
+      )}
+
       <ul>
-        {products.map(({ node }: {
-          node: {
-            entityId: number;
-            name: string;
-            sku: string;
-            prices: {
-              price: {
-                value: number;
-                currencyCode: string;
-              };
-            };
-            inventory: {
-              isInStock: boolean;
-              aggregated: {
-                availableToSell: number;
-              } | null;
-            };
-          };
-        }) => {
-          const availableToSell = node.inventory.aggregated?.availableToSell;
-    
+        {products.map((product) => {
+          const price = product.prices?.price;
+
+          const quantity =
+            product.inventory?.aggregated?.availableToSell;
+
+          const inStock = product.inventory?.isInStock;
+
+          const stockStatus =
+            inStock === true
+              ? "In stock"
+              : inStock === false
+                ? "Out of stock"
+                : "Availability unknown";
+
+          const formattedPrice = price
+            ? new Intl.NumberFormat("en-IE", {
+                style: "currency",
+                currency: price.currencyCode,
+              }).format(price.value)
+            : "Price unavailable";
+
           return (
-            <li key={node.entityId}>
-              <strong>{node.name}</strong>
-              <p>{node.sku}</p>
-              <p>{node.prices.price.value} {node.prices.price.currencyCode}</p>
-              <p>{node.inventory.isInStock ? "In Stock" : "Out of Stock"}</p>
+            <li key={product.entityId}>
+              <strong>{product.name}</strong>
+
+              <p>{product.sku}</p>
+              <p>{formattedPrice}</p>
+              <p>{stockStatus}</p>
+
               <p>
-                {availableToSell != null
-                  ? `${availableToSell} available`
-                  : "Quantity not tracked"}
+                {quantity != null
+                  ? `${quantity} available`
+                  : "Quantity unavailable"}
               </p>
             </li>
           );
         })}
-        
       </ul>
     </section>
   );
 }
-
