@@ -1,3 +1,5 @@
+import { Suspense } from "react";
+import ProductList from "@/components/product-list";
 
 export default function Home() {
   return (
@@ -26,6 +28,10 @@ export default function Home() {
           <button type="submit">Search</button>
         </form>
       </section>
+
+      <Suspense fallback={<p>Loading instruments…</p>}>
+        <ProductList />
+      </Suspense>
 
       <footer>
         AXIOM — Solutions Architecture Demonstration
