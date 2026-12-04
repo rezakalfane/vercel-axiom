@@ -121,12 +121,18 @@ export default async function ProductList({
     <section>
       <h2>{heading}</h2>
 
-      <p>
-        Showing {result.products.length} of{" "}
-        {result.totalItems} matching products
-      </p>
+      <div className="catalog-summary">
+        <p>
+          Showing {result.products.length} of{" "}
+          {result.totalItems} matching products
+        </p>
 
-      {(isSearch || after) && <Link href="/">Clear search</Link>}
+        {(isSearch || after) && (
+          <Link href="/" className="clear-search-link">
+            Clear filters
+          </Link>
+        )}
+      </div>
 
       <div className="catalog-layout">
         <FacetSidebar

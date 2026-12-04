@@ -12,26 +12,42 @@ export default async function Home({
   return (
     <main>
       <header className="header">
-        <strong>AXIOM</strong>
-        <Link href="/advisor">
-          AI Advisor
+        <Link href="/" className="brand">
+          AXIOM
         </Link>
-        <span>Industrial Water Analysis</span>
+
+        <nav className="site-nav" aria-label="Primary">
+          <Link href="/" aria-current="page">
+            Product catalog
+          </Link>
+
+          <Link href="/advisor">
+            AI Advisor
+          </Link>
+        </nav>
       </header>
 
       <section className="hero">
-        <p className="eyebrow">PRODUCT DISCOVERY</p>
+        <p className="eyebrow">INDUSTRIAL WATER ANALYSIS · PRODUCT DISCOVERY</p>
 
         <h1>Find the right instrument.</h1>
 
         <p>
-          Discover laboratory and field measurement
-          equipment for industrial water quality.
+          Search the live BigCommerce catalog by keyword, budget, and
+          technical facets, or describe your measurement requirements to
+          the AI Advisor.
         </p>
 
         <Suspense fallback={<p>Loading search…</p>}>
           <SearchForm searchParams={searchParams} />
-        </Suspense> 
+        </Suspense>
+
+        <p className="hero-secondary-cta">
+          Need help translating technical constraints?{" "}
+          <Link href="/advisor" className="inline-action-link">
+            Open the AI Product Advisor →
+          </Link>
+        </p>
       </section>
 
       <Suspense fallback={<p>Loading instruments…</p>}>

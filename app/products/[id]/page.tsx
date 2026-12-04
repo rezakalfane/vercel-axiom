@@ -83,15 +83,20 @@ export default function ProductPage({
   return (
     <main>
       <header className="header">
-        <Link href="/">AXIOM</Link>
-        <Link href="/advisor">
-          AI Advisor
+        <Link href="/" className="brand">
+          AXIOM
         </Link>
-        <span>Industrial Water Analysis</span>
+
+        <nav className="site-nav" aria-label="Primary">
+          <Link href="/">Product catalog</Link>
+          <Link href="/advisor">AI Advisor</Link>
+        </nav>
       </header>
 
-      <p>
-        <Link href="/">Back to catalog</Link>
+      <p className="back-nav">
+        <Link href="/" className="back-link">
+          ← Back to catalog
+        </Link>
       </p>
 
       <Suspense fallback={<p>Loading product…</p>}>

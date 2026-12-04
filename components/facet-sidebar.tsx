@@ -80,26 +80,28 @@ export default function FacetSidebar({
             <fieldset key={field.name}>
               <legend>{field.name}</legend>
 
-              {[...values.values()].map((item) => (
-                <label key={item.value}>
-                  <input
-                    type="checkbox"
-                    name={field.param}
-                    value={item.value}
-                    defaultChecked={
-                      selected.includes(item.value)
-                    }
-                  />
+              <div className="facet-options">
+                {[...values.values()].map((item) => (
+                  <label key={item.value}>
+                    <input
+                      type="checkbox"
+                      name={field.param}
+                      value={item.value}
+                      defaultChecked={
+                        selected.includes(item.value)
+                      }
+                    />
 
-                  <span>{item.value}</span>
+                    <span>{item.value}</span>
 
-                  {facet?.values.some(
-                    (value) => value.value === item.value
-                  ) && (
-                    <small>{item.productCount}</small>
-                  )}
-                </label>
-              ))}
+                    {facet?.values.some(
+                      (value) => value.value === item.value
+                    ) && (
+                      <small>{item.productCount}</small>
+                    )}
+                  </label>
+                ))}
+              </div>
             </fieldset>
           );
         })}

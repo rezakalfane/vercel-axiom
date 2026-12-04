@@ -46,21 +46,29 @@ export function ProductVariants({
       {commercial.variants.edges.length === 0 ? (
         <p>No separate variants available.</p>
       ) : (
-        <div className="variant-list">
+        <div className="variant-list" role="table" aria-label="Product configurations">
+          <div className="variant-row variant-header" role="row">
+            <span role="columnheader">Configuration SKU</span>
+            <span role="columnheader">Price</span>
+            <span role="columnheader">Availability</span>
+            <span role="columnheader">Quantity</span>
+          </div>
+
           {commercial.variants.edges.map(({ node }) => {
             const inventory = formatInventory(node.inventory);
 
             return (
               <div
                 className="variant-row"
+                role="row"
                 key={node.entityId}
               >
-                <strong>{node.sku}</strong>
+                <strong role="cell">{node.sku}</strong>
 
-                <span>{formatMoney(node.prices?.price)}</span>
+                <span role="cell">{formatMoney(node.prices?.price)}</span>
 
-                <span>{inventory.statusLabel}</span>
-                <span>{inventory.quantityLabel}</span>
+                <span role="cell">{inventory.statusLabel}</span>
+                <span role="cell">{inventory.quantityLabel}</span>
               </div>
             );
           })}

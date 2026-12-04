@@ -11,6 +11,7 @@ This roadmap records the current implemented scope of AXIOM, capabilities explic
 - **Phase 4A–4C (AI Product Discovery):** Vercel AI Gateway (`google/gemini-2.5-flash` and `anthropic/claude-sonnet-4.6`), streaming `POST /api/chat` with `AI SDK`, validated read-only `searchProducts` tool reusing native BigCommerce search, bounded multi-step inference (`4` steps / `3` searches), multi-turn tool-part sanitization, deterministic generative product cards with Markdown link/image neutralization, and native catalog navigation (`4C`).
 - **Checkpoint 5A (Comparative AI Evaluation):** Reproducible 10-scenario matched evaluation across both approved models (`scripts/evaluation/5a-scenarios.json`, `scripts/evaluation/5a-run.mjs`, `docs/evaluation/5a-model-comparison.md`, `docs/evaluation/artifacts/5a-results.json`).
 - **Checkpoint 5B Lite (Security, Reliability & Demo Deployment Protection — Local Qualification Complete):** Audited 19 application security boundaries, secrets hygiene, controlled failure/recovery (`scripts/evaluation/5b-security-check.mjs`), and documented Vercel Deployment Protection, WAF rate limiting, AI Gateway budgets, and rollout/rollback procedures (`docs/evaluation/5b-security-and-demo-readiness.md`). Deployed platform controls remain pending owner Dashboard configuration.
+- **Phase 6 (UI & UX Polish and Browser Qualification — Complete):** Unified header and dual-discovery homepage CTA, fixed mobile search input wrapping, added scrollable facet groups and variant table headers, verified 0 overflow and 0 console errors across 4 viewports in Chromium, and verified all 5 live browser journeys (`docs/evaluation/6-ui-ux-qualification.md`).
 
 ---
 
@@ -37,5 +38,4 @@ The repository owner has explicitly deferred the following capabilities to keep 
 
 ## Remaining Assessment Checkpoints
 
-1. **Phase 6 — UI & UX Polish:** Browser visual qualification and targeted responsive polish across catalog, PDP, and advisor views.
-2. **Phase 7 — Deployment Qualification & Assessment Preparation:** Apply owner-controlled Vercel Dashboard protections (Deployment Protection, WAF rate limit, AI Gateway budget), complete pending Preview cache/invalidation and protected-endpoint checks, optional live BigCommerce mutation checks, and final interview walkthrough preparation.
+1. **Phase 7 — Deployment Qualification & Assessment Preparation:** Apply owner-controlled Vercel Dashboard protections (Deployment Protection, WAF rate limit, AI Gateway budget), complete pending Preview cache/invalidation and protected-endpoint checks, optional live BigCommerce mutation checks, and final interview walkthrough preparation.

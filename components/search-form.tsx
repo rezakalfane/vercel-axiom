@@ -24,12 +24,13 @@ export default async function SearchForm({
   const inStock = params.inStock === "true";
 
   return (
-    <form action="/" method="get">
+    <form action="/" method="get" className="search-form">
       <input
         name="q"
         defaultValue={query}
-        placeholder="Search instruments..."
+        placeholder="Search instruments, parameters, or SKU..."
         aria-label="Search instruments"
+        className="search-input"
       />
 
       <input
@@ -40,6 +41,7 @@ export default async function SearchForm({
         aria-label="Maximum price in euros"
         min="0"
         step="0.01"
+        className="price-input"
       />
 
       <label className="stock-filter">
