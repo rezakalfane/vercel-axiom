@@ -1,7 +1,12 @@
 "use client";
 
 import { useChat } from "@ai-sdk/react";
-import { DefaultChatTransport } from "ai";
+import {
+  DefaultChatTransport,
+  type InferUITools,
+  type UIDataTypes,
+  type UIMessage,
+} from "ai";
 
 import {
   useState,
@@ -14,34 +19,51 @@ import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 
 import type { AIModelProfile } from "@/lib/ai-models";
+import { sanitizeMessagesForTransport } from "@/lib/ai-request";
+import type { AdvisorTools } from "@/lib/ai-tools";
 
+import AdvisorProductResults from "@/components/advisor-product-results";
 import styles from "@/app/advisor/advisor.module.css";
 
-const transport = new DefaultChatTransport({
+type AdvisorUIMessage = UIMessage<
+  never,
+  UIDataTypes,
+  InferUITools<AdvisorTools>
+>;
+
+const transport = new DefaultChatTransport<AdvisorUIMessage>({
   api: "/api/chat",
+  prepareSendMessagesRequest({ messages, body }) {
+    return {
+      body: {
+        ...body,
+        messages: sanitizeMessagesForTransport(messages),
+      },
+    };
+  },
 });
 
 const SUGGESTIONS = [
   {
-    title: "Water quality monitoring",
+    title: "Field water quality meters",
     description:
-      "Understand essential measurement parameters.",
+      "Search portable and field-capable instruments in the catalog.",
     prompt:
-      "Which parameters should I monitor for industrial water quality?",
+      "Find instruments suitable for field water quality measurements.",
   },
   {
-    title: "Field instrumentation",
+    title: "Budget-filtered discovery",
     description:
-      "Explore portable measurement technologies.",
+      "Explore water quality meters under €1,500.",
     prompt:
-      "What should I consider when selecting a portable water quality meter?",
+      "Find water quality meters under €1,500 that are in stock.",
   },
   {
-    title: "Industrial processes",
+    title: "SKU lookup",
     description:
-      "Discuss continuous monitoring requirements.",
+      "Check a specific AXIOM instrument and its pricing.",
     prompt:
-      "How should I monitor dissolved oxygen in a wastewater treatment plant?",
+      "Find product AX-PM-003 in the AXIOM catalog.",
   },
   {
     title: "Compare technologies",
@@ -52,17 +74,24 @@ const SUGGESTIONS = [
   },
 ];
 
+const MARKDOWN_COMPONENTS = {
+  img: () => null,
+  a: ({
+    children,
+  }: {
+    children?: React.ReactNode;
+  }) => <span>{children}</span>,
+};
+
 export default function AdvisorChat() {
   const [input, setInput] = useState("");
 
   const [profile, setProfile] =
     useState<AIModelProfile>("fast");
 
-  const bottomRef =
-    useRef<HTMLDivElement>(null);
-
-  const textareaRef =
-    useRef<HTMLTextAreaElement>(null);
+  const bottomRef = useRef<HTMLDivElement>(null);
+  const textareaRef = useRef<HTMLTextAreaElement>(null);
+  const shouldAutoScrollRef = useRef(true);
 
   const {
     messages,
@@ -72,13 +101,12 @@ export default function AdvisorChat() {
     error,
     clearError,
     setMessages,
-  } = useChat({
+  } = useChat<AdvisorUIMessage>({
     transport,
   });
 
   const isBusy =
-    status === "submitted" ||
-    status === "streaming";
+    status === "submitted" || status === "streaming";
 
   const hasMessages = messages.length > 0;
 
@@ -88,22 +116,37 @@ export default function AdvisorChat() {
       message.parts.reduce(
         (length, part) =>
           length +
-          (part.type === "text"
-            ? part.text.length
-            : 0),
+          (part.type === "text" ? part.text.length : 0),
         0
       ),
     0
   );
 
   const historyLimitReached =
-    messages.length >= 20 ||
-    historyLength >= 24000;
+    messages.length >= 20 || historyLength >= 24000;
 
   useEffect(() => {
-    bottomRef.current?.scrollIntoView({
-      behavior: "instant",
+    function handleScroll() {
+      const distanceFromBottom =
+        document.documentElement.scrollHeight -
+        window.scrollY -
+        window.innerHeight;
+      shouldAutoScrollRef.current = distanceFromBottom < 120;
+    }
+
+    window.addEventListener("scroll", handleScroll, {
+      passive: true,
     });
+    return () =>
+      window.removeEventListener("scroll", handleScroll);
+  }, []);
+
+  useEffect(() => {
+    if (shouldAutoScrollRef.current) {
+      bottomRef.current?.scrollIntoView({
+        behavior: "instant",
+      });
+    }
   }, [messages, status]);
 
   async function submitMessage(text: string) {
@@ -119,6 +162,7 @@ export default function AdvisorChat() {
       return;
     }
 
+    shouldAutoScrollRef.current = true;
     clearError();
     setInput("");
 
@@ -132,8 +176,7 @@ export default function AdvisorChat() {
         }
       );
     } catch {
-      // useChat exposes request errors through
-      // its error state.
+      // useChat exposes request errors through its error state.
     }
   }
 
@@ -141,7 +184,6 @@ export default function AdvisorChat() {
     event: FormEvent<HTMLFormElement>
   ) {
     event.preventDefault();
-
     void submitMessage(input);
   }
 
@@ -151,6 +193,7 @@ export default function AdvisorChat() {
     setMessages([]);
     clearError();
     setInput("");
+    shouldAutoScrollRef.current = true;
 
     textareaRef.current?.focus();
   }
@@ -183,13 +226,8 @@ export default function AdvisorChat() {
                 )
               }
             >
-              <option value="fast">
-                Fast
-              </option>
-
-              <option value="advanced">
-                Advanced
-              </option>
+              <option value="fast">Fast</option>
+              <option value="advanced">Advanced</option>
             </select>
           </label>
 
@@ -207,16 +245,14 @@ export default function AdvisorChat() {
       <div className={styles.conversation}>
         {!hasMessages && (
           <div className={styles.emptyState}>
-            <div className={styles.advisorIcon}>
-              ✦
-            </div>
+            <div className={styles.advisorIcon}>✦</div>
 
             <h2>Find the right instrument.</h2>
 
             <p>
-              Describe your application,
-              measurement requirements and
-              operating environment.
+              Describe your application, measurement
+              requirements, budget, and operating environment
+              to search the live AXIOM catalog.
             </p>
 
             <div className={styles.suggestions}>
@@ -226,90 +262,124 @@ export default function AdvisorChat() {
                   type="button"
                   className={styles.suggestion}
                   onClick={() =>
-                    void submitMessage(
-                      suggestion.prompt
-                    )
+                    void submitMessage(suggestion.prompt)
                   }
                   disabled={isBusy}
                 >
-                  <strong>
-                    {suggestion.title}
-                  </strong>
-
-                  <span>
-                    {suggestion.description}
-                  </span>
+                  <strong>{suggestion.title}</strong>
+                  <span>{suggestion.description}</span>
                 </button>
               ))}
             </div>
           </div>
         )}
 
-        {messages.map((message) => (
-          <article
-            key={message.id}
-            className={
-              message.role === "user"
-                ? styles.userMessage
-                : styles.assistantMessage
-            }
-          >
-            <div className={styles.messageAuthor}>
-              {message.role === "user"
-                ? "You"
-                : "AXIOM Advisor"}
-            </div>
+        {messages.map((message, messageIndex) => {
+          const isLastMessage =
+            messageIndex === messages.length - 1;
+          const seenToolCallIds = new Set<string>();
 
-            {message.parts.map((part, index) => {
-              if (part.type !== "text") {
-                return null;
+          return (
+            <article
+              key={message.id}
+              className={
+                message.role === "user"
+                  ? styles.userMessage
+                  : styles.assistantMessage
               }
+            >
+              <div className={styles.messageAuthor}>
+                {message.role === "user"
+                  ? "You"
+                  : "AXIOM Advisor"}
+              </div>
 
-              return (
-                <div
-                  key={`${message.id}-${index}`}
-                  className={styles.markdown}
-                >
-                  {message.role === "user" ? (
-                    <div className={styles.userText}>
-                      {part.text}
-                    </div>
-                  ) : (
-                    <ReactMarkdown
-                      remarkPlugins={[remarkGfm]}
-                      skipHtml
+              {message.parts.map((part, index) => {
+                if (part.type === "text") {
+                  if (!part.text) {
+                    return null;
+                  }
+
+                  return (
+                    <div
+                      key={`${message.id}-text-${index}`}
+                      className={styles.markdown}
                     >
-                      {part.text}
-                    </ReactMarkdown>
-                  )}
-                </div>
-              );
-            })}
-          </article>
-        ))}
+                      {message.role === "user" ? (
+                        <div className={styles.userText}>
+                          {part.text}
+                        </div>
+                      ) : (
+                        <ReactMarkdown
+                          remarkPlugins={[remarkGfm]}
+                          skipHtml
+                          components={MARKDOWN_COMPONENTS}
+                        >
+                          {part.text}
+                        </ReactMarkdown>
+                      )}
+                    </div>
+                  );
+                }
+
+                if (part.type === "tool-searchProducts") {
+                  if (seenToolCallIds.has(part.toolCallId)) {
+                    return null;
+                  }
+                  seenToolCallIds.add(part.toolCallId);
+
+                  if (
+                    part.state === "input-streaming" ||
+                    part.state === "input-available"
+                  ) {
+                    return (
+                      <AdvisorProductResults
+                        key={part.toolCallId}
+                        state={
+                          isBusy && isLastMessage
+                            ? "loading"
+                            : "interrupted"
+                        }
+                      />
+                    );
+                  }
+
+                  if (part.state === "output-available") {
+                    return (
+                      <AdvisorProductResults
+                        key={part.toolCallId}
+                        state="output"
+                        output={part.output}
+                      />
+                    );
+                  }
+
+                  return (
+                    <AdvisorProductResults
+                      key={part.toolCallId}
+                      state="error"
+                    />
+                  );
+                }
+
+                return null;
+              })}
+            </article>
+          );
+        })}
 
         {status === "submitted" && (
-          <div
-            className={styles.loading}
-            role="status"
-          >
+          <div className={styles.loading} role="status">
             <span className={styles.loadingDot} />
             Preparing your response…
           </div>
         )}
 
         {error && (
-          <div
-            className={styles.error}
-            role="alert"
-          >
-            The advisor could not complete
-            the request. Please try again.
-
-            <button
-              type="button"
-              onClick={clearError}
-            >
+          <div className={styles.error} role="alert">
+            The advisor could not complete the request. Please
+            try again.
+            <button type="button" onClick={clearError}>
               Dismiss
             </button>
           </div>
@@ -320,13 +390,9 @@ export default function AdvisorChat() {
 
       <div className={styles.composerArea}>
         {historyLimitReached && (
-          <p
-            className={styles.limitNotice}
-            role="status"
-          >
-            This conversation has reached its
-            context limit. Start a new chat
-            to continue.
+          <p className={styles.limitNotice} role="status">
+            This conversation has reached its context limit.
+            Start a new chat to continue.
           </p>
         )}
 
@@ -340,9 +406,7 @@ export default function AdvisorChat() {
             onChange={(event) =>
               setInput(event.target.value)
             }
-            placeholder={
-              "Describe your measurement requirements…"
-            }
+            placeholder="Describe your measurement requirements…"
             aria-label="Message to AXIOM Advisor"
             maxLength={4000}
             rows={3}
@@ -354,7 +418,6 @@ export default function AdvisorChat() {
                 !event.nativeEvent.isComposing
               ) {
                 event.preventDefault();
-
                 void submitMessage(input);
               }
             }}
@@ -381,9 +444,7 @@ export default function AdvisorChat() {
                 disabled={
                   !input.trim() ||
                   historyLimitReached ||
-                  historyLength +
-                    input.trim().length >
-                    24000
+                  historyLength + input.trim().length > 24000
                 }
               >
                 Send ↑
@@ -393,10 +454,10 @@ export default function AdvisorChat() {
         </form>
 
         <p className={styles.disclaimer}>
-          AI-generated guidance should be
-          verified against manufacturer
-          specifications. Live catalog
-          recommendations are not yet enabled.
+          Live catalog discovery is connected to BigCommerce.
+          Returned products are candidates only; verify
+          technical specifications, variant pricing, and
+          configuration compatibility on each product page.
         </p>
       </div>
     </section>

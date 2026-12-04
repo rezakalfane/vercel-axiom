@@ -10,9 +10,12 @@ export type ChatRequest = {
   profile: AIModelProfile;
 };
 
-const MAX_MESSAGES = 20;
-const MAX_MESSAGE_LENGTH = 4000;
-const MAX_TOTAL_LENGTH = 24000;
+export const MAX_CHAT_BODY_BYTES = 128 * 1024;
+export const MAX_MESSAGES = 20;
+export const MAX_PARTS_PER_MESSAGE = 40;
+export const MAX_USER_MESSAGE_LENGTH = 4000;
+export const MAX_ASSISTANT_MESSAGE_LENGTH = 12000;
+export const MAX_TOTAL_TEXT_LENGTH = 24000;
 
 function isRecord(
   value: unknown
@@ -22,6 +25,58 @@ function isRecord(
     value !== null &&
     !Array.isArray(value)
   );
+}
+
+function isStrippableAssistantPartType(type: string): boolean {
+  return (
+    type.startsWith("tool-") ||
+    type === "dynamic-tool" ||
+    type === "step-start" ||
+    type === "reasoning" ||
+    type === "source-url" ||
+    type === "source-document" ||
+    type === "file"
+  );
+}
+
+export function sanitizeMessagesForTransport(
+  messages: UIMessage[]
+): UIMessage[] {
+  const sanitized: UIMessage[] = [];
+
+  for (const message of messages) {
+    if (
+      message.role !== "user" &&
+      message.role !== "assistant"
+    ) {
+      continue;
+    }
+
+    const textParts = message.parts
+      .filter(
+        (part): part is { type: "text"; text: string } =>
+          part.type === "text" && typeof part.text === "string"
+      )
+      .map((part) => ({
+        type: "text" as const,
+        text: part.text,
+      }));
+
+    if (
+      message.role === "assistant" &&
+      !textParts.some((part) => part.text.trim())
+    ) {
+      continue;
+    }
+
+    sanitized.push({
+      id: message.id,
+      role: message.role,
+      parts: textParts,
+    });
+  }
+
+  return sanitized;
 }
 
 export function parseChatRequest(
@@ -45,72 +100,103 @@ export function parseChatRequest(
     return null;
   }
 
+  // The original final message must be a user message.
+  const originalLast = body.messages[body.messages.length - 1];
+  if (!isRecord(originalLast) || originalLast.role !== "user") {
+    return null;
+  }
+
   const messages: UIMessage[] = [];
   let totalLength = 0;
 
-  for (const message of body.messages) {
+  for (const rawMessage of body.messages) {
     if (
-      !isRecord(message) ||
-      typeof message.id !== "string" ||
-      message.id.length === 0 ||
-      message.id.length > 200 ||
-      (
-        message.role !== "user" &&
-        message.role !== "assistant"
-      ) ||
-      !Array.isArray(message.parts) ||
-      message.parts.length === 0 ||
-      message.parts.length > 20
+      !isRecord(rawMessage) ||
+      typeof rawMessage.id !== "string" ||
+      rawMessage.id.length === 0 ||
+      rawMessage.id.length > 200 ||
+      (rawMessage.role !== "user" &&
+        rawMessage.role !== "assistant") ||
+      !Array.isArray(rawMessage.parts) ||
+      rawMessage.parts.length === 0 ||
+      rawMessage.parts.length > MAX_PARTS_PER_MESSAGE
     ) {
       return null;
     }
 
-    const parts: {
-      type: "text";
-      text: string;
-    }[] = [];
-
+    const textParts: { type: "text"; text: string }[] = [];
     let messageLength = 0;
 
-    for (const part of message.parts) {
-      if (
-        !isRecord(part) ||
-        part.type !== "text" ||
-        typeof part.text !== "string"
-      ) {
+    for (const part of rawMessage.parts) {
+      if (!isRecord(part) || typeof part.type !== "string") {
         return null;
       }
 
-      messageLength += part.text.length;
+      if (part.type === "text") {
+        if (typeof part.text !== "string") {
+          return null;
+        }
 
-      parts.push({
-        type: "text",
-        text: part.text,
-      });
+        messageLength += part.text.length;
+        textParts.push({
+          type: "text",
+          text: part.text,
+        });
+        continue;
+      }
+
+      // User messages may only contain plain text parts (no attachments/files/tools).
+      if (rawMessage.role === "user") {
+        return null;
+      }
+
+      // Assistant messages: strip historical tool outputs and SDK internal parts.
+      if (isStrippableAssistantPartType(part.type)) {
+        continue;
+      }
+
+      return null;
     }
 
-    if (
-      messageLength === 0 ||
-      messageLength > MAX_MESSAGE_LENGTH ||
-      !parts.some(part => part.text.trim())
-    ) {
-      return null;
+    const hasMeaningfulText = textParts.some((part) =>
+      part.text.trim()
+    );
+
+    if (rawMessage.role === "user") {
+      if (
+        !hasMeaningfulText ||
+        messageLength > MAX_USER_MESSAGE_LENGTH
+      ) {
+        return null;
+      }
+    } else {
+      if (!hasMeaningfulText) {
+        // Skip historical assistant messages that only contained tool parts.
+        continue;
+      }
+
+      if (messageLength > MAX_ASSISTANT_MESSAGE_LENGTH) {
+        return null;
+      }
     }
 
     totalLength += messageLength;
 
-    if (totalLength > MAX_TOTAL_LENGTH) {
+    if (totalLength > MAX_TOTAL_TEXT_LENGTH) {
       return null;
     }
 
     messages.push({
-      id: message.id,
-      role: message.role,
-      parts,
+      id: rawMessage.id,
+      role: rawMessage.role,
+      parts: textParts,
     });
   }
 
-  if (messages.at(-1)?.role !== "user") {
+  if (
+    messages.length === 0 ||
+    messages[messages.length - 1]?.role !== "user"
+  ) {
     return null;
   }
 
