@@ -1,34 +1,69 @@
+import { Suspense } from "react";
+import Link from "next/link";
 
-export default function Home() {
+import HomeShowcase from "@/components/home-showcase";
+import ProductList from "@/components/product-list";
+import SearchForm from "@/components/search-form";
+import type { SearchParams } from "@/lib/search-params";
+
+export default async function Home({
+  searchParams,
+}: {
+  searchParams: Promise<SearchParams>;
+}) {
   return (
     <main>
       <header className="header">
-        <strong>AXIOM</strong>
-        <span>Industrial Water Analysis</span>
+        <Link href="/" className="brand">
+          AXIOM
+        </Link>
+
+        <nav className="site-nav" aria-label="Primary">
+          <Link href="/" aria-current="page">
+            Product catalog
+          </Link>
+
+          <Link href="/advisor">
+            AI Advisor
+          </Link>
+        </nav>
       </header>
 
-      <section className="hero">
-        <p className="eyebrow">PRODUCT DISCOVERY</p>
+      <Suspense fallback={null}>
+        <HomeShowcase searchParams={searchParams} />
+      </Suspense>
 
-        <h1>Find the right instrument.</h1>
+      <section id="catalog" className="catalog-search-section">
+        <h2 className="catalog-search-heading">
+          Find the right instrument.
+        </h2>
 
-        <p>
-          Discover laboratory and field measurement
-          equipment for industrial water quality.
+        <p className="catalog-search-subtitle">
+          Search by keyword, budget and technical parameters.
         </p>
 
-        <form action="/">
-          <input
-            name="q"
-            placeholder="Search instruments..."
-            aria-label="Search instruments"
-          />
-          <button type="submit">Search</button>
-        </form>
+        <Suspense fallback={<p className="loading-status">Loading search…</p>}>
+          <SearchForm searchParams={searchParams} />
+        </Suspense>
       </section>
 
-      <footer>
-        AXIOM — Solutions Architecture Demonstration
+      <Suspense
+        fallback={<p className="loading-status">Loading instruments…</p>}
+      >
+        <ProductList searchParams={searchParams} />
+      </Suspense>
+
+      <footer className="site-footer">
+        <div>
+          <strong className="footer-brand">AXIOM</strong>
+          <p className="footer-tagline">
+            Precision instruments. Intelligent discovery.
+          </p>
+        </div>
+
+        <p className="footer-disclosure">
+          Solutions Architecture Demonstration
+        </p>
       </footer>
     </main>
   );

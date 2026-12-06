@@ -1,0 +1,52 @@
+[
+  {
+    "file": "public/images/branding/hero-water-analysis.webp",
+    "width": 2400,
+    "height": 1000,
+    "sourceWidth": 1920,
+    "sourceHeight": 819,
+    "bytes": 268888,
+    "method": "Built-in image generation; center crop / Lanczos resize; WebP quality 88",
+    "illustrative": true
+  },
+  {
+    "file": "public/images/branding/application-field.webp",
+    "width": 1200,
+    "height": 800,
+    "sourceWidth": 1536,
+    "sourceHeight": 1024,
+    "bytes": 237228,
+    "method": "Built-in image generation; center crop / Lanczos resize; WebP quality 88",
+    "illustrative": true
+  },
+  {
+    "file": "public/images/branding/application-laboratory.webp",
+    "width": 1200,
+    "height": 800,
+    "sourceWidth": 1536,
+    "sourceHeight": 1024,
+    "bytes": 99154,
+    "method": "Built-in image generation; center crop / Lanczos resize; WebP quality 88",
+    "illustrative": true
+  },
+  {
+    "file": "public/images/branding/application-industrial.webp",
+    "width": 1200,
+    "height": 800,
+    "sourceWidth": 1536,
+    "sourceHeight": 1024,
+    "bytes": 148158,
+    "method": "Built-in image generation; center crop / Lanczos resize; WebP quality 88",
+    "illustrative": true
+  },
+  {
+    "file": "public/images/branding/banner-ai-advisor.webp",
+    "width": 1600,
+    "height": 800,
+    "sourceWidth": 1774,
+    "sourceHeight": 887,
+    "bytes": 38996,
+    "method": "Built-in image generation; center crop / Lanczos resize; WebP quality 88",
+    "illustrative": true
+  }
+]

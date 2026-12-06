@@ -1,0 +1,23 @@
+# Original photography prompts
+
+Generated using the built-in image generation tool on 4 December 2026. Images depict imagined settings and generic equipment, not certified instruments or actual AXIOM installations. Final WebP exports are resized/cropped to the requested dimensions; native sizes are recorded in ASSET-MANIFEST.json.
+
+## hero-water-analysis
+
+Use case: photorealistic-natural. Original premium editorial commercial photography for AXIOM water analysis. Restrained deep ocean blue #102F3D, petrol #286779, cool neutral light, realistic materials, immaculate but believable. Absolutely no text, lettering, numerals, logos, watermarks or third-party branding anywhere, including equipment, displays and clothing. Not a collage, not a website, no graphics. Generate a wide panoramic image 2400x1000. Modern water treatment hall, stainless steel pipes and filtration vessels on the right, a dark calm water channel in the foreground, subtle daylight through high windows. Left 48 percent deliberately quiet dark navy architectural negative space for later HTML headline overlay. Cinematic but physically credible, clean perspective, no people. Landscape 12:5 framing.
+
+## application-field
+
+Use case: photorealistic-natural. Original premium editorial commercial photography for AXIOM water analysis. Restrained deep ocean blue #102F3D, petrol #286779, cool neutral light, realistic materials, immaculate but believable. Absolutely no text, lettering, numerals, logos, watermarks or third-party branding anywhere, including equipment, displays and clothing. Not a collage, not a website, no graphics. Generate a landscape image 1200x800. Environmental scientist kneeling safely on a gentle riverbank, gloved hand collecting a clear freshwater sample into an unmarked bottle, generic dark petrol portable measuring instrument in open unbranded case nearby. Subject on right-center, face not visible, natural river and reeds, soft morning daylight. Plausible hands and sampling setup. Landscape 3:2.
+
+## application-laboratory
+
+Use case: photorealistic-natural. Original premium editorial commercial photography for AXIOM water analysis. Restrained deep ocean blue #102F3D, petrol #286779, cool neutral light, realistic materials, immaculate but believable. Absolutely no text, lettering, numerals, logos, watermarks or third-party branding anywhere, including equipment, displays and clothing. Not a collage, not a website, no graphics. Generate a landscape image 1200x800. Sophisticated water analysis laboratory, close editorial view of unmarked glass sample vials and a glass beaker with clear water on a clean bench, a generic compact analytical instrument and electrode stand behind, no readable scales on glass. Cool bright window light, immaculate stainless and soft white surfaces, beautiful controlled depth of field. No people. Landscape 3:2.
+
+## application-industrial
+
+Use case: photorealistic-natural. Original premium editorial commercial photography for AXIOM water analysis. Restrained deep ocean blue #102F3D, petrol #286779, cool neutral light, realistic materials, immaculate but believable. Absolutely no text, lettering, numerals, logos, watermarks or third-party branding anywhere, including equipment, displays and clothing. Not a collage, not a website, no graphics. Generate a landscape image 1200x800. Close architectural view of industrial water monitoring infrastructure: stainless steel pipe manifold with a plausible inline sensor assembly and dark unbranded sealed control enclosure, orderly bolts and valve connections, a treatment hall softly behind. No screens with content. Natural cool daylight and restrained petrol accents. No people. Landscape 3:2.
+
+## banner-ai-advisor
+
+Use case: photorealistic-natural. Original premium editorial commercial photography for AXIOM water analysis. Restrained deep ocean blue #102F3D, petrol #286779, cool neutral light, realistic materials, immaculate but believable. Absolutely no text, lettering, numerals, logos, watermarks or third-party branding anywhere, including equipment, displays and clothing. Not a collage, not a website, no graphics. Generate a landscape image 1600x800. A unique generic unbranded portable water-quality instrument with a graphite shell and restrained petrol-blue edge, completely blank dark glass display, a simple probe resting beside it, on a dark blue studio surface. Equipment positioned in right third, left 55 percent generous dark ocean-blue negative space. Precision scientific still-life photography, beautiful soft directional rim lighting, subtle physical reflection. This is illustrative equipment, do not imitate an identifiable manufacturer's product. No robots, brains, circuitry, neon, UI or floating elements. Landscape 2:1.

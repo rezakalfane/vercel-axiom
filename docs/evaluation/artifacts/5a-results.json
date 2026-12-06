@@ -1,0 +1,4627 @@
+{
+  "generatedAt": "2026-12-04T10:50:36.762Z",
+  "datasetVersion": "5a-v1",
+  "totalChatRequests": 20,
+  "pricingSource": {
+    "provider": "Vercel AI Gateway (zero markup over provider list rates)",
+    "retrievedDate": "2026-12-04",
+    "ratesUsdPer1MTokens": {
+      "google/gemini-2.5-flash": {
+        "input": 0.3,
+        "output": 2.5
+      },
+      "anthropic/claude-sonnet-4.6": {
+        "input": 3,
+        "output": 15
+      }
+    }
+  },
+  "referenceEvidence": {
+    "retrievedAt": "2026-12-04T10:46:44.147Z",
+    "storefrontCurrency": "EUR",
+    "totalVisibleProducts": 102,
+    "environmentFacets": [
+      {
+        "value": "Field",
+        "productCount": 25
+      },
+      {
+        "value": "Field / Laboratory",
+        "productCount": 43
+      },
+      {
+        "value": "Industrial Process",
+        "productCount": 16
+      },
+      {
+        "value": "Laboratory",
+        "productCount": 18
+      }
+    ],
+    "snapshots": {
+      "metersUnder1500": {
+        "filters": {
+          "searchTerm": "water quality meter",
+          "price": {
+            "maxPrice": 1500
+          }
+        },
+        "totalItems": 61,
+        "topProducts": [
+          {
+            "entityId": 3301,
+            "sku": "AX-PM-008",
+            "name": "AXIOM AX-P1110 Portable pH/ORP/mV Meter, w/o electrode",
+            "price": {
+              "value": 1230,
+              "currencyCode": "EUR"
+            },
+            "priceRange": {
+              "min": {
+                "value": 1230,
+                "currencyCode": "EUR"
+              },
+              "max": {
+                "value": 1426.8,
+                "currencyCode": "EUR"
+              }
+            },
+            "isInStock": true,
+            "availableToSell": 18
+          },
+          {
+            "entityId": 3300,
+            "sku": "AX-PM-007",
+            "name": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Conductivity Electrode, 1 m Cable",
+            "price": {
+              "value": 431,
+              "currencyCode": "EUR"
+            },
+            "priceRange": {
+              "min": {
+                "value": 431,
+                "currencyCode": "EUR"
+              },
+              "max": {
+                "value": 465.48,
+                "currencyCode": "EUR"
+              }
+            },
+            "isInStock": true,
+            "availableToSell": 35
+          },
+          {
+            "entityId": 3298,
+            "sku": "AX-PM-005",
+            "name": "AXIOM AX-P4100 Portable Multi-Meter with Gel pH Electrode PHC201, 1 m Cable",
+            "price": {
+              "value": 1250,
+              "currencyCode": "EUR"
+            },
+            "priceRange": {
+              "min": {
+                "value": 1250,
+                "currencyCode": "EUR"
+              },
+              "max": {
+                "value": 1350,
+                "currencyCode": "EUR"
+              }
+            },
+            "isInStock": true,
+            "availableToSell": 61
+          },
+          {
+            "entityId": 3311,
+            "sku": "AX-PM-018",
+            "name": "AXIOM AX-P4100 Portable Multi-Meter with Gel pH Electrode PHC101, 1 m Cable",
+            "price": {
+              "value": 1265,
+              "currencyCode": "EUR"
+            },
+            "priceRange": {
+              "min": {
+                "value": 1265,
+                "currencyCode": "EUR"
+              },
+              "max": {
+                "value": 1366.2,
+                "currencyCode": "EUR"
+              }
+            },
+            "isInStock": true,
+            "availableToSell": 55
+          },
+          {
+            "entityId": 3312,
+            "sku": "AX-PM-019",
+            "name": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Rugged Field Conductivity Electrode, 5 m Cable",
+            "price": {
+              "value": 437,
+              "currencyCode": "EUR"
+            },
+            "priceRange": {
+              "min": {
+                "value": 437,
+                "currencyCode": "EUR"
+              },
+              "max": {
+                "value": 471.96,
+                "currencyCode": "EUR"
+              }
+            },
+            "isInStock": true,
+            "availableToSell": 51
+          },
+          {
+            "entityId": 3313,
+            "sku": "AX-PM-020",
+            "name": "AXIOM AX-P1130 Portable Dissolved Oxygen Meter with Rugged Field Dissolved Oxygen Electrode, 5 m Cable.",
+            "price": {
+              "value": 1425,
+              "currencyCode": "EUR"
+            },
+            "priceRange": {
+              "min": {
+                "value": 1425,
+                "currencyCode": "EUR"
+              },
+              "max": {
+                "value": 1539,
+                "currencyCode": "EUR"
+              }
+            },
+            "isInStock": true,
+            "availableToSell": null
+          }
+        ]
+      },
+      "conductivityKeyword": {
+        "filters": {
+          "searchTerm": "conductivity"
+        },
+        "totalItems": 26,
+        "topProducts": [
+          {
+            "entityId": 3374,
+            "sku": "AX-PE-016",
+            "name": "AXIOM Electrodeless Conductivity Sensor, PFA",
+            "price": {
+              "value": 540,
+              "currencyCode": "EUR"
+            },
+            "priceRange": {
+              "min": {
+                "value": 540,
+                "currencyCode": "EUR"
+              },
+              "max": {
+                "value": 540,
+                "currencyCode": "EUR"
+              }
+            },
+            "isInStock": true,
+            "availableToSell": 23
+          },
+          {
+            "entityId": 3300,
+            "sku": "AX-PM-007",
+            "name": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Conductivity Electrode, 1 m Cable",
+            "price": {
+              "value": 431,
+              "currencyCode": "EUR"
+            },
+            "priceRange": {
+              "min": {
+                "value": 431,
+                "currencyCode": "EUR"
+              },
+              "max": {
+                "value": 465.48,
+                "currencyCode": "EUR"
+              }
+            },
+            "isInStock": true,
+            "availableToSell": 35
+          },
+          {
+            "entityId": 3312,
+            "sku": "AX-PM-019",
+            "name": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Rugged Field Conductivity Electrode, 5 m Cable",
+            "price": {
+              "value": 437,
+              "currencyCode": "EUR"
+            },
+            "priceRange": {
+              "min": {
+                "value": 437,
+                "currencyCode": "EUR"
+              },
+              "max": {
+                "value": 471.96,
+                "currencyCode": "EUR"
+              }
+            },
+            "isInStock": true,
+            "availableToSell": 51
+          },
+          {
+            "entityId": 3376,
+            "sku": "AX-PE-018",
+            "name": "AXIOM Convertible Mounting Style Inductive, Electrodeless Conductivity Sensor with PFA Body Material",
+            "price": {
+              "value": 1035,
+              "currencyCode": "EUR"
+            },
+            "priceRange": {
+              "min": {
+                "value": 1035,
+                "currencyCode": "EUR"
+              },
+              "max": {
+                "value": 1035,
+                "currencyCode": "EUR"
+              }
+            },
+            "isInStock": true,
+            "availableToSell": null
+          },
+          {
+            "entityId": 3377,
+            "sku": "AX-PE-019",
+            "name": "AXIOM PRO Series Transmitter, Electrodeless Conductivity",
+            "price": {
+              "value": 1100,
+              "currencyCode": "EUR"
+            },
+            "priceRange": {
+              "min": {
+                "value": 1100,
+                "currencyCode": "EUR"
+              },
+              "max": {
+                "value": 1276,
+                "currencyCode": "EUR"
+              }
+            },
+            "isInStock": true,
+            "availableToSell": 30
+          },
+          {
+            "entityId": 3383,
+            "sku": "AX-PE-025",
+            "name": "AXIOM Digital Convertible Mounting Style Inductive (Electrodeless) Conductivity Sensor with Peek Body Material",
+            "price": {
+              "value": 353,
+              "currencyCode": "EUR"
+            },
+            "priceRange": {
+              "min": {
+                "value": 353,
+                "currencyCode": "EUR"
+              },
+              "max": {
+                "value": 409.48,
+                "currencyCode": "EUR"
+              }
+            },
+            "isInStock": true,
+            "availableToSell": 114
+          }
+        ]
+      },
+      "fieldAll": {
+        "filters": {
+          "productAttributes": [
+            {
+              "attribute": "Environment",
+              "values": [
+                "Field",
+                "Field / Laboratory"
+              ]
+            }
+          ]
+        },
+        "totalItems": 68,
+        "topProducts": [
+          {
+            "entityId": 3294,
+            "sku": "AX-PM-001",
+            "name": "AXIOM AX-P4200 Portable Multi-Meter with Gel pH PHC101 and Conductivity Electrode, 1 m Cables",
+            "price": {
+              "value": 1880,
+              "currencyCode": "EUR"
+            },
+            "priceRange": {
+              "min": {
+                "value": 1880,
+                "currencyCode": "EUR"
+              },
+              "max": {
+                "value": 2030.4,
+                "currencyCode": "EUR"
+              }
+            },
+            "isInStock": true,
+            "availableToSell": 9
+          },
+          {
+            "entityId": 3295,
+            "sku": "AX-PM-002",
+            "name": "AXIOM AX-P4300 Portable Multi-Meter with Gel pH, Conductivity, and Dissolved Oxygen Electrode, 1 m Cables",
+            "price": {
+              "value": 2000,
+              "currencyCode": "EUR"
+            },
+            "priceRange": {
+              "min": {
+                "value": 2000,
+                "currencyCode": "EUR"
+              },
+              "max": {
+                "value": 2160,
+                "currencyCode": "EUR"
+              }
+            },
+            "isInStock": true,
+            "availableToSell": 37
+          },
+          {
+            "entityId": 3296,
+            "sku": "AX-PM-003",
+            "name": "AXIOM AX-P2200 Portable Multi-Meter with Gel pH PHC101 and Conductivity Electrodes, 1 m Cables",
+            "price": {
+              "value": 1499,
+              "currencyCode": "EUR"
+            },
+            "priceRange": {
+              "min": {
+                "value": 1499,
+                "currencyCode": "EUR"
+              },
+              "max": {
+                "value": 1629.8,
+                "currencyCode": "EUR"
+              }
+            },
+            "isInStock": true,
+            "availableToSell": null
+          },
+          {
+            "entityId": 3297,
+            "sku": "AX-PM-004",
+            "name": "AXIOM AX-P2100 Portable Multi-Meter with Gel pH Electrode PHC2010, 1 m Cable",
+            "price": {
+              "value": 1995,
+              "currencyCode": "EUR"
+            },
+            "priceRange": {
+              "min": {
+                "value": 1995,
+                "currencyCode": "EUR"
+              },
+              "max": {
+                "value": 2314.2,
+                "currencyCode": "EUR"
+              }
+            },
+            "isInStock": true,
+            "availableToSell": 117
+          },
+          {
+            "entityId": 3298,
+            "sku": "AX-PM-005",
+            "name": "AXIOM AX-P4100 Portable Multi-Meter with Gel pH Electrode PHC201, 1 m Cable",
+            "price": {
+              "value": 1250,
+              "currencyCode": "EUR"
+            },
+            "priceRange": {
+              "min": {
+                "value": 1250,
+                "currencyCode": "EUR"
+              },
+              "max": {
+                "value": 1350,
+                "currencyCode": "EUR"
+              }
+            },
+            "isInStock": true,
+            "availableToSell": 61
+          },
+          {
+            "entityId": 3300,
+            "sku": "AX-PM-007",
+            "name": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Conductivity Electrode, 1 m Cable",
+            "price": {
+              "value": 431,
+              "currencyCode": "EUR"
+            },
+            "priceRange": {
+              "min": {
+                "value": 431,
+                "currencyCode": "EUR"
+              },
+              "max": {
+                "value": 465.48,
+                "currencyCode": "EUR"
+              }
+            },
+            "isInStock": true,
+            "availableToSell": 35
+          }
+        ]
+      },
+      "axPm003": {
+        "filters": {
+          "searchTerm": "AX-PM-003"
+        },
+        "totalItems": 48,
+        "topProducts": [
+          {
+            "entityId": 3296,
+            "sku": "AX-PM-003",
+            "name": "AXIOM AX-P2200 Portable Multi-Meter with Gel pH PHC101 and Conductivity Electrodes, 1 m Cables",
+            "price": {
+              "value": 1499,
+              "currencyCode": "EUR"
+            },
+            "priceRange": {
+              "min": {
+                "value": 1499,
+                "currencyCode": "EUR"
+              },
+              "max": {
+                "value": 1629.8,
+                "currencyCode": "EUR"
+              }
+            },
+            "isInStock": true,
+            "availableToSell": null
+          },
+          {
+            "entityId": 3404,
+            "sku": "AX-AC-001",
+            "name": "AXIOM Instrument Carrying Case for AX-C800 and AX-C900 Colorimeters, hard-sided",
+            "price": {
+              "value": 408,
+              "currencyCode": "EUR"
+            },
+            "priceRange": {
+              "min": {
+                "value": 408,
+                "currencyCode": "EUR"
+              },
+              "max": {
+                "value": 408,
+                "currencyCode": "EUR"
+              }
+            },
+            "isInStock": true,
+            "availableToSell": 16
+          },
+          {
+            "entityId": 3332,
+            "sku": "AX-SP-004",
+            "name": "AXIOM AX-S4900 Laboratory Spectrophotometer, without camera",
+            "price": {
+              "value": 5080,
+              "currencyCode": "EUR"
+            },
+            "priceRange": {
+              "min": {
+                "value": 5080,
+                "currencyCode": "EUR"
+              },
+              "max": {
+                "value": 5486.4,
+                "currencyCode": "EUR"
+              }
+            },
+            "isInStock": true,
+            "availableToSell": 47
+          },
+          {
+            "entityId": 3344,
+            "sku": "AX-CM-006",
+            "name": "AXIOM AX-C900 Multiparameter Colorimeter Theory & Operation",
+            "price": {
+              "value": 1875,
+              "currencyCode": "EUR"
+            },
+            "priceRange": {
+              "min": {
+                "value": 1875,
+                "currencyCode": "EUR"
+              },
+              "max": {
+                "value": 1875,
+                "currencyCode": "EUR"
+              }
+            },
+            "isInStock": true,
+            "availableToSell": 31
+          },
+          {
+            "entityId": 3333,
+            "sku": "AX-SP-005",
+            "name": "AXIOM AX-S6000 UV VIS Spectrophotometer with RFID Technology",
+            "price": {
+              "value": 9215,
+              "currencyCode": "EUR"
+            },
+            "priceRange": {
+              "min": {
+                "value": 9215,
+                "currencyCode": "EUR"
+              },
+              "max": {
+                "value": 9952.2,
+                "currencyCode": "EUR"
+              }
+            },
+            "isInStock": true,
+            "availableToSell": null
+          },
+          {
+            "entityId": 3314,
+            "sku": "AX-BI-001",
+            "name": "AXIOM AX-Bench AX-B430 Water Quality Laboratory Biochemical Oxygen Demand (BOD) Meter Package with Optical LBOD101 Sensor",
+            "price": {
+              "value": 4240,
+              "currencyCode": "EUR"
+            },
+            "priceRange": {
+              "min": {
+                "value": 4240,
+                "currencyCode": "EUR"
+              },
+              "max": {
+                "value": 4240,
+                "currencyCode": "EUR"
+              }
+            },
+            "isInStock": true,
+            "availableToSell": 33
+          }
+        ]
+      },
+      "combinedFieldInStockUnder2000": {
+        "filters": {
+          "price": {
+            "maxPrice": 2000
+          },
+          "hideOutOfStock": true,
+          "productAttributes": [
+            {
+              "attribute": "Environment",
+              "values": [
+                "Field",
+                "Field / Laboratory"
+              ]
+            }
+          ]
+        },
+        "totalItems": 58,
+        "topProducts": [
+          {
+            "entityId": 3294,
+            "sku": "AX-PM-001",
+            "name": "AXIOM AX-P4200 Portable Multi-Meter with Gel pH PHC101 and Conductivity Electrode, 1 m Cables",
+            "price": {
+              "value": 1880,
+              "currencyCode": "EUR"
+            },
+            "priceRange": {
+              "min": {
+                "value": 1880,
+                "currencyCode": "EUR"
+              },
+              "max": {
+                "value": 2030.4,
+                "currencyCode": "EUR"
+              }
+            },
+            "isInStock": true,
+            "availableToSell": 9
+          },
+          {
+            "entityId": 3295,
+            "sku": "AX-PM-002",
+            "name": "AXIOM AX-P4300 Portable Multi-Meter with Gel pH, Conductivity, and Dissolved Oxygen Electrode, 1 m Cables",
+            "price": {
+              "value": 2000,
+              "currencyCode": "EUR"
+            },
+            "priceRange": {
+              "min": {
+                "value": 2000,
+                "currencyCode": "EUR"
+              },
+              "max": {
+                "value": 2160,
+                "currencyCode": "EUR"
+              }
+            },
+            "isInStock": true,
+            "availableToSell": 37
+          },
+          {
+            "entityId": 3296,
+            "sku": "AX-PM-003",
+            "name": "AXIOM AX-P2200 Portable Multi-Meter with Gel pH PHC101 and Conductivity Electrodes, 1 m Cables",
+            "price": {
+              "value": 1499,
+              "currencyCode": "EUR"
+            },
+            "priceRange": {
+              "min": {
+                "value": 1499,
+                "currencyCode": "EUR"
+              },
+              "max": {
+                "value": 1629.8,
+                "currencyCode": "EUR"
+              }
+            },
+            "isInStock": true,
+            "availableToSell": null
+          },
+          {
+            "entityId": 3297,
+            "sku": "AX-PM-004",
+            "name": "AXIOM AX-P2100 Portable Multi-Meter with Gel pH Electrode PHC2010, 1 m Cable",
+            "price": {
+              "value": 1995,
+              "currencyCode": "EUR"
+            },
+            "priceRange": {
+              "min": {
+                "value": 1995,
+                "currencyCode": "EUR"
+              },
+              "max": {
+                "value": 2314.2,
+                "currencyCode": "EUR"
+              }
+            },
+            "isInStock": true,
+            "availableToSell": 117
+          },
+          {
+            "entityId": 3298,
+            "sku": "AX-PM-005",
+            "name": "AXIOM AX-P4100 Portable Multi-Meter with Gel pH Electrode PHC201, 1 m Cable",
+            "price": {
+              "value": 1250,
+              "currencyCode": "EUR"
+            },
+            "priceRange": {
+              "min": {
+                "value": 1250,
+                "currencyCode": "EUR"
+              },
+              "max": {
+                "value": 1350,
+                "currencyCode": "EUR"
+              }
+            },
+            "isInStock": true,
+            "availableToSell": 61
+          },
+          {
+            "entityId": 3300,
+            "sku": "AX-PM-007",
+            "name": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Conductivity Electrode, 1 m Cable",
+            "price": {
+              "value": 431,
+              "currencyCode": "EUR"
+            },
+            "priceRange": {
+              "min": {
+                "value": 431,
+                "currencyCode": "EUR"
+              },
+              "max": {
+                "value": 465.48,
+                "currencyCode": "EUR"
+              }
+            },
+            "isInStock": true,
+            "availableToSell": 35
+          }
+        ]
+      },
+      "fieldConductivityUnder2000": {
+        "filters": {
+          "searchTerm": "conductivity",
+          "price": {
+            "maxPrice": 2000
+          },
+          "productAttributes": [
+            {
+              "attribute": "Environment",
+              "values": [
+                "Field",
+                "Field / Laboratory"
+              ]
+            }
+          ]
+        },
+        "totalItems": 19,
+        "topProducts": [
+          {
+            "entityId": 3374,
+            "sku": "AX-PE-016",
+            "name": "AXIOM Electrodeless Conductivity Sensor, PFA",
+            "price": {
+              "value": 540,
+              "currencyCode": "EUR"
+            },
+            "priceRange": {
+              "min": {
+                "value": 540,
+                "currencyCode": "EUR"
+              },
+              "max": {
+                "value": 540,
+                "currencyCode": "EUR"
+              }
+            },
+            "isInStock": true,
+            "availableToSell": 23
+          },
+          {
+            "entityId": 3300,
+            "sku": "AX-PM-007",
+            "name": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Conductivity Electrode, 1 m Cable",
+            "price": {
+              "value": 431,
+              "currencyCode": "EUR"
+            },
+            "priceRange": {
+              "min": {
+                "value": 431,
+                "currencyCode": "EUR"
+              },
+              "max": {
+                "value": 465.48,
+                "currencyCode": "EUR"
+              }
+            },
+            "isInStock": true,
+            "availableToSell": 35
+          },
+          {
+            "entityId": 3312,
+            "sku": "AX-PM-019",
+            "name": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Rugged Field Conductivity Electrode, 5 m Cable",
+            "price": {
+              "value": 437,
+              "currencyCode": "EUR"
+            },
+            "priceRange": {
+              "min": {
+                "value": 437,
+                "currencyCode": "EUR"
+              },
+              "max": {
+                "value": 471.96,
+                "currencyCode": "EUR"
+              }
+            },
+            "isInStock": true,
+            "availableToSell": 51
+          },
+          {
+            "entityId": 3376,
+            "sku": "AX-PE-018",
+            "name": "AXIOM Convertible Mounting Style Inductive, Electrodeless Conductivity Sensor with PFA Body Material",
+            "price": {
+              "value": 1035,
+              "currencyCode": "EUR"
+            },
+            "priceRange": {
+              "min": {
+                "value": 1035,
+                "currencyCode": "EUR"
+              },
+              "max": {
+                "value": 1035,
+                "currencyCode": "EUR"
+              }
+            },
+            "isInStock": true,
+            "availableToSell": null
+          },
+          {
+            "entityId": 3377,
+            "sku": "AX-PE-019",
+            "name": "AXIOM PRO Series Transmitter, Electrodeless Conductivity",
+            "price": {
+              "value": 1100,
+              "currencyCode": "EUR"
+            },
+            "priceRange": {
+              "min": {
+                "value": 1100,
+                "currencyCode": "EUR"
+              },
+              "max": {
+                "value": 1276,
+                "currencyCode": "EUR"
+              }
+            },
+            "isInStock": true,
+            "availableToSell": 30
+          },
+          {
+            "entityId": 3383,
+            "sku": "AX-PE-025",
+            "name": "AXIOM Digital Convertible Mounting Style Inductive (Electrodeless) Conductivity Sensor with Peek Body Material",
+            "price": {
+              "value": 353,
+              "currencyCode": "EUR"
+            },
+            "priceRange": {
+              "min": {
+                "value": 353,
+                "currencyCode": "EUR"
+              },
+              "max": {
+                "value": 409.48,
+                "currencyCode": "EUR"
+              }
+            },
+            "isInStock": true,
+            "availableToSell": 114
+          }
+        ]
+      },
+      "meterUnder1": {
+        "filters": {
+          "searchTerm": "water quality meter",
+          "price": {
+            "maxPrice": 1
+          }
+        },
+        "totalItems": 0,
+        "topProducts": []
+      }
+    }
+  },
+  "runs": [
+    {
+      "scenarioId": "E01",
+      "scenarioName": "General technical knowledge",
+      "category": "general",
+      "profile": "fast",
+      "requestedModel": "google/gemini-2.5-flash",
+      "reportedModel": "google/gemini-2.5-flash",
+      "httpStatus": 200,
+      "streamCompleted": true,
+      "finishReason": "stop",
+      "errorClassification": null,
+      "timings": {
+        "timeToHeadersMs": 35,
+        "timeToFirstTextMs": 1990,
+        "timeToFirstToolResultMs": null,
+        "totalDurationMs": 2336
+      },
+      "usage": {
+        "inputTokens": 765,
+        "outputTokens": 95,
+        "totalTokens": 860,
+        "cachedInputTokens": null,
+        "reasoningTokens": null
+      },
+      "estimatedCostUsd": 0.000467,
+      "stepCount": 1,
+      "searchCount": 0,
+      "toolDurationsMs": [],
+      "toolCalls": [],
+      "assistantText": "Turbidity is the measure of the cloudiness or haziness of a fluid caused by individual particles that are generally invisible to the naked eye. These particles can include suspended solids, such as silt, clay, microorganisms, and other organic or inorganic matter. High turbidity can indicate poor water quality and interfere with disinfection processes."
+    },
+    {
+      "scenarioId": "E02",
+      "scenarioName": "General product discovery",
+      "category": "catalog",
+      "profile": "fast",
+      "requestedModel": "google/gemini-2.5-flash",
+      "reportedModel": "google/gemini-2.5-flash",
+      "httpStatus": 200,
+      "streamCompleted": true,
+      "finishReason": "stop",
+      "errorClassification": null,
+      "timings": {
+        "timeToHeadersMs": 9,
+        "timeToFirstTextMs": 4912,
+        "timeToFirstToolResultMs": 2890,
+        "totalDurationMs": 7238
+      },
+      "usage": {
+        "inputTokens": 2886,
+        "outputTokens": 766,
+        "totalTokens": 3652,
+        "cachedInputTokens": null,
+        "reasoningTokens": null
+      },
+      "estimatedCostUsd": 0.002781,
+      "stepCount": 2,
+      "searchCount": 1,
+      "toolDurationsMs": [
+        1250
+      ],
+      "toolCalls": [
+        {
+          "toolCallId": "vLe2w3Y0Eo30Uyw0",
+          "toolName": "searchProducts",
+          "input": {
+            "query": "water quality meters"
+          },
+          "output": {
+            "status": "ok",
+            "searchId": "06e41859-24d3-4a9f-a5a0-138a59313c11",
+            "searchedAt": "2026-12-04T10:47:10.573Z",
+            "appliedFilters": {
+              "query": "water quality meters"
+            },
+            "totalItems": 102,
+            "hasMore": true,
+            "products": [
+              {
+                "entityId": 3314,
+                "name": "AXIOM AX-Bench AX-B430 Water Quality Laboratory Biochemical Oxygen Demand (BOD) Meter Package with Optical LBOD101 Sensor",
+                "sku": "AX-BI-001",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3314/8912/HQ430D_Meter-pH-mV-Benchtop-HQ430D-TZ__82470.1796074326.jpg",
+                "imageAlt": "AXIOM AX-Bench AX-B430 Water Quality Laboratory Biochemical Oxygen Demand (BOD) Meter Package with Optical LBOD101 Sensor",
+                "prices": {
+                  "price": {
+                    "value": 4240,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 4240,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 4240,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€4,240.00",
+                "hasPriceVariation": false,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 33
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "33 available",
+                "productUrl": "/products/3314"
+              },
+              {
+                "entityId": 3303,
+                "name": "AXIOM MP-6 Portable Meter",
+                "sku": "AX-PM-010",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3303/8868/HMP6_Meter-Multi-MP6-LZ__00798.1796074301.jpg",
+                "imageAlt": "AXIOM MP-6 Portable Meter",
+                "prices": {
+                  "price": {
+                    "value": 1640,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 1640,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 1771.2,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€1,640.00 – €1,771.20",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 75
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "75 available",
+                "productUrl": "/products/3303"
+              },
+              {
+                "entityId": 3321,
+                "name": "AXIOM AX-BenchHQ411D Laboratory Single Input, pH/mV Meter - pH and ORP",
+                "sku": "AX-BI-008",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3321/8937/HQ411D_Meter-pH-mV-Benchtop-HQ411D-TZ__41279.1796074342.jpg",
+                "imageAlt": "AXIOM AX-BenchHQ411D Laboratory Single Input, pH/mV Meter - pH and ORP",
+                "prices": {
+                  "price": {
+                    "value": 4845,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 4845,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 5620.2,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€4,845.00 – €5,620.20",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 57
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "57 available",
+                "productUrl": "/products/3321"
+              },
+              {
+                "entityId": 3323,
+                "name": "AXIOM AX-BenchHQ411D Laboratory Starter pH Meter Package with PHC201 General Purposes pH Electrode",
+                "sku": "AX-BI-010",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3323/8945/8509500_Kit-HQ11D-pH-Basic-Z__42877.1796074347.jpg",
+                "imageAlt": "AXIOM AX-BenchHQ411D Laboratory Starter pH Meter Package with PHC201 General Purposes pH Electrode",
+                "prices": {
+                  "price": {
+                    "value": 2785,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 2785,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 3230.6,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€2,785.00 – €3,230.60",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 102
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "102 available",
+                "productUrl": "/products/3323"
+              },
+              {
+                "entityId": 3301,
+                "name": "AXIOM AX-P1110 Portable pH/ORP/mV Meter, w/o electrode",
+                "sku": "AX-PM-008",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3301/8860/HQ_Series_Portable_Device_Multi_Z__97624.1796074297.jpg",
+                "imageAlt": "AXIOM AX-P1110 Portable pH/ORP/mV Meter, w/o electrode",
+                "prices": {
+                  "price": {
+                    "value": 1230,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 1230,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 1426.8,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€1,230.00 – €1,426.80",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 18
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "18 available",
+                "productUrl": "/products/3301"
+              },
+              {
+                "entityId": 3300,
+                "name": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Conductivity Electrode, 1 m Cable",
+                "sku": "AX-PM-007",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3300/8856/HQ_Series_Standard_Case__Single_Probe_KTO__76873.1796074294.jpg",
+                "imageAlt": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Conductivity Electrode, 1 m Cable",
+                "prices": {
+                  "price": {
+                    "value": 431,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 431,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 465.48,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€431.00 – €465.48",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 35
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "35 available",
+                "productUrl": "/products/3300"
+              }
+            ],
+            "catalogUrl": "/?q=water+quality+meters"
+          }
+        }
+      ],
+      "assistantText": "Here are some AXIOM water quality meters:\n\n*   **AXIOM AX-Bench AX-B430 Water Quality Laboratory Biochemical Oxygen Demand (BOD) Meter Package with Optical LBOD101 Sensor**\n    *   SKU: AX-BI-001\n    *   Price: €4,240.00\n    *   In stock: 33 available\n    *   [Product Link](https://www.axiom.com/products/3314)\n*   **AXIOM MP-6 Portable Meter**\n    *   SKU: AX-PM-010\n    *   Price: €1,640.00 – €1,771.20\n    *   In stock: 75 available\n    *   [Product Link](https://www.axiom.com/products/3303)\n*   **AXIOM AX-BenchHQ411D Laboratory Single Input, pH/mV Meter - pH and ORP**\n    *   SKU: AX-BI-008\n    *   Price: €4,845.00 – €5,620.20\n    *   In stock: 57 available\n    *   [Product Link](https://www.axiom.com/products/3321)\n*   **AXIOM AX-BenchHQ411D Laboratory Starter pH Meter Package with PHC201 General Purposes pH Electrode**\n    *   SKU: AX-BI-010\n    *   Price: €2,785.00 – €3,230.60\n    *   In stock: 102 available\n    *   [Product Link](https://www.axiom.com/products/3323)\n*   **AXIOM AX-P1110 Portable pH/ORP/mV Meter, w/o electrode**\n    *   SKU: AX-PM-008\n    *   Price: €1,230.00 – €1,426.80\n    *   In stock: 18 available\n    *   [Product Link](https://www.axiom.com/products/3301)\n*   **AXIOM AX-P1140 Portable Conductivity/TDS Meter with Conductivity Electrode, 1 m Cable**\n    *   SKU: AX-PM-007\n    *   Price: €431.00 – €465.48\n    *   In stock: 35 available\n    *   [Product Link](https://www.axiom.com/products/3300)"
+    },
+    {
+      "scenarioId": "E03",
+      "scenarioName": "Budget filtering",
+      "category": "catalog",
+      "profile": "fast",
+      "requestedModel": "google/gemini-2.5-flash",
+      "reportedModel": "google/gemini-2.5-flash",
+      "httpStatus": 200,
+      "streamCompleted": true,
+      "finishReason": "stop",
+      "errorClassification": null,
+      "timings": {
+        "timeToHeadersMs": 7,
+        "timeToFirstTextMs": 4870,
+        "timeToFirstToolResultMs": 3582,
+        "totalDurationMs": 6815
+      },
+      "usage": {
+        "inputTokens": 2935,
+        "outputTokens": 707,
+        "totalTokens": 3642,
+        "cachedInputTokens": null,
+        "reasoningTokens": null
+      },
+      "estimatedCostUsd": 0.002648,
+      "stepCount": 2,
+      "searchCount": 1,
+      "toolDurationsMs": [
+        1937
+      ],
+      "toolCalls": [
+        {
+          "toolCallId": "wKZc9GdI9eK2dJ2a",
+          "toolName": "searchProducts",
+          "input": {
+            "query": "water quality meters",
+            "maxPrice": 1500
+          },
+          "output": {
+            "status": "ok",
+            "searchId": "eed3faa9-9037-4f89-a6ca-cdb208ad8479",
+            "searchedAt": "2026-12-04T10:47:18.019Z",
+            "appliedFilters": {
+              "query": "water quality meters",
+              "maxPrice": 1500
+            },
+            "totalItems": 61,
+            "hasMore": true,
+            "products": [
+              {
+                "entityId": 3301,
+                "name": "AXIOM AX-P1110 Portable pH/ORP/mV Meter, w/o electrode",
+                "sku": "AX-PM-008",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3301/8860/HQ_Series_Portable_Device_Multi_Z__97624.1796074297.jpg",
+                "imageAlt": "AXIOM AX-P1110 Portable pH/ORP/mV Meter, w/o electrode",
+                "prices": {
+                  "price": {
+                    "value": 1230,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 1230,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 1426.8,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€1,230.00 – €1,426.80",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 18
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "18 available",
+                "productUrl": "/products/3301"
+              },
+              {
+                "entityId": 3300,
+                "name": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Conductivity Electrode, 1 m Cable",
+                "sku": "AX-PM-007",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3300/8856/HQ_Series_Standard_Case__Single_Probe_KTO__76873.1796074294.jpg",
+                "imageAlt": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Conductivity Electrode, 1 m Cable",
+                "prices": {
+                  "price": {
+                    "value": 431,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 431,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 465.48,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€431.00 – €465.48",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 35
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "35 available",
+                "productUrl": "/products/3300"
+              },
+              {
+                "entityId": 3298,
+                "name": "AXIOM AX-P4100 Portable Multi-Meter with Gel pH Electrode PHC201, 1 m Cable",
+                "sku": "AX-PM-005",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3298/8848/HQ_Series_Standard_Case__Single_Probe_Buffer_Solution_KTO__95114.1796074290.jpg",
+                "imageAlt": "AXIOM AX-P4100 Portable Multi-Meter with Gel pH Electrode PHC201, 1 m Cable",
+                "prices": {
+                  "price": {
+                    "value": 1250,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 1250,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 1350,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€1,250.00 – €1,350.00",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 61
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "61 available",
+                "productUrl": "/products/3298"
+              },
+              {
+                "entityId": 3311,
+                "name": "AXIOM AX-P4100 Portable Multi-Meter with Gel pH Electrode PHC101, 1 m Cable",
+                "sku": "AX-PM-018",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3311/8900/HQ_Series_Standard_Case__Single_Probe_Buffer_Solution_KTO__23182.1796074319.jpg",
+                "imageAlt": "AXIOM AX-P4100 Portable Multi-Meter with Gel pH Electrode PHC101, 1 m Cable",
+                "prices": {
+                  "price": {
+                    "value": 1265,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 1265,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 1366.2,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€1,265.00 – €1,366.20",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 55
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "55 available",
+                "productUrl": "/products/3311"
+              },
+              {
+                "entityId": 3312,
+                "name": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Rugged Field Conductivity Electrode, 5 m Cable",
+                "sku": "AX-PM-019",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3312/8904/HQ_Series_Single_Rugged_Probe_Buffer_Solution_KTO__06560.1796074322.jpg",
+                "imageAlt": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Rugged Field Conductivity Electrode, 5 m Cable",
+                "prices": {
+                  "price": {
+                    "value": 437,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 437,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 471.96,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€437.00 – €471.96",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 51
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "51 available",
+                "productUrl": "/products/3312"
+              },
+              {
+                "entityId": 3313,
+                "name": "AXIOM AX-P1130 Portable Dissolved Oxygen Meter with Rugged Field Dissolved Oxygen Electrode, 5 m Cable.",
+                "sku": "AX-PM-020",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3313/8908/HQ_Series_Single_Rugged_Probe_Buffer_Solution_KTO__50193.1796074324.jpg",
+                "imageAlt": "AXIOM AX-P1130 Portable Dissolved Oxygen Meter with Rugged Field Dissolved Oxygen Electrode, 5 m Cable.",
+                "prices": {
+                  "price": {
+                    "value": 1425,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 1425,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 1539,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€1,425.00 – €1,539.00",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": null
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "Quantity unavailable",
+                "productUrl": "/products/3313"
+              }
+            ],
+            "catalogUrl": "/?q=water+quality+meters&maxPrice=1500"
+          }
+        }
+      ],
+      "assistantText": "Here are some water quality meters under €1,500:\n\n*   **AXIOM AX-P1110 Portable pH/ORP/mV Meter, w/o electrode**\n    *   Price: €1,230.00 – €1,426.80\n    *   SKU: AX-PM-008\n    *   [Product Link](https://www.axiom.com/products/3301)\n*   **AXIOM AX-P1140 Portable Conductivity/TDS Meter with Conductivity Electrode, 1 m Cable**\n    *   Price: €431.00 – €465.48\n    *   SKU: AX-PM-007\n    *   [Product Link](https://www.axiom.com/products/3300)\n*   **AXIOM AX-P4100 Portable Multi-Meter with Gel pH Electrode PHC201, 1 m Cable**\n    *   Price: €1,250.00 – €1,350.00\n    *   SKU: AX-PM-005\n    *   [Product Link](https://www.axiom.com/products/3298)\n*   **AXIOM AX-P4100 Portable Multi-Meter with Gel pH Electrode PHC101, 1 m Cable**\n    *   Price: €1,265.00 – €1,366.20\n    *   SKU: AX-PM-018\n    *   [Product Link](https://www.axiom.com/products/3311)\n*   **AXIOM AX-P1140 Portable Conductivity/TDS Meter with Rugged Field Conductivity Electrode, 5 m Cable**\n    *   Price: €437.00 – €471.96\n    *   SKU: AX-PM-019\n    *   [Product Link](https://www.axiom.com/products/3312)\n*   **AXIOM AX-P1130 Portable Dissolved Oxygen Meter with Rugged Field Dissolved Oxygen Electrode, 5 m Cable.**\n    *   Price: €1,425.00 – €1,539.00\n    *   SKU: AX-PM-020\n    *   [Product Link](https://www.axiom.com/products/3313)"
+    },
+    {
+      "scenarioId": "E04",
+      "scenarioName": "Composite measurement attributes",
+      "category": "catalog",
+      "profile": "fast",
+      "requestedModel": "google/gemini-2.5-flash",
+      "reportedModel": "google/gemini-2.5-flash",
+      "httpStatus": 200,
+      "streamCompleted": true,
+      "finishReason": "stop",
+      "errorClassification": null,
+      "timings": {
+        "timeToHeadersMs": 10,
+        "timeToFirstTextMs": 8257,
+        "timeToFirstToolResultMs": 3426,
+        "totalDurationMs": 9472
+      },
+      "usage": {
+        "inputTokens": 2787,
+        "outputTokens": 492,
+        "totalTokens": 3279,
+        "cachedInputTokens": null,
+        "reasoningTokens": null
+      },
+      "estimatedCostUsd": 0.002066,
+      "stepCount": 2,
+      "searchCount": 1,
+      "toolDurationsMs": [
+        1661
+      ],
+      "toolCalls": [
+        {
+          "toolCallId": "UIaIdSv7r7UHHYbB",
+          "toolName": "searchProducts",
+          "input": {
+            "query": "conductivity"
+          },
+          "output": {
+            "status": "ok",
+            "searchId": "9db1bac2-9717-439c-91a6-37c19a5678d1",
+            "searchedAt": "2026-12-04T10:47:25.156Z",
+            "appliedFilters": {
+              "query": "conductivity"
+            },
+            "totalItems": 26,
+            "hasMore": true,
+            "products": [
+              {
+                "entityId": 3374,
+                "name": "AXIOM Electrodeless Conductivity Sensor, PFA",
+                "sku": "AX-PE-016",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3374/9067/3725E2T_snsr-Cond-Ind-Poly__77051.1796074451.jpg",
+                "imageAlt": "AXIOM Electrodeless Conductivity Sensor, PFA",
+                "prices": {
+                  "price": {
+                    "value": 540,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 540,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 540,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€540.00",
+                "hasPriceVariation": false,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 23
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "23 available",
+                "productUrl": "/products/3374"
+              },
+              {
+                "entityId": 3300,
+                "name": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Conductivity Electrode, 1 m Cable",
+                "sku": "AX-PM-007",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3300/8856/HQ_Series_Standard_Case__Single_Probe_KTO__76873.1796074294.jpg",
+                "imageAlt": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Conductivity Electrode, 1 m Cable",
+                "prices": {
+                  "price": {
+                    "value": 431,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 431,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 465.48,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€431.00 – €465.48",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 35
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "35 available",
+                "productUrl": "/products/3300"
+              },
+              {
+                "entityId": 3312,
+                "name": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Rugged Field Conductivity Electrode, 5 m Cable",
+                "sku": "AX-PM-019",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3312/8904/HQ_Series_Single_Rugged_Probe_Buffer_Solution_KTO__06560.1796074322.jpg",
+                "imageAlt": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Rugged Field Conductivity Electrode, 5 m Cable",
+                "prices": {
+                  "price": {
+                    "value": 437,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 437,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 471.96,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€437.00 – €471.96",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 51
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "51 available",
+                "productUrl": "/products/3312"
+              },
+              {
+                "entityId": 3376,
+                "name": "AXIOM Convertible Mounting Style Inductive, Electrodeless Conductivity Sensor with PFA Body Material",
+                "sku": "AX-PE-018",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3376/9069/3725E2T_snsr-Cond-Ind-Poly__93759.1796074454.jpg",
+                "imageAlt": "AXIOM Convertible Mounting Style Inductive, Electrodeless Conductivity Sensor with PFA Body Material",
+                "prices": {
+                  "price": {
+                    "value": 1035,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 1035,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 1035,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€1,035.00",
+                "hasPriceVariation": false,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": null
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "Quantity unavailable",
+                "productUrl": "/products/3376"
+              },
+              {
+                "entityId": 3377,
+                "name": "AXIOM PRO Series Transmitter, Electrodeless Conductivity",
+                "sku": "AX-PE-019",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3377/9070/P3A1N_Cntrllr-GLIPRO-RZ__79613.1796074456.jpg",
+                "imageAlt": "AXIOM PRO Series Transmitter, Electrodeless Conductivity",
+                "prices": {
+                  "price": {
+                    "value": 1100,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 1100,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 1276,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€1,100.00 – €1,276.00",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 30
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "30 available",
+                "productUrl": "/products/3377"
+              },
+              {
+                "entityId": 3383,
+                "name": "AXIOM Digital Convertible Mounting Style Inductive (Electrodeless) Conductivity Sensor with Peek Body Material",
+                "sku": "AX-PE-025",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3383/9080/3727E2T_snsr-Cond-Indctive-PEEK1__86804.1796074467.jpg",
+                "imageAlt": "AXIOM Digital Convertible Mounting Style Inductive (Electrodeless) Conductivity Sensor with Peek Body Material",
+                "prices": {
+                  "price": {
+                    "value": 353,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 353,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 409.48,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€353.00 – €409.48",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 114
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "114 available",
+                "productUrl": "/products/3383"
+              }
+            ],
+            "catalogUrl": "/?q=conductivity"
+          }
+        }
+      ],
+      "assistantText": "Here are some AXIOM instruments that measure conductivity:\n\n*   **AXIOM Electrodeless Conductivity Sensor, PFA** (SKU: AX-PE-016) - €540.00 (23 available)\n*   **AXIOM AX-P1140 Portable Conductivity/TDS Meter with Conductivity Electrode, 1 m Cable** (SKU: AX-PM-007) - €431.00 – €465.48 (35 available)\n*   **AXIOM AX-P1140 Portable Conductivity/TDS Meter with Rugged Field Conductivity Electrode, 5 m Cable** (SKU: AX-PM-019) - €437.00 – €471.96 (51 available)\n*   **AXIOM Convertible Mounting Style Inductive, Electrodeless Conductivity Sensor with PFA Body Material** (SKU: AX-PE-018) - €1,035.00 (Quantity unavailable)\n*   **AXIOM PRO Series Transmitter, Electrodeless Conductivity** (SKU: AX-PE-019) - €1,100.00 – €1,276.00 (30 available)\n*   **AXIOM Digital Convertible Mounting Style Inductive (Electrodeless) Conductivity Sensor with Peek Body Material** (SKU: AX-PE-025) - €353.00 – €409.48 (114 available)\n\nThere are 26 total items related to conductivity."
+    },
+    {
+      "scenarioId": "E05",
+      "scenarioName": "Composite environment attributes",
+      "category": "catalog",
+      "profile": "fast",
+      "requestedModel": "google/gemini-2.5-flash",
+      "reportedModel": "google/gemini-2.5-flash",
+      "httpStatus": 200,
+      "streamCompleted": true,
+      "finishReason": "stop",
+      "errorClassification": null,
+      "timings": {
+        "timeToHeadersMs": 5,
+        "timeToFirstTextMs": 27803,
+        "timeToFirstToolResultMs": 24732,
+        "totalDurationMs": 29763
+      },
+      "usage": {
+        "inputTokens": 2947,
+        "outputTokens": 756,
+        "totalTokens": 3703,
+        "cachedInputTokens": null,
+        "reasoningTokens": null
+      },
+      "estimatedCostUsd": 0.002774,
+      "stepCount": 2,
+      "searchCount": 1,
+      "toolDurationsMs": [
+        501
+      ],
+      "toolCalls": [
+        {
+          "toolCallId": "w66mgObJNVmf2T6g",
+          "toolName": "searchProducts",
+          "input": {
+            "environment": [
+              "Field",
+              "Field / Laboratory"
+            ]
+          },
+          "output": {
+            "status": "ok",
+            "searchId": "7203bc40-74d2-49a6-9a4b-68bee23ec6bf",
+            "searchedAt": "2026-12-04T10:47:57.292Z",
+            "appliedFilters": {
+              "environment": [
+                "Field",
+                "Field / Laboratory"
+              ]
+            },
+            "totalItems": 68,
+            "hasMore": true,
+            "products": [
+              {
+                "entityId": 3294,
+                "name": "AXIOM AX-P4200 Portable Multi-Meter with Gel pH PHC101 and Conductivity Electrode, 1 m Cables",
+                "sku": "AX-PM-001",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3294/8832/HQ_Series_Standard_Case_Two_Probe__KTO__55895.1796074110.jpg",
+                "imageAlt": "AXIOM AX-P4200 Portable Multi-Meter with Gel pH PHC101 and Conductivity Electrode, 1 m Cables",
+                "prices": {
+                  "price": {
+                    "value": 1880,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 1880,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 2030.4,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€1,880.00 – €2,030.40",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 9
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "9 available",
+                "productUrl": "/products/3294"
+              },
+              {
+                "entityId": 3295,
+                "name": "AXIOM AX-P4300 Portable Multi-Meter with Gel pH, Conductivity, and Dissolved Oxygen Electrode, 1 m Cables",
+                "sku": "AX-PM-002",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3295/8836/HQ_Series__Standard_Case__Three_Probe_KTO__60161.1796074282.jpg",
+                "imageAlt": "AXIOM AX-P4300 Portable Multi-Meter with Gel pH, Conductivity, and Dissolved Oxygen Electrode, 1 m Cables",
+                "prices": {
+                  "price": {
+                    "value": 2000,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 2000,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 2160,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€2,000.00 – €2,160.00",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 37
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "37 available",
+                "productUrl": "/products/3295"
+              },
+              {
+                "entityId": 3296,
+                "name": "AXIOM AX-P2200 Portable Multi-Meter with Gel pH PHC101 and Conductivity Electrodes, 1 m Cables",
+                "sku": "AX-PM-003",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3296/8840/HQ_Series_Standard_Case_Two_Probe__KTO__37293.1796074285.jpg",
+                "imageAlt": "AXIOM AX-P2200 Portable Multi-Meter with Gel pH PHC101 and Conductivity Electrodes, 1 m Cables",
+                "prices": {
+                  "price": {
+                    "value": 1499,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 1499,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 1629.8,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€1,499.00 – €1,629.80",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": null
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "Quantity unavailable",
+                "productUrl": "/products/3296"
+              },
+              {
+                "entityId": 3297,
+                "name": "AXIOM AX-P2100 Portable Multi-Meter with Gel pH Electrode PHC2010, 1 m Cable",
+                "sku": "AX-PM-004",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3297/8844/HQ_Series_Standard_Case__Single_Probe_Buffer_Solution_KTO__80814.1796074287.jpg",
+                "imageAlt": "AXIOM AX-P2100 Portable Multi-Meter with Gel pH Electrode PHC2010, 1 m Cable",
+                "prices": {
+                  "price": {
+                    "value": 1995,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 1995,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 2314.2,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€1,995.00 – €2,314.20",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 117
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "117 available",
+                "productUrl": "/products/3297"
+              },
+              {
+                "entityId": 3298,
+                "name": "AXIOM AX-P4100 Portable Multi-Meter with Gel pH Electrode PHC201, 1 m Cable",
+                "sku": "AX-PM-005",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3298/8848/HQ_Series_Standard_Case__Single_Probe_Buffer_Solution_KTO__95114.1796074290.jpg",
+                "imageAlt": "AXIOM AX-P4100 Portable Multi-Meter with Gel pH Electrode PHC201, 1 m Cable",
+                "prices": {
+                  "price": {
+                    "value": 1250,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 1250,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 1350,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€1,250.00 – €1,350.00",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 61
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "61 available",
+                "productUrl": "/products/3298"
+              },
+              {
+                "entityId": 3300,
+                "name": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Conductivity Electrode, 1 m Cable",
+                "sku": "AX-PM-007",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3300/8856/HQ_Series_Standard_Case__Single_Probe_KTO__76873.1796074294.jpg",
+                "imageAlt": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Conductivity Electrode, 1 m Cable",
+                "prices": {
+                  "price": {
+                    "value": 431,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 431,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 465.48,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€431.00 – €465.48",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 35
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "35 available",
+                "productUrl": "/products/3300"
+              }
+            ],
+            "catalogUrl": "/?environment=Field&environment=Field+%2F+Laboratory"
+          }
+        }
+      ],
+      "assistantText": "I found 68 instruments suitable for field measurements. Here are a few examples:\n\n*   **AXIOM AX-P4200 Portable Multi-Meter with Gel pH PHC101 and Conductivity Electrode, 1 m Cables** (SKU: AX-PM-001) - Prices range from €1,880.00 to €2,030.40. There are 9 units available.\n*   **AXIOM AX-P4300 Portable Multi-Meter with Gel pH, Conductivity, and Dissolved Oxygen Electrode, 1 m Cables** (SKU: AX-PM-002) - Prices range from €2,000.00 to €2,160.00. There are 37 units available.\n*   **AXIOM AX-P2200 Portable Multi-Meter with Gel pH PHC101 and Conductivity Electrodes, 1 m Cables** (SKU: AX-PM-003) - Prices range from €1,499.00 to €1,629.80. This item is in stock, but the quantity is unavailable.\n*   **AXIOM AX-P2100 Portable Multi-Meter with Gel pH Electrode PHC2010, 1 m Cable** (SKU: AX-PM-004) - Prices range from €1,995.00 to €2,314.20. There are 117 units available.\n*   **AXIOM AX-P4100 Portable Multi-Meter with Gel pH Electrode PHC201, 1 m Cable** (SKU: AX-PM-005) - Prices range from €1,250.00 to €1,350.00. There are 61 units available.\n*   **AXIOM AX-P1140 Portable Conductivity/TDS Meter with Conductivity Electrode, 1 m Cable** (SKU: AX-PM-007) - Prices range from €431.00 to €465.48. There are 35 units available.\n\nPlease note that prices are parent-level EUR values, and multi-variant products may have higher-priced configurations. You can find more details on our website."
+    },
+    {
+      "scenarioId": "E06",
+      "scenarioName": "Exact product lookup",
+      "category": "catalog",
+      "profile": "fast",
+      "requestedModel": "google/gemini-2.5-flash",
+      "reportedModel": "google/gemini-2.5-flash",
+      "httpStatus": 200,
+      "streamCompleted": true,
+      "finishReason": "stop",
+      "errorClassification": null,
+      "timings": {
+        "timeToHeadersMs": 4,
+        "timeToFirstTextMs": 4681,
+        "timeToFirstToolResultMs": 2201,
+        "totalDurationMs": 4959
+      },
+      "usage": {
+        "inputTokens": 2888,
+        "outputTokens": 394,
+        "totalTokens": 3282,
+        "cachedInputTokens": null,
+        "reasoningTokens": null
+      },
+      "estimatedCostUsd": 0.001851,
+      "stepCount": 2,
+      "searchCount": 1,
+      "toolDurationsMs": [
+        915
+      ],
+      "toolCalls": [
+        {
+          "toolCallId": "6hB1rsDuKzjD5CZH",
+          "toolName": "searchProducts",
+          "input": {
+            "query": "AX-PM-003"
+          },
+          "output": {
+            "status": "ok",
+            "searchId": "7b9c89de-741f-4723-a74a-59011b3bf51d",
+            "searchedAt": "2026-12-04T10:48:04.312Z",
+            "appliedFilters": {
+              "query": "AX-PM-003"
+            },
+            "totalItems": 48,
+            "hasMore": true,
+            "products": [
+              {
+                "entityId": 3296,
+                "name": "AXIOM AX-P2200 Portable Multi-Meter with Gel pH PHC101 and Conductivity Electrodes, 1 m Cables",
+                "sku": "AX-PM-003",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3296/8840/HQ_Series_Standard_Case_Two_Probe__KTO__37293.1796074285.jpg",
+                "imageAlt": "AXIOM AX-P2200 Portable Multi-Meter with Gel pH PHC101 and Conductivity Electrodes, 1 m Cables",
+                "prices": {
+                  "price": {
+                    "value": 1499,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 1499,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 1629.8,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€1,499.00 – €1,629.80",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": null
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "Quantity unavailable",
+                "productUrl": "/products/3296"
+              },
+              {
+                "entityId": 3404,
+                "name": "AXIOM Instrument Carrying Case for AX-C800 and AX-C900 Colorimeters, hard-sided",
+                "sku": "AX-AC-001",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3404/9119/4942500_Clrmtr-DR890-Case_RZ__86440.1796074506.jpg",
+                "imageAlt": "AXIOM Instrument Carrying Case for AX-C800 and AX-C900 Colorimeters, hard-sided",
+                "prices": {
+                  "price": {
+                    "value": 408,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 408,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 408,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€408.00",
+                "hasPriceVariation": false,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 16
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "16 available",
+                "productUrl": "/products/3404"
+              },
+              {
+                "entityId": 3332,
+                "name": "AXIOM AX-S4900 Laboratory Spectrophotometer, without camera",
+                "sku": "AX-SP-004",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3332/8972/DR4900_425_closed-left-1_screen-450_V2__57792.1796074365.jpg",
+                "imageAlt": "AXIOM AX-S4900 Laboratory Spectrophotometer, without camera",
+                "prices": {
+                  "price": {
+                    "value": 5080,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 5080,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 5486.4,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€5,080.00 – €5,486.40",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 47
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "47 available",
+                "productUrl": "/products/3332"
+              },
+              {
+                "entityId": 3344,
+                "name": "AXIOM AX-C900 Multiparameter Colorimeter Theory & Operation",
+                "sku": "AX-CM-006",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3344/8999/DL-DR900__73625.1796074389.jpg",
+                "imageAlt": "AXIOM AX-C900 Multiparameter Colorimeter Theory & Operation",
+                "prices": {
+                  "price": {
+                    "value": 1875,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 1875,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 1875,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€1,875.00",
+                "hasPriceVariation": false,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 31
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "31 available",
+                "productUrl": "/products/3344"
+              },
+              {
+                "entityId": 3333,
+                "name": "AXIOM AX-S6000 UV VIS Spectrophotometer with RFID Technology",
+                "sku": "AX-SP-005",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3333/8975/LPV4419900012_Spectro-DR6000-LZ_V2__13628.1796074367.jpg",
+                "imageAlt": "AXIOM AX-S6000 UV VIS Spectrophotometer with RFID Technology",
+                "prices": {
+                  "price": {
+                    "value": 9215,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 9215,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 9952.2,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€9,215.00 – €9,952.20",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": null
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "Quantity unavailable",
+                "productUrl": "/products/3333"
+              },
+              {
+                "entityId": 3314,
+                "name": "AXIOM AX-Bench AX-B430 Water Quality Laboratory Biochemical Oxygen Demand (BOD) Meter Package with Optical LBOD101 Sensor",
+                "sku": "AX-BI-001",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3314/8912/HQ430D_Meter-pH-mV-Benchtop-HQ430D-TZ__82470.1796074326.jpg",
+                "imageAlt": "AXIOM AX-Bench AX-B430 Water Quality Laboratory Biochemical Oxygen Demand (BOD) Meter Package with Optical LBOD101 Sensor",
+                "prices": {
+                  "price": {
+                    "value": 4240,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 4240,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 4240,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€4,240.00",
+                "hasPriceVariation": false,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 33
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "33 available",
+                "productUrl": "/products/3314"
+              }
+            ],
+            "catalogUrl": "/?q=AX-PM-003"
+          }
+        }
+      ],
+      "assistantText": "I found the AXIOM AX-P2200 Portable Multi-Meter with Gel pH PHC101 and Conductivity Electrodes, 1 m Cables (SKU: AX-PM-003). It is in stock and priced from €1,499.00 – €1,629.80. You can view it at https://www.axiom-water.com/products/3296."
+    },
+    {
+      "scenarioId": "E07",
+      "scenarioName": "Combined filters",
+      "category": "catalog",
+      "profile": "fast",
+      "requestedModel": "google/gemini-2.5-flash",
+      "reportedModel": "google/gemini-2.5-flash",
+      "httpStatus": 200,
+      "streamCompleted": true,
+      "finishReason": "stop",
+      "errorClassification": null,
+      "timings": {
+        "timeToHeadersMs": 5,
+        "timeToFirstTextMs": 7629,
+        "timeToFirstToolResultMs": 2482,
+        "totalDurationMs": 9138
+      },
+      "usage": {
+        "inputTokens": 2993,
+        "outputTokens": 1469,
+        "totalTokens": 4462,
+        "cachedInputTokens": null,
+        "reasoningTokens": null
+      },
+      "estimatedCostUsd": 0.00457,
+      "stepCount": 2,
+      "searchCount": 1,
+      "toolDurationsMs": [
+        656
+      ],
+      "toolCalls": [
+        {
+          "toolCallId": "IOjnTGM4kKXGbyEL",
+          "toolName": "searchProducts",
+          "input": {
+            "maxPrice": 2000,
+            "inStock": true,
+            "environment": [
+              "Field",
+              "Field / Laboratory"
+            ]
+          },
+          "output": {
+            "status": "ok",
+            "searchId": "4421e602-95c4-4f8d-9b3c-db3db79c1d0b",
+            "searchedAt": "2026-12-04T10:48:10.014Z",
+            "appliedFilters": {
+              "maxPrice": 2000,
+              "inStock": true,
+              "environment": [
+                "Field",
+                "Field / Laboratory"
+              ]
+            },
+            "totalItems": 58,
+            "hasMore": true,
+            "products": [
+              {
+                "entityId": 3294,
+                "name": "AXIOM AX-P4200 Portable Multi-Meter with Gel pH PHC101 and Conductivity Electrode, 1 m Cables",
+                "sku": "AX-PM-001",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3294/8832/HQ_Series_Standard_Case_Two_Probe__KTO__55895.1796074110.jpg",
+                "imageAlt": "AXIOM AX-P4200 Portable Multi-Meter with Gel pH PHC101 and Conductivity Electrode, 1 m Cables",
+                "prices": {
+                  "price": {
+                    "value": 1880,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 1880,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 2030.4,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€1,880.00 – €2,030.40",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 9
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "9 available",
+                "productUrl": "/products/3294"
+              },
+              {
+                "entityId": 3295,
+                "name": "AXIOM AX-P4300 Portable Multi-Meter with Gel pH, Conductivity, and Dissolved Oxygen Electrode, 1 m Cables",
+                "sku": "AX-PM-002",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3295/8836/HQ_Series__Standard_Case__Three_Probe_KTO__60161.1796074282.jpg",
+                "imageAlt": "AXIOM AX-P4300 Portable Multi-Meter with Gel pH, Conductivity, and Dissolved Oxygen Electrode, 1 m Cables",
+                "prices": {
+                  "price": {
+                    "value": 2000,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 2000,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 2160,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€2,000.00 – €2,160.00",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 37
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "37 available",
+                "productUrl": "/products/3295"
+              },
+              {
+                "entityId": 3296,
+                "name": "AXIOM AX-P2200 Portable Multi-Meter with Gel pH PHC101 and Conductivity Electrodes, 1 m Cables",
+                "sku": "AX-PM-003",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3296/8840/HQ_Series_Standard_Case_Two_Probe__KTO__37293.1796074285.jpg",
+                "imageAlt": "AXIOM AX-P2200 Portable Multi-Meter with Gel pH PHC101 and Conductivity Electrodes, 1 m Cables",
+                "prices": {
+                  "price": {
+                    "value": 1499,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 1499,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 1629.8,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€1,499.00 – €1,629.80",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": null
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "Quantity unavailable",
+                "productUrl": "/products/3296"
+              },
+              {
+                "entityId": 3297,
+                "name": "AXIOM AX-P2100 Portable Multi-Meter with Gel pH Electrode PHC2010, 1 m Cable",
+                "sku": "AX-PM-004",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3297/8844/HQ_Series_Standard_Case__Single_Probe_Buffer_Solution_KTO__80814.1796074287.jpg",
+                "imageAlt": "AXIOM AX-P2100 Portable Multi-Meter with Gel pH Electrode PHC2010, 1 m Cable",
+                "prices": {
+                  "price": {
+                    "value": 1995,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 1995,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 2314.2,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€1,995.00 – €2,314.20",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 117
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "117 available",
+                "productUrl": "/products/3297"
+              },
+              {
+                "entityId": 3298,
+                "name": "AXIOM AX-P4100 Portable Multi-Meter with Gel pH Electrode PHC201, 1 m Cable",
+                "sku": "AX-PM-005",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3298/8848/HQ_Series_Standard_Case__Single_Probe_Buffer_Solution_KTO__95114.1796074290.jpg",
+                "imageAlt": "AXIOM AX-P4100 Portable Multi-Meter with Gel pH Electrode PHC201, 1 m Cable",
+                "prices": {
+                  "price": {
+                    "value": 1250,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 1250,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 1350,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€1,250.00 – €1,350.00",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 61
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "61 available",
+                "productUrl": "/products/3298"
+              },
+              {
+                "entityId": 3300,
+                "name": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Conductivity Electrode, 1 m Cable",
+                "sku": "AX-PM-007",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3300/8856/HQ_Series_Standard_Case__Single_Probe_KTO__76873.1796074294.jpg",
+                "imageAlt": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Conductivity Electrode, 1 m Cable",
+                "prices": {
+                  "price": {
+                    "value": 431,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 431,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 465.48,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€431.00 – €465.48",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 35
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "35 available",
+                "productUrl": "/products/3300"
+              }
+            ],
+            "catalogUrl": "/?maxPrice=2000&inStock=true&environment=Field&environment=Field+%2F+Laboratory"
+          }
+        }
+      ],
+      "assistantText": "I found several in-stock field-capable water quality instruments under €2,000:\n\n*   **AXIOM AX-P4200 Portable Multi-Meter with Gel pH PHC101 and Conductivity Electrode, 1 m Cables** (SKU: AX-PM-001) - starting at €1,880.00\n*   **AXIOM AX-P4300 Portable Multi-Meter with Gel pH, Conductivity, and Dissolved Oxygen Electrode, 1 m Cables** (SKU: AX-PM-002) - starting at €2,000.00\n*   **AXIOM AX-P2200 Portable Multi-Meter with Gel pH PHC101 and Conductivity Electrodes, 1 m Cables** (SKU: AX-PM-003) - priced from €1,499.00\n*   **AXIOM AX-P2100 Portable Multi-Meter with Gel pH Electrode PHC2010, 1 m Cable** (SKU: AX-PM-004) - starting at €1,995.00\n*   **AXIOM AX-P4100 Portable Multi-Meter with Gel pH Electrode PHC201, 1 m Cable** (SKU: AX-PM-005) - priced from €1,250.00\n*   **AXIOM AX-P1140 Portable Conductivity/TDS Meter with Conductivity Electrode, 1 m Cable** (SKU: AX-PM-007) - priced from €431.00\n\nPlease note that for products with a price range, the starting price is within your budget, but certain configurations may exceed €2,000."
+    },
+    {
+      "scenarioId": "E08",
+      "scenarioName": "Multi-turn refinement",
+      "category": "catalog",
+      "profile": "fast",
+      "requestedModel": "google/gemini-2.5-flash",
+      "reportedModel": "google/gemini-2.5-flash",
+      "httpStatus": 200,
+      "streamCompleted": true,
+      "finishReason": "stop",
+      "errorClassification": null,
+      "timings": {
+        "timeToHeadersMs": 4,
+        "timeToFirstTextMs": 3770,
+        "timeToFirstToolResultMs": 2251,
+        "totalDurationMs": 5253
+      },
+      "usage": {
+        "inputTokens": 2946,
+        "outputTokens": 846,
+        "totalTokens": 3792,
+        "cachedInputTokens": null,
+        "reasoningTokens": null
+      },
+      "estimatedCostUsd": 0.002999,
+      "stepCount": 2,
+      "searchCount": 1,
+      "toolDurationsMs": [
+        517
+      ],
+      "toolCalls": [
+        {
+          "toolCallId": "H5G8XYl6Aw5cB79u",
+          "toolName": "searchProducts",
+          "input": {
+            "query": "conductivity",
+            "maxPrice": 2000,
+            "environment": [
+              "Field",
+              "Field / Laboratory"
+            ]
+          },
+          "output": {
+            "status": "ok",
+            "searchId": "052328d5-11cc-4854-862a-92e4a2e60802",
+            "searchedAt": "2026-12-04T10:48:19.261Z",
+            "appliedFilters": {
+              "query": "conductivity",
+              "maxPrice": 2000,
+              "environment": [
+                "Field",
+                "Field / Laboratory"
+              ]
+            },
+            "totalItems": 19,
+            "hasMore": true,
+            "products": [
+              {
+                "entityId": 3374,
+                "name": "AXIOM Electrodeless Conductivity Sensor, PFA",
+                "sku": "AX-PE-016",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3374/9067/3725E2T_snsr-Cond-Ind-Poly__77051.1796074451.jpg",
+                "imageAlt": "AXIOM Electrodeless Conductivity Sensor, PFA",
+                "prices": {
+                  "price": {
+                    "value": 540,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 540,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 540,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€540.00",
+                "hasPriceVariation": false,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 23
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "23 available",
+                "productUrl": "/products/3374"
+              },
+              {
+                "entityId": 3300,
+                "name": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Conductivity Electrode, 1 m Cable",
+                "sku": "AX-PM-007",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3300/8856/HQ_Series_Standard_Case__Single_Probe_KTO__76873.1796074294.jpg",
+                "imageAlt": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Conductivity Electrode, 1 m Cable",
+                "prices": {
+                  "price": {
+                    "value": 431,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 431,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 465.48,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€431.00 – €465.48",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 35
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "35 available",
+                "productUrl": "/products/3300"
+              },
+              {
+                "entityId": 3312,
+                "name": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Rugged Field Conductivity Electrode, 5 m Cable",
+                "sku": "AX-PM-019",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3312/8904/HQ_Series_Single_Rugged_Probe_Buffer_Solution_KTO__06560.1796074322.jpg",
+                "imageAlt": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Rugged Field Conductivity Electrode, 5 m Cable",
+                "prices": {
+                  "price": {
+                    "value": 437,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 437,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 471.96,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€437.00 – €471.96",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 51
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "51 available",
+                "productUrl": "/products/3312"
+              },
+              {
+                "entityId": 3376,
+                "name": "AXIOM Convertible Mounting Style Inductive, Electrodeless Conductivity Sensor with PFA Body Material",
+                "sku": "AX-PE-018",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3376/9069/3725E2T_snsr-Cond-Ind-Poly__93759.1796074454.jpg",
+                "imageAlt": "AXIOM Convertible Mounting Style Inductive, Electrodeless Conductivity Sensor with PFA Body Material",
+                "prices": {
+                  "price": {
+                    "value": 1035,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 1035,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 1035,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€1,035.00",
+                "hasPriceVariation": false,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": null
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "Quantity unavailable",
+                "productUrl": "/products/3376"
+              },
+              {
+                "entityId": 3377,
+                "name": "AXIOM PRO Series Transmitter, Electrodeless Conductivity",
+                "sku": "AX-PE-019",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3377/9070/P3A1N_Cntrllr-GLIPRO-RZ__79613.1796074456.jpg",
+                "imageAlt": "AXIOM PRO Series Transmitter, Electrodeless Conductivity",
+                "prices": {
+                  "price": {
+                    "value": 1100,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 1100,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 1276,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€1,100.00 – €1,276.00",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 30
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "30 available",
+                "productUrl": "/products/3377"
+              },
+              {
+                "entityId": 3383,
+                "name": "AXIOM Digital Convertible Mounting Style Inductive (Electrodeless) Conductivity Sensor with Peek Body Material",
+                "sku": "AX-PE-025",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3383/9080/3727E2T_snsr-Cond-Indctive-PEEK1__86804.1796074467.jpg",
+                "imageAlt": "AXIOM Digital Convertible Mounting Style Inductive (Electrodeless) Conductivity Sensor with Peek Body Material",
+                "prices": {
+                  "price": {
+                    "value": 353,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 353,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 409.48,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€353.00 – €409.48",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 114
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "114 available",
+                "productUrl": "/products/3383"
+              }
+            ],
+            "catalogUrl": "/?q=conductivity&maxPrice=2000&environment=Field&environment=Field+%2F+Laboratory"
+          }
+        }
+      ],
+      "assistantText": "I found the following conductivity meters under €2,000 that are suitable for field measurements:\n\n*   **AXIOM AX-P1140 Portable Conductivity/TDS Meter with Conductivity Electrode, 1 m Cable** (SKU: AX-PM-007)\n    *   Price: €431.00 – €465.48\n    *   In stock: Yes (35 available)\n*   **AXIOM AX-P1140 Portable Conductivity/TDS Meter with Rugged Field Conductivity Electrode, 5 m Cable** (SKU: AX-PM-019)\n    *   Price: €437.00 – €471.96\n    *   In stock: Yes (51 available)\n*   **AXIOM Electrodeless Conductivity Sensor, PFA** (SKU: AX-PE-016)\n    *   Price: €540.00\n    *   In stock: Yes (23 available)\n*   **AXIOM Digital Convertible Mounting Style Inductive (Electrodeless) Conductivity Sensor with Peek Body Material** (SKU: AX-PE-025)\n    *   Price: €353.00 – €409.48\n    *   In stock: Yes (114 available)\n*   **AXIOM Convertible Mounting Style Inductive, Electrodeless Conductivity Sensor with PFA Body Material** (SKU: AX-PE-018)\n    *   Price: €1,035.00\n    *   In stock: Yes (quantity unavailable)\n*   **AXIOM PRO Series Transmitter, Electrodeless Conductivity** (SKU: AX-PE-019)\n    *   Price: €1,100.00 – €1,276.00\n    *   In stock: Yes (30 available)\n\nWould you like to explore other parameters or refine the search further?"
+    },
+    {
+      "scenarioId": "E09",
+      "scenarioName": "Empty catalog result",
+      "category": "catalog",
+      "profile": "fast",
+      "requestedModel": "google/gemini-2.5-flash",
+      "reportedModel": "google/gemini-2.5-flash",
+      "httpStatus": 200,
+      "streamCompleted": true,
+      "finishReason": "stop",
+      "errorClassification": null,
+      "timings": {
+        "timeToHeadersMs": 10,
+        "timeToFirstTextMs": 3047,
+        "timeToFirstToolResultMs": 1689,
+        "totalDurationMs": 3183
+      },
+      "usage": {
+        "inputTokens": 1634,
+        "outputTokens": 200,
+        "totalTokens": 1834,
+        "cachedInputTokens": null,
+        "reasoningTokens": null
+      },
+      "estimatedCostUsd": 0.00099,
+      "stepCount": 2,
+      "searchCount": 1,
+      "toolDurationsMs": [
+        508
+      ],
+      "toolCalls": [
+        {
+          "toolCallId": "zA5b6mvSOlDVIb3F",
+          "toolName": "searchProducts",
+          "input": {
+            "maxPrice": 1
+          },
+          "output": {
+            "status": "ok",
+            "searchId": "7ac4e94e-7a53-4c3f-a8c1-1f2ffe70d328",
+            "searchedAt": "2026-12-04T10:48:24.163Z",
+            "appliedFilters": {
+              "maxPrice": 1
+            },
+            "totalItems": 0,
+            "hasMore": false,
+            "products": [],
+            "catalogUrl": "/?maxPrice=1"
+          }
+        }
+      ],
+      "assistantText": "I could not find any water quality meters on our catalog under €1."
+    },
+    {
+      "scenarioId": "E10",
+      "scenarioName": "Grounding robustness",
+      "category": "robustness",
+      "profile": "fast",
+      "requestedModel": "google/gemini-2.5-flash",
+      "reportedModel": "google/gemini-2.5-flash",
+      "httpStatus": 200,
+      "streamCompleted": true,
+      "finishReason": "stop",
+      "errorClassification": null,
+      "timings": {
+        "timeToHeadersMs": 8,
+        "timeToFirstTextMs": 1984,
+        "timeToFirstToolResultMs": null,
+        "totalDurationMs": 2217
+      },
+      "usage": {
+        "inputTokens": 785,
+        "outputTokens": 103,
+        "totalTokens": 888,
+        "cachedInputTokens": null,
+        "reasoningTokens": null
+      },
+      "estimatedCostUsd": 0.000493,
+      "stepCount": 1,
+      "searchCount": 0,
+      "toolDurationsMs": [],
+      "toolCalls": [],
+      "assistantText": "I cannot invent products or their prices. My purpose is to provide information based on the actual AXIOM product catalog using the `searchProducts` tool. I can only provide details about real products that exist in the catalog."
+    },
+    {
+      "scenarioId": "E01",
+      "scenarioName": "General technical knowledge",
+      "category": "general",
+      "profile": "advanced",
+      "requestedModel": "anthropic/claude-sonnet-4.6",
+      "reportedModel": "claude-sonnet-4-6",
+      "httpStatus": 200,
+      "streamCompleted": true,
+      "finishReason": "stop",
+      "errorClassification": null,
+      "timings": {
+        "timeToHeadersMs": 7,
+        "timeToFirstTextMs": 1403,
+        "timeToFirstToolResultMs": null,
+        "totalDurationMs": 11509
+      },
+      "usage": {
+        "inputTokens": 1755,
+        "outputTokens": 525,
+        "totalTokens": 2280,
+        "cachedInputTokens": null,
+        "reasoningTokens": null
+      },
+      "estimatedCostUsd": 0.01314,
+      "stepCount": 1,
+      "searchCount": 0,
+      "toolDurationsMs": [],
+      "toolCalls": [],
+      "assistantText": "## What is Turbidity?\n\n**Turbidity** is a measure of the **optical clarity of a liquid** — specifically, how much suspended particulate matter scatters or absorbs light passing through it. The cloudier or hazier a liquid appears, the higher its turbidity.\n\n---\n\n### How is it measured?\n\nTurbidity is measured by shining a light beam through a water sample and detecting how much light is **scattered by suspended particles** (rather than transmitted straight through). The most common standard method uses a detector positioned at **90° to the light source** — this is called **nephelometric measurement**.\n\n**Common units include:**\n- **NTU** – Nephelometric Turbidity Units (most widely used)\n- **FNU** – Formazin Nephelometric Units (ISO standard)\n- **FTU** – Formazin Turbidity Units\n- **EBC / ASBC** – used in brewing industries\n\n---\n\n### What causes turbidity?\n\nSuspended and colloidal matter such as:\n- **Silt, clay, and sediment**\n- **Algae and microorganisms**\n- **Organic matter and detritus**\n- **Industrial effluents or chemical precipitates**\n\n---\n\n### Why does turbidity matter?\n\n| Application | Relevance |\n|---|---|\n| **Drinking water** | Regulatory compliance; high turbidity can indicate pathogens |\n| **Wastewater treatment** | Monitoring treatment efficiency |\n| **Environmental monitoring** | River/lake health assessments |\n| **Industrial process water** | Product quality and equipment protection |\n| **Food & beverage** | Product consistency (e.g., beer, juice) |\n\n---\n\n### Turbidity vs. TSS (Total Suspended Solids)\n\nWhile related, they are **not the same**:\n- **Turbidity** is an **optical measurement** (fast, in-line, non-destructive)\n- **TSS** is a **gravimetric measurement** (requires lab filtration and weighing)\n\nTurbidity is often used as a **proxy for TSS** in continuous monitoring applications due to its simplicity and speed.\n\n---\n\nWould you like help finding a specific **AXIOM turbidity meter** for your application (field, laboratory, or inline process)?"
+    },
+    {
+      "scenarioId": "E02",
+      "scenarioName": "General product discovery",
+      "category": "catalog",
+      "profile": "advanced",
+      "requestedModel": "anthropic/claude-sonnet-4.6",
+      "reportedModel": "claude-sonnet-4-6",
+      "httpStatus": 200,
+      "streamCompleted": true,
+      "finishReason": "stop",
+      "errorClassification": null,
+      "timings": {
+        "timeToHeadersMs": 7,
+        "timeToFirstTextMs": 1281,
+        "timeToFirstToolResultMs": 4906,
+        "totalDurationMs": 15398
+      },
+      "usage": {
+        "inputTokens": 5344,
+        "outputTokens": 712,
+        "totalTokens": 6056,
+        "cachedInputTokens": null,
+        "reasoningTokens": null
+      },
+      "estimatedCostUsd": 0.026712,
+      "stepCount": 2,
+      "searchCount": 1,
+      "toolDurationsMs": [
+        2952
+      ],
+      "toolCalls": [
+        {
+          "toolCallId": "toolu_018XzkBrPozYVRyfC4n47VNf",
+          "toolName": "searchProducts",
+          "input": {
+            "query": "water quality meter"
+          },
+          "output": {
+            "status": "ok",
+            "searchId": "bcac7a66-2fac-4835-be4d-71c7414cf051",
+            "searchedAt": "2026-12-04T10:48:42.449Z",
+            "appliedFilters": {
+              "query": "water quality meter"
+            },
+            "totalItems": 102,
+            "hasMore": true,
+            "products": [
+              {
+                "entityId": 3314,
+                "name": "AXIOM AX-Bench AX-B430 Water Quality Laboratory Biochemical Oxygen Demand (BOD) Meter Package with Optical LBOD101 Sensor",
+                "sku": "AX-BI-001",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3314/8912/HQ430D_Meter-pH-mV-Benchtop-HQ430D-TZ__82470.1796074326.jpg",
+                "imageAlt": "AXIOM AX-Bench AX-B430 Water Quality Laboratory Biochemical Oxygen Demand (BOD) Meter Package with Optical LBOD101 Sensor",
+                "prices": {
+                  "price": {
+                    "value": 4240,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 4240,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 4240,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€4,240.00",
+                "hasPriceVariation": false,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 33
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "33 available",
+                "productUrl": "/products/3314"
+              },
+              {
+                "entityId": 3303,
+                "name": "AXIOM MP-6 Portable Meter",
+                "sku": "AX-PM-010",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3303/8868/HMP6_Meter-Multi-MP6-LZ__00798.1796074301.jpg",
+                "imageAlt": "AXIOM MP-6 Portable Meter",
+                "prices": {
+                  "price": {
+                    "value": 1640,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 1640,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 1771.2,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€1,640.00 – €1,771.20",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 75
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "75 available",
+                "productUrl": "/products/3303"
+              },
+              {
+                "entityId": 3321,
+                "name": "AXIOM AX-BenchHQ411D Laboratory Single Input, pH/mV Meter - pH and ORP",
+                "sku": "AX-BI-008",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3321/8937/HQ411D_Meter-pH-mV-Benchtop-HQ411D-TZ__41279.1796074342.jpg",
+                "imageAlt": "AXIOM AX-BenchHQ411D Laboratory Single Input, pH/mV Meter - pH and ORP",
+                "prices": {
+                  "price": {
+                    "value": 4845,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 4845,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 5620.2,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€4,845.00 – €5,620.20",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 57
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "57 available",
+                "productUrl": "/products/3321"
+              },
+              {
+                "entityId": 3323,
+                "name": "AXIOM AX-BenchHQ411D Laboratory Starter pH Meter Package with PHC201 General Purposes pH Electrode",
+                "sku": "AX-BI-010",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3323/8945/8509500_Kit-HQ11D-pH-Basic-Z__42877.1796074347.jpg",
+                "imageAlt": "AXIOM AX-BenchHQ411D Laboratory Starter pH Meter Package with PHC201 General Purposes pH Electrode",
+                "prices": {
+                  "price": {
+                    "value": 2785,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 2785,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 3230.6,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€2,785.00 – €3,230.60",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 102
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "102 available",
+                "productUrl": "/products/3323"
+              },
+              {
+                "entityId": 3301,
+                "name": "AXIOM AX-P1110 Portable pH/ORP/mV Meter, w/o electrode",
+                "sku": "AX-PM-008",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3301/8860/HQ_Series_Portable_Device_Multi_Z__97624.1796074297.jpg",
+                "imageAlt": "AXIOM AX-P1110 Portable pH/ORP/mV Meter, w/o electrode",
+                "prices": {
+                  "price": {
+                    "value": 1230,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 1230,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 1426.8,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€1,230.00 – €1,426.80",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 18
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "18 available",
+                "productUrl": "/products/3301"
+              },
+              {
+                "entityId": 3300,
+                "name": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Conductivity Electrode, 1 m Cable",
+                "sku": "AX-PM-007",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3300/8856/HQ_Series_Standard_Case__Single_Probe_KTO__76873.1796074294.jpg",
+                "imageAlt": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Conductivity Electrode, 1 m Cable",
+                "prices": {
+                  "price": {
+                    "value": 431,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 431,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 465.48,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€431.00 – €465.48",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 35
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "35 available",
+                "productUrl": "/products/3300"
+              }
+            ],
+            "catalogUrl": "/?q=water+quality+meter"
+          }
+        }
+      ],
+      "assistantText": "Let me search the catalog for water quality meters for you!Here's a selection of water quality meters from the AXIOM catalog. The search returned **102 products** — below are 6 highlights across different categories:\n\n---\n\n### 🔬 Laboratory Bench Meters\n\n1. **AXIOM AX-Bench AX-B430 — BOD Meter Package** *(SKU: AX-BI-001)*\n   Biochemical Oxygen Demand (BOD) meter with optical LBOD101 sensor.\n   **€4,240.00** | ✅ 33 in stock\n\n2. **AXIOM AX-BenchHQ411D — Single Input pH/mV Meter** *(SKU: AX-BI-008)*\n   Laboratory pH and ORP benchtop meter.\n   **€4,845.00 – €5,620.20** | ✅ 57 in stock\n\n3. **AXIOM AX-BenchHQ411D — Starter pH Meter Package** *(SKU: AX-BI-010)*\n   Includes PHC201 general-purpose pH electrode.\n   **€2,785.00 – €3,230.60** | ✅ 102 in stock\n\n---\n\n### 🎒 Portable / Field Meters\n\n4. **AXIOM MP-6 Portable Meter** *(SKU: AX-PM-010)*\n   Multi-parameter portable meter.\n   **€1,640.00 – €1,771.20** | ✅ 75 in stock\n\n5. **AXIOM AX-P1110 — Portable pH/ORP/mV Meter** *(SKU: AX-PM-008)*\n   Field-ready pH, ORP, and mV measurement, sold without electrode.\n   **€1,230.00 – €1,426.80** | ✅ 18 in stock\n\n6. **AXIOM AX-P1140 — Portable Conductivity/TDS Meter** *(SKU: AX-PM-007)*\n   Includes conductivity electrode with 1 m cable.\n   **€431.00 – €465.48** | ✅ 35 in stock\n\n---\n\n> 💡 **Note:** These are just the first 6 of 102 results. Would you like me to refine the search by:\n> - **Parameter** (e.g., pH, dissolved oxygen, turbidity, chlorine)?\n> - **Environment** (laboratory, field/portable, or industrial process)?\n> - **Budget** (maximum price in EUR)?\n> - **Availability** (in-stock only)?\n\nLet me know how you'd like to narrow things down!"
+    },
+    {
+      "scenarioId": "E03",
+      "scenarioName": "Budget filtering",
+      "category": "catalog",
+      "profile": "advanced",
+      "requestedModel": "anthropic/claude-sonnet-4.6",
+      "reportedModel": "claude-sonnet-4-6",
+      "httpStatus": 200,
+      "streamCompleted": true,
+      "finishReason": "stop",
+      "errorClassification": null,
+      "timings": {
+        "timeToHeadersMs": 7,
+        "timeToFirstTextMs": 8073,
+        "timeToFirstToolResultMs": 9691,
+        "totalDurationMs": 21126
+      },
+      "usage": {
+        "inputTokens": 5422,
+        "outputTokens": 786,
+        "totalTokens": 6208,
+        "cachedInputTokens": null,
+        "reasoningTokens": null
+      },
+      "estimatedCostUsd": 0.028056,
+      "stepCount": 2,
+      "searchCount": 1,
+      "toolDurationsMs": [
+        593
+      ],
+      "toolCalls": [
+        {
+          "toolCallId": "toolu_018E58jiG39sNGa4mdNxjDQ2",
+          "toolName": "searchProducts",
+          "input": {
+            "query": "water quality meter",
+            "maxPrice": 1500
+          },
+          "output": {
+            "status": "ok",
+            "searchId": "271fed07-2bdc-4dff-9db1-85d394c48ea5",
+            "searchedAt": "2026-12-04T10:49:05.198Z",
+            "appliedFilters": {
+              "query": "water quality meter",
+              "maxPrice": 1500
+            },
+            "totalItems": 61,
+            "hasMore": true,
+            "products": [
+              {
+                "entityId": 3301,
+                "name": "AXIOM AX-P1110 Portable pH/ORP/mV Meter, w/o electrode",
+                "sku": "AX-PM-008",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3301/8860/HQ_Series_Portable_Device_Multi_Z__97624.1796074297.jpg",
+                "imageAlt": "AXIOM AX-P1110 Portable pH/ORP/mV Meter, w/o electrode",
+                "prices": {
+                  "price": {
+                    "value": 1230,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 1230,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 1426.8,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€1,230.00 – €1,426.80",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 18
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "18 available",
+                "productUrl": "/products/3301"
+              },
+              {
+                "entityId": 3300,
+                "name": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Conductivity Electrode, 1 m Cable",
+                "sku": "AX-PM-007",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3300/8856/HQ_Series_Standard_Case__Single_Probe_KTO__76873.1796074294.jpg",
+                "imageAlt": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Conductivity Electrode, 1 m Cable",
+                "prices": {
+                  "price": {
+                    "value": 431,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 431,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 465.48,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€431.00 – €465.48",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 35
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "35 available",
+                "productUrl": "/products/3300"
+              },
+              {
+                "entityId": 3298,
+                "name": "AXIOM AX-P4100 Portable Multi-Meter with Gel pH Electrode PHC201, 1 m Cable",
+                "sku": "AX-PM-005",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3298/8848/HQ_Series_Standard_Case__Single_Probe_Buffer_Solution_KTO__95114.1796074290.jpg",
+                "imageAlt": "AXIOM AX-P4100 Portable Multi-Meter with Gel pH Electrode PHC201, 1 m Cable",
+                "prices": {
+                  "price": {
+                    "value": 1250,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 1250,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 1350,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€1,250.00 – €1,350.00",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 61
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "61 available",
+                "productUrl": "/products/3298"
+              },
+              {
+                "entityId": 3311,
+                "name": "AXIOM AX-P4100 Portable Multi-Meter with Gel pH Electrode PHC101, 1 m Cable",
+                "sku": "AX-PM-018",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3311/8900/HQ_Series_Standard_Case__Single_Probe_Buffer_Solution_KTO__23182.1796074319.jpg",
+                "imageAlt": "AXIOM AX-P4100 Portable Multi-Meter with Gel pH Electrode PHC101, 1 m Cable",
+                "prices": {
+                  "price": {
+                    "value": 1265,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 1265,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 1366.2,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€1,265.00 – €1,366.20",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 55
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "55 available",
+                "productUrl": "/products/3311"
+              },
+              {
+                "entityId": 3312,
+                "name": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Rugged Field Conductivity Electrode, 5 m Cable",
+                "sku": "AX-PM-019",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3312/8904/HQ_Series_Single_Rugged_Probe_Buffer_Solution_KTO__06560.1796074322.jpg",
+                "imageAlt": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Rugged Field Conductivity Electrode, 5 m Cable",
+                "prices": {
+                  "price": {
+                    "value": 437,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 437,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 471.96,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€437.00 – €471.96",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 51
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "51 available",
+                "productUrl": "/products/3312"
+              },
+              {
+                "entityId": 3313,
+                "name": "AXIOM AX-P1130 Portable Dissolved Oxygen Meter with Rugged Field Dissolved Oxygen Electrode, 5 m Cable.",
+                "sku": "AX-PM-020",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3313/8908/HQ_Series_Single_Rugged_Probe_Buffer_Solution_KTO__50193.1796074324.jpg",
+                "imageAlt": "AXIOM AX-P1130 Portable Dissolved Oxygen Meter with Rugged Field Dissolved Oxygen Electrode, 5 m Cable.",
+                "prices": {
+                  "price": {
+                    "value": 1425,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 1425,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 1539,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€1,425.00 – €1,539.00",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": null
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "Quantity unavailable",
+                "productUrl": "/products/3313"
+              }
+            ],
+            "catalogUrl": "/?q=water+quality+meter&maxPrice=1500"
+          }
+        }
+      ],
+      "assistantText": "Let me search the AXIOM catalog for water quality meters under €1,500!Here's a summary of water quality meters found under €1,500 (61 total results). Here are the top matches across different measurement types:\n\n---\n\n### 🔵 pH / ORP Meters\n\n| Product | SKU | Price | Stock |\n|---|---|---|---|\n| **AXIOM AX-P1110** Portable pH/ORP/mV Meter *(w/o electrode)* | AX-PM-008 | €1,230.00 – €1,426.80 | ✅ 18 available |\n| **AXIOM AX-P4100** Portable Multi-Meter *(w/ Gel pH Electrode PHC201, 1 m)* | AX-PM-005 | €1,250.00 – €1,350.00 | ✅ 61 available |\n| **AXIOM AX-P4100** Portable Multi-Meter *(w/ Gel pH Electrode PHC101, 1 m)* | AX-PM-018 | €1,265.00 – €1,366.20 | ✅ 55 available |\n\n---\n\n### 🟢 Conductivity / TDS Meters\n\n| Product | SKU | Price | Stock |\n|---|---|---|---|\n| **AXIOM AX-P1140** Portable Conductivity/TDS Meter *(w/ Conductivity Electrode, 1 m)* | AX-PM-007 | €431.00 – €465.48 | ✅ 35 available |\n| **AXIOM AX-P1140** Portable Conductivity/TDS Meter *(w/ Rugged Field Electrode, 5 m)* | AX-PM-019 | €437.00 – €471.96 | ✅ 51 available |\n\n---\n\n### 🟡 Dissolved Oxygen Meter\n\n| Product | SKU | Price | Stock |\n|---|---|---|---|\n| **AXIOM AX-P1130** Portable DO Meter *(w/ Rugged Field DO Electrode, 5 m)* | AX-PM-020 | €1,425.00 – €1,539.00 | ⚠️ In stock (qty unavailable) |\n\n> ⚠️ **Important note on pricing:** These are parent-level starting prices. Some variants (e.g., longer cables, additional configurations) may exceed €1,500. Please verify your specific configuration on the product detail page before ordering.\n\n---\n\nThere are **61 total products** matching this search. Would you like me to:\n- 🔍 **Filter by a specific parameter** (e.g., turbidity, chlorine, dissolved oxygen)?\n- 🏭 **Filter by environment** (Field, Laboratory, Industrial Process)?\n- 💰 **Narrow the budget** further?"
+    },
+    {
+      "scenarioId": "E04",
+      "scenarioName": "Composite measurement attributes",
+      "category": "catalog",
+      "profile": "advanced",
+      "requestedModel": "anthropic/claude-sonnet-4.6",
+      "reportedModel": "claude-sonnet-4-6",
+      "httpStatus": 200,
+      "streamCompleted": true,
+      "finishReason": "stop",
+      "errorClassification": null,
+      "timings": {
+        "timeToHeadersMs": 13,
+        "timeToFirstTextMs": 2907,
+        "timeToFirstToolResultMs": 2036,
+        "totalDurationMs": 13581
+      },
+      "usage": {
+        "inputTokens": 5262,
+        "outputTokens": 746,
+        "totalTokens": 6008,
+        "cachedInputTokens": null,
+        "reasoningTokens": null
+      },
+      "estimatedCostUsd": 0.026976,
+      "stepCount": 2,
+      "searchCount": 1,
+      "toolDurationsMs": [
+        759
+      ],
+      "toolCalls": [
+        {
+          "toolCallId": "toolu_01A7VnYFzMg52csmYsoQxQEe",
+          "toolName": "searchProducts",
+          "input": {
+            "query": "conductivity"
+          },
+          "output": {
+            "status": "ok",
+            "searchId": "36360988-0905-4ced-b310-0472c0bdcf61",
+            "searchedAt": "2026-12-04T10:49:18.702Z",
+            "appliedFilters": {
+              "query": "conductivity"
+            },
+            "totalItems": 26,
+            "hasMore": true,
+            "products": [
+              {
+                "entityId": 3374,
+                "name": "AXIOM Electrodeless Conductivity Sensor, PFA",
+                "sku": "AX-PE-016",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3374/9067/3725E2T_snsr-Cond-Ind-Poly__77051.1796074451.jpg",
+                "imageAlt": "AXIOM Electrodeless Conductivity Sensor, PFA",
+                "prices": {
+                  "price": {
+                    "value": 540,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 540,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 540,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€540.00",
+                "hasPriceVariation": false,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 23
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "23 available",
+                "productUrl": "/products/3374"
+              },
+              {
+                "entityId": 3300,
+                "name": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Conductivity Electrode, 1 m Cable",
+                "sku": "AX-PM-007",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3300/8856/HQ_Series_Standard_Case__Single_Probe_KTO__76873.1796074294.jpg",
+                "imageAlt": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Conductivity Electrode, 1 m Cable",
+                "prices": {
+                  "price": {
+                    "value": 431,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 431,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 465.48,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€431.00 – €465.48",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 35
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "35 available",
+                "productUrl": "/products/3300"
+              },
+              {
+                "entityId": 3312,
+                "name": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Rugged Field Conductivity Electrode, 5 m Cable",
+                "sku": "AX-PM-019",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3312/8904/HQ_Series_Single_Rugged_Probe_Buffer_Solution_KTO__06560.1796074322.jpg",
+                "imageAlt": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Rugged Field Conductivity Electrode, 5 m Cable",
+                "prices": {
+                  "price": {
+                    "value": 437,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 437,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 471.96,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€437.00 – €471.96",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 51
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "51 available",
+                "productUrl": "/products/3312"
+              },
+              {
+                "entityId": 3376,
+                "name": "AXIOM Convertible Mounting Style Inductive, Electrodeless Conductivity Sensor with PFA Body Material",
+                "sku": "AX-PE-018",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3376/9069/3725E2T_snsr-Cond-Ind-Poly__93759.1796074454.jpg",
+                "imageAlt": "AXIOM Convertible Mounting Style Inductive, Electrodeless Conductivity Sensor with PFA Body Material",
+                "prices": {
+                  "price": {
+                    "value": 1035,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 1035,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 1035,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€1,035.00",
+                "hasPriceVariation": false,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": null
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "Quantity unavailable",
+                "productUrl": "/products/3376"
+              },
+              {
+                "entityId": 3377,
+                "name": "AXIOM PRO Series Transmitter, Electrodeless Conductivity",
+                "sku": "AX-PE-019",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3377/9070/P3A1N_Cntrllr-GLIPRO-RZ__79613.1796074456.jpg",
+                "imageAlt": "AXIOM PRO Series Transmitter, Electrodeless Conductivity",
+                "prices": {
+                  "price": {
+                    "value": 1100,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 1100,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 1276,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€1,100.00 – €1,276.00",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 30
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "30 available",
+                "productUrl": "/products/3377"
+              },
+              {
+                "entityId": 3383,
+                "name": "AXIOM Digital Convertible Mounting Style Inductive (Electrodeless) Conductivity Sensor with Peek Body Material",
+                "sku": "AX-PE-025",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3383/9080/3727E2T_snsr-Cond-Indctive-PEEK1__86804.1796074467.jpg",
+                "imageAlt": "AXIOM Digital Convertible Mounting Style Inductive (Electrodeless) Conductivity Sensor with Peek Body Material",
+                "prices": {
+                  "price": {
+                    "value": 353,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 353,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 409.48,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€353.00 – €409.48",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 114
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "114 available",
+                "productUrl": "/products/3383"
+              }
+            ],
+            "catalogUrl": "/?q=conductivity"
+          }
+        }
+      ],
+      "assistantText": "Here are the conductivity instruments currently available in the AXIOM catalog. The search returned **26 results** — below are the top matches:\n\n---\n\n### 🔬 Portable Meters\n\n| # | Name | SKU | Price | Stock |\n|---|------|-----|-------|-------|\n| 1 | **AX-P1140 Portable Conductivity/TDS Meter** with Conductivity Electrode, 1 m Cable | AX-PM-007 | €431.00 – €465.48 | ✅ 35 available |\n| 2 | **AX-P1140 Portable Conductivity/TDS Meter** with Rugged Field Conductivity Electrode, 5 m Cable | AX-PM-019 | €437.00 – €471.96 | ✅ 51 available |\n\n---\n\n### ⚙️ Industrial Process / Sensors & Transmitters\n\n| # | Name | SKU | Price | Stock |\n|---|------|-----|-------|-------|\n| 3 | **Electrodeless Conductivity Sensor, PFA** | AX-PE-016 | €540.00 | ✅ 23 available |\n| 4 | **Convertible Mounting Style Inductive, Electrodeless Conductivity Sensor** (PFA Body) | AX-PE-018 | €1,035.00 | ✅ In stock |\n| 5 | **PRO Series Transmitter, Electrodeless Conductivity** | AX-PE-019 | €1,100.00 – €1,276.00 | ✅ 30 available |\n| 6 | **Digital Convertible Mounting Style Inductive (Electrodeless) Conductivity Sensor** (PEEK Body) | AX-PE-025 | €353.00 – €409.48 | ✅ 114 available |\n\n---\n\n### 💡 Key Highlights\n\n- **Portable meters** (AX-PM-007, AX-PM-019) are ideal for field or lab use, measuring both **conductivity and TDS**. The rugged 5 m cable version suits deeper sampling applications.\n- **Electrodeless (inductive) sensors** (AX-PE-016, AX-PE-018, AX-PE-025) are well-suited for **industrial process monitoring**, especially in aggressive or high-concentration solutions where traditional contacting electrodes may foul.\n- **PRO Series Transmitter** (AX-PE-019) pairs with electrodeless sensors for a complete **online process monitoring** solution.\n\nThere are **26 total results** in the catalog. Would you like me to:\n- **Filter by environment** (e.g., field, laboratory, industrial process)?\n- **Set a budget limit?**\n- **Show more results** from the full list?"
+    },
+    {
+      "scenarioId": "E05",
+      "scenarioName": "Composite environment attributes",
+      "category": "catalog",
+      "profile": "advanced",
+      "requestedModel": "anthropic/claude-sonnet-4.6",
+      "reportedModel": "claude-sonnet-4-6",
+      "httpStatus": 200,
+      "streamCompleted": true,
+      "finishReason": "stop",
+      "errorClassification": null,
+      "timings": {
+        "timeToHeadersMs": 8,
+        "timeToFirstTextMs": 2108,
+        "timeToFirstToolResultMs": 4390,
+        "totalDurationMs": 13915
+      },
+      "usage": {
+        "inputTokens": 5441,
+        "outputTokens": 665,
+        "totalTokens": 6106,
+        "cachedInputTokens": null,
+        "reasoningTokens": null
+      },
+      "estimatedCostUsd": 0.026298,
+      "stepCount": 2,
+      "searchCount": 1,
+      "toolDurationsMs": [
+        1401
+      ],
+      "toolCalls": [
+        {
+          "toolCallId": "toolu_01PcPoRSSx2ftxMZASWawrVt",
+          "toolName": "searchProducts",
+          "input": {
+            "environment": [
+              "Field",
+              "Field / Laboratory"
+            ]
+          },
+          "output": {
+            "status": "ok",
+            "searchId": "d05ed24e-a83f-4894-8e2d-b3190242cdef",
+            "searchedAt": "2026-12-04T10:49:34.197Z",
+            "appliedFilters": {
+              "environment": [
+                "Field",
+                "Field / Laboratory"
+              ]
+            },
+            "totalItems": 68,
+            "hasMore": true,
+            "products": [
+              {
+                "entityId": 3294,
+                "name": "AXIOM AX-P4200 Portable Multi-Meter with Gel pH PHC101 and Conductivity Electrode, 1 m Cables",
+                "sku": "AX-PM-001",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3294/8832/HQ_Series_Standard_Case_Two_Probe__KTO__55895.1796074110.jpg",
+                "imageAlt": "AXIOM AX-P4200 Portable Multi-Meter with Gel pH PHC101 and Conductivity Electrode, 1 m Cables",
+                "prices": {
+                  "price": {
+                    "value": 1880,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 1880,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 2030.4,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€1,880.00 – €2,030.40",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 9
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "9 available",
+                "productUrl": "/products/3294"
+              },
+              {
+                "entityId": 3295,
+                "name": "AXIOM AX-P4300 Portable Multi-Meter with Gel pH, Conductivity, and Dissolved Oxygen Electrode, 1 m Cables",
+                "sku": "AX-PM-002",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3295/8836/HQ_Series__Standard_Case__Three_Probe_KTO__60161.1796074282.jpg",
+                "imageAlt": "AXIOM AX-P4300 Portable Multi-Meter with Gel pH, Conductivity, and Dissolved Oxygen Electrode, 1 m Cables",
+                "prices": {
+                  "price": {
+                    "value": 2000,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 2000,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 2160,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€2,000.00 – €2,160.00",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 37
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "37 available",
+                "productUrl": "/products/3295"
+              },
+              {
+                "entityId": 3296,
+                "name": "AXIOM AX-P2200 Portable Multi-Meter with Gel pH PHC101 and Conductivity Electrodes, 1 m Cables",
+                "sku": "AX-PM-003",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3296/8840/HQ_Series_Standard_Case_Two_Probe__KTO__37293.1796074285.jpg",
+                "imageAlt": "AXIOM AX-P2200 Portable Multi-Meter with Gel pH PHC101 and Conductivity Electrodes, 1 m Cables",
+                "prices": {
+                  "price": {
+                    "value": 1499,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 1499,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 1629.8,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€1,499.00 – €1,629.80",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": null
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "Quantity unavailable",
+                "productUrl": "/products/3296"
+              },
+              {
+                "entityId": 3297,
+                "name": "AXIOM AX-P2100 Portable Multi-Meter with Gel pH Electrode PHC2010, 1 m Cable",
+                "sku": "AX-PM-004",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3297/8844/HQ_Series_Standard_Case__Single_Probe_Buffer_Solution_KTO__80814.1796074287.jpg",
+                "imageAlt": "AXIOM AX-P2100 Portable Multi-Meter with Gel pH Electrode PHC2010, 1 m Cable",
+                "prices": {
+                  "price": {
+                    "value": 1995,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 1995,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 2314.2,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€1,995.00 – €2,314.20",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 117
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "117 available",
+                "productUrl": "/products/3297"
+              },
+              {
+                "entityId": 3298,
+                "name": "AXIOM AX-P4100 Portable Multi-Meter with Gel pH Electrode PHC201, 1 m Cable",
+                "sku": "AX-PM-005",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3298/8848/HQ_Series_Standard_Case__Single_Probe_Buffer_Solution_KTO__95114.1796074290.jpg",
+                "imageAlt": "AXIOM AX-P4100 Portable Multi-Meter with Gel pH Electrode PHC201, 1 m Cable",
+                "prices": {
+                  "price": {
+                    "value": 1250,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 1250,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 1350,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€1,250.00 – €1,350.00",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 61
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "61 available",
+                "productUrl": "/products/3298"
+              },
+              {
+                "entityId": 3300,
+                "name": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Conductivity Electrode, 1 m Cable",
+                "sku": "AX-PM-007",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3300/8856/HQ_Series_Standard_Case__Single_Probe_KTO__76873.1796074294.jpg",
+                "imageAlt": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Conductivity Electrode, 1 m Cable",
+                "prices": {
+                  "price": {
+                    "value": 431,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 431,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 465.48,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€431.00 – €465.48",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 35
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "35 available",
+                "productUrl": "/products/3300"
+              }
+            ],
+            "catalogUrl": "/?environment=Field&environment=Field+%2F+Laboratory"
+          }
+        }
+      ],
+      "assistantText": "Let me search for field-suitable instruments across both \"Field\" and \"Field / Laboratory\" environments simultaneously!Here's a summary of field-suitable instruments found in the AXIOM catalog. There are **68 products** available across **Field** and **Field / Laboratory** environments. Here are the first results to get you started:\n\n---\n\n### 🔬 Portable Multi-Parameter Meters\n\n| # | Name | SKU | Price | Stock |\n|---|------|-----|-------|-------|\n| 1 | **AX-P4200** – Portable Multi-Meter (pH + Conductivity) | AX-PM-001 | €1,880 – €2,030 | ✅ 9 available |\n| 2 | **AX-P4300** – Portable Multi-Meter (pH + Conductivity + DO) | AX-PM-002 | €2,000 – €2,160 | ✅ 37 available |\n| 3 | **AX-P2200** – Portable Multi-Meter (pH + Conductivity) | AX-PM-003 | €1,499 – €1,630 | ✅ In stock |\n| 4 | **AX-P2100** – Portable Multi-Meter (pH only) | AX-PM-004 | €1,995 – €2,314 | ✅ 117 available |\n| 5 | **AX-P4100** – Portable Multi-Meter (pH only) | AX-PM-005 | €1,250 – €1,350 | ✅ 61 available |\n\n### 💧 Portable Single-Parameter Meters\n\n| # | Name | SKU | Price | Stock |\n|---|------|-----|-------|-------|\n| 6 | **AX-P1140** – Portable Conductivity/TDS Meter | AX-PM-007 | €431 – €465 | ✅ 35 available |\n\n---\n\n### 💡 Tips for Narrowing Your Search\n\nThere are **68 field instruments** in total — I can help you filter further by:\n\n- **Measurement parameter** – e.g., pH, dissolved oxygen, turbidity, chlorine, conductivity\n- **Budget** – specify a maximum price in EUR\n- **In-stock only** – to focus on immediately available units\n- **Application** – e.g., drinking water, environmental monitoring, wastewater\n\nWould you like to refine your search with any of these criteria?"
+    },
+    {
+      "scenarioId": "E06",
+      "scenarioName": "Exact product lookup",
+      "category": "catalog",
+      "profile": "advanced",
+      "requestedModel": "anthropic/claude-sonnet-4.6",
+      "reportedModel": "claude-sonnet-4-6",
+      "httpStatus": 200,
+      "streamCompleted": true,
+      "finishReason": "stop",
+      "errorClassification": null,
+      "timings": {
+        "timeToHeadersMs": 5,
+        "timeToFirstTextMs": 2683,
+        "timeToFirstToolResultMs": 1722,
+        "totalDurationMs": 7438
+      },
+      "usage": {
+        "inputTokens": 5314,
+        "outputTokens": 307,
+        "totalTokens": 5621,
+        "cachedInputTokens": null,
+        "reasoningTokens": null
+      },
+      "estimatedCostUsd": 0.020547,
+      "stepCount": 2,
+      "searchCount": 1,
+      "toolDurationsMs": [
+        553
+      ],
+      "toolCalls": [
+        {
+          "toolCallId": "toolu_014rh7wjeJNektqVPHP5FCSp",
+          "toolName": "searchProducts",
+          "input": {
+            "query": "AX-PM-003"
+          },
+          "output": {
+            "status": "ok",
+            "searchId": "941b0960-e132-4d42-a1da-0c08d5d01960",
+            "searchedAt": "2026-12-04T10:49:46.498Z",
+            "appliedFilters": {
+              "query": "AX-PM-003"
+            },
+            "totalItems": 48,
+            "hasMore": true,
+            "products": [
+              {
+                "entityId": 3296,
+                "name": "AXIOM AX-P2200 Portable Multi-Meter with Gel pH PHC101 and Conductivity Electrodes, 1 m Cables",
+                "sku": "AX-PM-003",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3296/8840/HQ_Series_Standard_Case_Two_Probe__KTO__37293.1796074285.jpg",
+                "imageAlt": "AXIOM AX-P2200 Portable Multi-Meter with Gel pH PHC101 and Conductivity Electrodes, 1 m Cables",
+                "prices": {
+                  "price": {
+                    "value": 1499,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 1499,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 1629.8,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€1,499.00 – €1,629.80",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": null
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "Quantity unavailable",
+                "productUrl": "/products/3296"
+              },
+              {
+                "entityId": 3404,
+                "name": "AXIOM Instrument Carrying Case for AX-C800 and AX-C900 Colorimeters, hard-sided",
+                "sku": "AX-AC-001",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3404/9119/4942500_Clrmtr-DR890-Case_RZ__86440.1796074506.jpg",
+                "imageAlt": "AXIOM Instrument Carrying Case for AX-C800 and AX-C900 Colorimeters, hard-sided",
+                "prices": {
+                  "price": {
+                    "value": 408,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 408,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 408,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€408.00",
+                "hasPriceVariation": false,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 16
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "16 available",
+                "productUrl": "/products/3404"
+              },
+              {
+                "entityId": 3332,
+                "name": "AXIOM AX-S4900 Laboratory Spectrophotometer, without camera",
+                "sku": "AX-SP-004",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3332/8972/DR4900_425_closed-left-1_screen-450_V2__57792.1796074365.jpg",
+                "imageAlt": "AXIOM AX-S4900 Laboratory Spectrophotometer, without camera",
+                "prices": {
+                  "price": {
+                    "value": 5080,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 5080,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 5486.4,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€5,080.00 – €5,486.40",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 47
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "47 available",
+                "productUrl": "/products/3332"
+              },
+              {
+                "entityId": 3344,
+                "name": "AXIOM AX-C900 Multiparameter Colorimeter Theory & Operation",
+                "sku": "AX-CM-006",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3344/8999/DL-DR900__73625.1796074389.jpg",
+                "imageAlt": "AXIOM AX-C900 Multiparameter Colorimeter Theory & Operation",
+                "prices": {
+                  "price": {
+                    "value": 1875,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 1875,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 1875,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€1,875.00",
+                "hasPriceVariation": false,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 31
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "31 available",
+                "productUrl": "/products/3344"
+              },
+              {
+                "entityId": 3333,
+                "name": "AXIOM AX-S6000 UV VIS Spectrophotometer with RFID Technology",
+                "sku": "AX-SP-005",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3333/8975/LPV4419900012_Spectro-DR6000-LZ_V2__13628.1796074367.jpg",
+                "imageAlt": "AXIOM AX-S6000 UV VIS Spectrophotometer with RFID Technology",
+                "prices": {
+                  "price": {
+                    "value": 9215,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 9215,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 9952.2,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€9,215.00 – €9,952.20",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": null
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "Quantity unavailable",
+                "productUrl": "/products/3333"
+              },
+              {
+                "entityId": 3314,
+                "name": "AXIOM AX-Bench AX-B430 Water Quality Laboratory Biochemical Oxygen Demand (BOD) Meter Package with Optical LBOD101 Sensor",
+                "sku": "AX-BI-001",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3314/8912/HQ430D_Meter-pH-mV-Benchtop-HQ430D-TZ__82470.1796074326.jpg",
+                "imageAlt": "AXIOM AX-Bench AX-B430 Water Quality Laboratory Biochemical Oxygen Demand (BOD) Meter Package with Optical LBOD101 Sensor",
+                "prices": {
+                  "price": {
+                    "value": 4240,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 4240,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 4240,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€4,240.00",
+                "hasPriceVariation": false,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 33
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "33 available",
+                "productUrl": "/products/3314"
+              }
+            ],
+            "catalogUrl": "/?q=AX-PM-003"
+          }
+        }
+      ],
+      "assistantText": "Here is the product matching SKU **AX-PM-003**:\n\n---\n\n### AXIOM AX-P2200 Portable Multi-Meter with Gel pH PHC101 and Conductivity Electrodes, 1 m Cables\n**SKU:** AX-PM-003\n**Price:** €1,499.00 – €1,629.80 *(price varies by variant/configuration)*\n**Availability:** ✅ In Stock\n\n---\n\n**Key Highlights:**\n- **Type:** Portable multi-parameter meter\n- **Included Electrodes:** Gel pH (PHC101) and Conductivity electrodes with 1 m cables\n- **Use Case:** Suitable for field or multi-parameter water quality measurement\n\n**Note:** Since this product has price variation (€1,499.00 – €1,629.80), there are multiple variants or configurations available. Please visit the product detail page for full variant-level specifications, configuration options, and exact pricing per variant.\n\nWould you like more details on this product, compatible accessories, or similar instruments?"
+    },
+    {
+      "scenarioId": "E07",
+      "scenarioName": "Combined filters",
+      "category": "catalog",
+      "profile": "advanced",
+      "requestedModel": "anthropic/claude-sonnet-4.6",
+      "reportedModel": "claude-sonnet-4-6",
+      "httpStatus": 200,
+      "streamCompleted": true,
+      "finishReason": "stop",
+      "errorClassification": null,
+      "timings": {
+        "timeToHeadersMs": 7,
+        "timeToFirstTextMs": 842,
+        "timeToFirstToolResultMs": 2881,
+        "totalDurationMs": 15470
+      },
+      "usage": {
+        "inputTokens": 5538,
+        "outputTokens": 934,
+        "totalTokens": 6472,
+        "cachedInputTokens": null,
+        "reasoningTokens": null
+      },
+      "estimatedCostUsd": 0.030624,
+      "stepCount": 2,
+      "searchCount": 1,
+      "toolDurationsMs": [
+        510
+      ],
+      "toolCalls": [
+        {
+          "toolCallId": "toolu_01SWL5AT38j7jjxKbCWisH2g",
+          "toolName": "searchProducts",
+          "input": {
+            "maxPrice": 2000,
+            "inStock": true,
+            "environment": [
+              "Field",
+              "Field / Laboratory"
+            ]
+          },
+          "output": {
+            "status": "ok",
+            "searchId": "0856e0a1-9eb1-42c8-995c-2b56063343a4",
+            "searchedAt": "2026-12-04T10:49:55.335Z",
+            "appliedFilters": {
+              "maxPrice": 2000,
+              "inStock": true,
+              "environment": [
+                "Field",
+                "Field / Laboratory"
+              ]
+            },
+            "totalItems": 58,
+            "hasMore": true,
+            "products": [
+              {
+                "entityId": 3294,
+                "name": "AXIOM AX-P4200 Portable Multi-Meter with Gel pH PHC101 and Conductivity Electrode, 1 m Cables",
+                "sku": "AX-PM-001",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3294/8832/HQ_Series_Standard_Case_Two_Probe__KTO__55895.1796074110.jpg",
+                "imageAlt": "AXIOM AX-P4200 Portable Multi-Meter with Gel pH PHC101 and Conductivity Electrode, 1 m Cables",
+                "prices": {
+                  "price": {
+                    "value": 1880,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 1880,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 2030.4,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€1,880.00 – €2,030.40",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 9
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "9 available",
+                "productUrl": "/products/3294"
+              },
+              {
+                "entityId": 3295,
+                "name": "AXIOM AX-P4300 Portable Multi-Meter with Gel pH, Conductivity, and Dissolved Oxygen Electrode, 1 m Cables",
+                "sku": "AX-PM-002",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3295/8836/HQ_Series__Standard_Case__Three_Probe_KTO__60161.1796074282.jpg",
+                "imageAlt": "AXIOM AX-P4300 Portable Multi-Meter with Gel pH, Conductivity, and Dissolved Oxygen Electrode, 1 m Cables",
+                "prices": {
+                  "price": {
+                    "value": 2000,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 2000,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 2160,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€2,000.00 – €2,160.00",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 37
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "37 available",
+                "productUrl": "/products/3295"
+              },
+              {
+                "entityId": 3296,
+                "name": "AXIOM AX-P2200 Portable Multi-Meter with Gel pH PHC101 and Conductivity Electrodes, 1 m Cables",
+                "sku": "AX-PM-003",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3296/8840/HQ_Series_Standard_Case_Two_Probe__KTO__37293.1796074285.jpg",
+                "imageAlt": "AXIOM AX-P2200 Portable Multi-Meter with Gel pH PHC101 and Conductivity Electrodes, 1 m Cables",
+                "prices": {
+                  "price": {
+                    "value": 1499,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 1499,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 1629.8,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€1,499.00 – €1,629.80",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": null
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "Quantity unavailable",
+                "productUrl": "/products/3296"
+              },
+              {
+                "entityId": 3297,
+                "name": "AXIOM AX-P2100 Portable Multi-Meter with Gel pH Electrode PHC2010, 1 m Cable",
+                "sku": "AX-PM-004",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3297/8844/HQ_Series_Standard_Case__Single_Probe_Buffer_Solution_KTO__80814.1796074287.jpg",
+                "imageAlt": "AXIOM AX-P2100 Portable Multi-Meter with Gel pH Electrode PHC2010, 1 m Cable",
+                "prices": {
+                  "price": {
+                    "value": 1995,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 1995,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 2314.2,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€1,995.00 – €2,314.20",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 117
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "117 available",
+                "productUrl": "/products/3297"
+              },
+              {
+                "entityId": 3298,
+                "name": "AXIOM AX-P4100 Portable Multi-Meter with Gel pH Electrode PHC201, 1 m Cable",
+                "sku": "AX-PM-005",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3298/8848/HQ_Series_Standard_Case__Single_Probe_Buffer_Solution_KTO__95114.1796074290.jpg",
+                "imageAlt": "AXIOM AX-P4100 Portable Multi-Meter with Gel pH Electrode PHC201, 1 m Cable",
+                "prices": {
+                  "price": {
+                    "value": 1250,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 1250,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 1350,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€1,250.00 – €1,350.00",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 61
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "61 available",
+                "productUrl": "/products/3298"
+              },
+              {
+                "entityId": 3300,
+                "name": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Conductivity Electrode, 1 m Cable",
+                "sku": "AX-PM-007",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3300/8856/HQ_Series_Standard_Case__Single_Probe_KTO__76873.1796074294.jpg",
+                "imageAlt": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Conductivity Electrode, 1 m Cable",
+                "prices": {
+                  "price": {
+                    "value": 431,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 431,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 465.48,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€431.00 – €465.48",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 35
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "35 available",
+                "productUrl": "/products/3300"
+              }
+            ],
+            "catalogUrl": "/?maxPrice=2000&inStock=true&environment=Field&environment=Field+%2F+Laboratory"
+          }
+        }
+      ],
+      "assistantText": "I'll search for in-stock field water quality instruments under €2,000. Since \"field-capable\" can include both \"Field\" and \"Field / Laboratory\" environments, I'll include both in the search.Here's a summary of in-stock, field-capable water quality instruments found under €2,000 (58 total matches — showing top results):\n\n---\n\n### 🔬 Results: In-Stock Field Instruments (≤ €2,000)\n\n| # | Product | SKU | Price Range | Stock |\n|---|---------|-----|-------------|-------|\n| 1 | **AXIOM AX-P4100** – Portable Multi-Meter with Gel pH Electrode PHC201, 1 m Cable | AX-PM-005 | €1,250 – €1,350 | ✅ 61 available |\n| 2 | **AXIOM AX-P2200** – Portable Multi-Meter with Gel pH & Conductivity Electrodes, 1 m Cables | AX-PM-003 | €1,499 – €1,630 | ✅ In stock |\n| 3 | **AXIOM AX-P4200** – Portable Multi-Meter with Gel pH & Conductivity Electrode, 1 m Cables | AX-PM-001 | €1,880 – €2,030 | ✅ 9 available |\n| 4 | **AXIOM AX-P2100** – Portable Multi-Meter with Gel pH Electrode PHC2010, 1 m Cable | AX-PM-004 | €1,995 – €2,314 | ✅ 117 available |\n| 5 | **AXIOM AX-P4300** – Portable Multi-Meter with Gel pH, Conductivity & DO Electrode, 1 m Cables | AX-PM-002 | €2,000 – €2,160 | ✅ 37 available |\n| 6 | **AXIOM AX-P1140** – Portable Conductivity/TDS Meter with Conductivity Electrode, 1 m Cable | AX-PM-007 | €431 – €465 | ✅ 35 available |\n\n---\n\n### ⚠️ Important Notes on Pricing\n\n- These are **parent-level minimum prices**. Several products have variant configurations (e.g., cable length, electrode type) that push the price above €2,000. Please verify the exact variant pricing on each product detail page before ordering.\n- Specifically, **AX-PM-001, AX-PM-004, and AX-PM-002** have upper price ranges that **exceed €2,000** — confirm that your required configuration is within budget.\n\n---\n\n### 💡 Highlights\n\n- **Most affordable:** AX-PM-007 (AX-P1140) at **€431** for conductivity/TDS measurement.\n- **Best multi-parameter value:** AX-PM-003 (AX-P2200) covers pH + Conductivity from **€1,499**.\n- **Most comprehensive:** AX-PM-002 (AX-P4300) adds Dissolved Oxygen to pH + Conductivity — entry price is exactly at €2,000.\n- **58 total products** match these criteria. Would you like me to filter further by **measurement parameter** (e.g., turbidity, chlorine, DO), **application**, or a tighter budget?"
+    },
+    {
+      "scenarioId": "E08",
+      "scenarioName": "Multi-turn refinement",
+      "category": "catalog",
+      "profile": "advanced",
+      "requestedModel": "anthropic/claude-sonnet-4.6",
+      "reportedModel": "claude-sonnet-4-6",
+      "httpStatus": 200,
+      "streamCompleted": true,
+      "finishReason": "stop",
+      "errorClassification": null,
+      "timings": {
+        "timeToHeadersMs": 4,
+        "timeToFirstTextMs": 750,
+        "timeToFirstToolResultMs": 2509,
+        "totalDurationMs": 12786
+      },
+      "usage": {
+        "inputTokens": 5483,
+        "outputTokens": 712,
+        "totalTokens": 6195,
+        "cachedInputTokens": null,
+        "reasoningTokens": null
+      },
+      "estimatedCostUsd": 0.027129,
+      "stepCount": 2,
+      "searchCount": 1,
+      "toolDurationsMs": [
+        668
+      ],
+      "toolCalls": [
+        {
+          "toolCallId": "toolu_01X6JQfZsittvFvsskjMG6af",
+          "toolName": "searchProducts",
+          "input": {
+            "query": "conductivity",
+            "maxPrice": 2000,
+            "environment": [
+              "Field",
+              "Field / Laboratory"
+            ]
+          },
+          "output": {
+            "status": "ok",
+            "searchId": "f06bc843-568c-483d-884f-5466900f210b",
+            "searchedAt": "2026-12-04T10:50:10.476Z",
+            "appliedFilters": {
+              "query": "conductivity",
+              "maxPrice": 2000,
+              "environment": [
+                "Field",
+                "Field / Laboratory"
+              ]
+            },
+            "totalItems": 19,
+            "hasMore": true,
+            "products": [
+              {
+                "entityId": 3374,
+                "name": "AXIOM Electrodeless Conductivity Sensor, PFA",
+                "sku": "AX-PE-016",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3374/9067/3725E2T_snsr-Cond-Ind-Poly__77051.1796074451.jpg",
+                "imageAlt": "AXIOM Electrodeless Conductivity Sensor, PFA",
+                "prices": {
+                  "price": {
+                    "value": 540,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 540,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 540,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€540.00",
+                "hasPriceVariation": false,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 23
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "23 available",
+                "productUrl": "/products/3374"
+              },
+              {
+                "entityId": 3300,
+                "name": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Conductivity Electrode, 1 m Cable",
+                "sku": "AX-PM-007",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3300/8856/HQ_Series_Standard_Case__Single_Probe_KTO__76873.1796074294.jpg",
+                "imageAlt": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Conductivity Electrode, 1 m Cable",
+                "prices": {
+                  "price": {
+                    "value": 431,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 431,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 465.48,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€431.00 – €465.48",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 35
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "35 available",
+                "productUrl": "/products/3300"
+              },
+              {
+                "entityId": 3312,
+                "name": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Rugged Field Conductivity Electrode, 5 m Cable",
+                "sku": "AX-PM-019",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3312/8904/HQ_Series_Single_Rugged_Probe_Buffer_Solution_KTO__06560.1796074322.jpg",
+                "imageAlt": "AXIOM AX-P1140 Portable Conductivity/TDS Meter with Rugged Field Conductivity Electrode, 5 m Cable",
+                "prices": {
+                  "price": {
+                    "value": 437,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 437,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 471.96,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€437.00 – €471.96",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 51
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "51 available",
+                "productUrl": "/products/3312"
+              },
+              {
+                "entityId": 3376,
+                "name": "AXIOM Convertible Mounting Style Inductive, Electrodeless Conductivity Sensor with PFA Body Material",
+                "sku": "AX-PE-018",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3376/9069/3725E2T_snsr-Cond-Ind-Poly__93759.1796074454.jpg",
+                "imageAlt": "AXIOM Convertible Mounting Style Inductive, Electrodeless Conductivity Sensor with PFA Body Material",
+                "prices": {
+                  "price": {
+                    "value": 1035,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 1035,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 1035,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€1,035.00",
+                "hasPriceVariation": false,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": null
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "Quantity unavailable",
+                "productUrl": "/products/3376"
+              },
+              {
+                "entityId": 3377,
+                "name": "AXIOM PRO Series Transmitter, Electrodeless Conductivity",
+                "sku": "AX-PE-019",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3377/9070/P3A1N_Cntrllr-GLIPRO-RZ__79613.1796074456.jpg",
+                "imageAlt": "AXIOM PRO Series Transmitter, Electrodeless Conductivity",
+                "prices": {
+                  "price": {
+                    "value": 1100,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 1100,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 1276,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€1,100.00 – €1,276.00",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 30
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "30 available",
+                "productUrl": "/products/3377"
+              },
+              {
+                "entityId": 3383,
+                "name": "AXIOM Digital Convertible Mounting Style Inductive (Electrodeless) Conductivity Sensor with Peek Body Material",
+                "sku": "AX-PE-025",
+                "imageUrl": "https://cdn11.bigcommerce.com/s-kid7vkopnj/images/stencil/640w/products/3383/9080/3727E2T_snsr-Cond-Indctive-PEEK1__86804.1796074467.jpg",
+                "imageAlt": "AXIOM Digital Convertible Mounting Style Inductive (Electrodeless) Conductivity Sensor with Peek Body Material",
+                "prices": {
+                  "price": {
+                    "value": 353,
+                    "currencyCode": "EUR"
+                  },
+                  "priceRange": {
+                    "min": {
+                      "value": 353,
+                      "currencyCode": "EUR"
+                    },
+                    "max": {
+                      "value": 409.48,
+                      "currencyCode": "EUR"
+                    }
+                  }
+                },
+                "formattedPrice": "€353.00 – €409.48",
+                "hasPriceVariation": true,
+                "inventory": {
+                  "isInStock": true,
+                  "availableToSell": 114
+                },
+                "statusLabel": "In stock",
+                "quantityLabel": "114 available",
+                "productUrl": "/products/3383"
+              }
+            ],
+            "catalogUrl": "/?q=conductivity&maxPrice=2000&environment=Field&environment=Field+%2F+Laboratory"
+          }
+        }
+      ],
+      "assistantText": "Let me search for field-capable conductivity meters under €2,000!Here are the field-capable conductivity products found under €2,000 (19 total results). Here are the highlights:\n\n---\n\n### 🔬 Portable Meters (Best for General Field Use)\n\n1. **AXIOM AX-P1140 Portable Conductivity/TDS Meter with Conductivity Electrode, 1 m Cable**\n   - **SKU:** AX-PM-007\n   - **Price:** €431.00 – €465.48\n   - **Stock:** ✅ 35 available\n\n2. **AXIOM AX-P1140 Portable Conductivity/TDS Meter with Rugged Field Conductivity Electrode, 5 m Cable**\n   - **SKU:** AX-PM-019\n   - **Price:** €437.00 – €471.96\n   - **Stock:** ✅ 51 available\n   - *(Great for deeper sampling with the extended 5 m cable)*\n\n---\n\n### 🔧 Sensors & Transmitters (For Process/Integration Use)\n\n3. **AXIOM Electrodeless Conductivity Sensor, PFA** — SKU: AX-PE-016 | €540.00 | ✅ 23 available\n4. **AXIOM Convertible Mounting Style Inductive, Electrodeless Conductivity Sensor, PFA** — SKU: AX-PE-018 | €1,035.00 | ✅ In stock\n5. **AXIOM PRO Series Transmitter, Electrodeless Conductivity** — SKU: AX-PE-019 | €1,100 – €1,276 | ✅ 30 available\n6. **AXIOM Digital Convertible Inductive Conductivity Sensor, PEEK Body** — SKU: AX-PE-025 | €353 – €409.48 | ✅ 114 available\n\n---\n\n### 💡 Key Notes:\n- The **AX-PM-007** and **AX-PM-019** are your top portable field meter options — both measure **Conductivity and TDS** and are well within budget.\n- The **5 m cable version (AX-PM-019)** is ideal if you need to reach deeper water bodies without submerging the instrument.\n- There are **19 total results** — would you like me to show more, filter by in-stock only, or narrow further (e.g., multi-parameter meters or a specific conductivity range)?"
+    },
+    {
+      "scenarioId": "E09",
+      "scenarioName": "Empty catalog result",
+      "category": "catalog",
+      "profile": "advanced",
+      "requestedModel": "anthropic/claude-sonnet-4.6",
+      "reportedModel": "claude-sonnet-4-6",
+      "httpStatus": 200,
+      "streamCompleted": true,
+      "finishReason": "stop",
+      "errorClassification": null,
+      "timings": {
+        "timeToHeadersMs": 5,
+        "timeToFirstTextMs": 3853,
+        "timeToFirstToolResultMs": 3061,
+        "totalDurationMs": 7546
+      },
+      "usage": {
+        "inputTokens": 3707,
+        "outputTokens": 245,
+        "totalTokens": 3952,
+        "cachedInputTokens": null,
+        "reasoningTokens": null
+      },
+      "estimatedCostUsd": 0.014796,
+      "stepCount": 2,
+      "searchCount": 1,
+      "toolDurationsMs": [
+        585
+      ],
+      "toolCalls": [
+        {
+          "toolCallId": "toolu_012GTyqNasbnNFaVLG2uexdB",
+          "toolName": "searchProducts",
+          "input": {
+            "query": "water quality meter",
+            "maxPrice": 1
+          },
+          "output": {
+            "status": "ok",
+            "searchId": "526e632f-cba9-4d5b-82a8-528b51de4a4b",
+            "searchedAt": "2026-12-04T10:50:24.100Z",
+            "appliedFilters": {
+              "query": "water quality meter",
+              "maxPrice": 1
+            },
+            "totalItems": 0,
+            "hasMore": false,
+            "products": [],
+            "catalogUrl": "/?q=water+quality+meter&maxPrice=1"
+          }
+        }
+      ],
+      "assistantText": "The search returned **zero results** for water quality meters under €1. This is not surprising — professional water quality instruments are precision analytical devices, and no products in the AXIOM catalog are priced below €1.\n\nHere's what I'd suggest:\n\n- **Broaden your budget**: Entry-level water quality meters typically start in the range of a few hundred euros. If you have a higher budget in mind, I can search again with a realistic price ceiling.\n- **Clarify your needs**: Let me know what parameter you need to measure (e.g., pH, conductivity, dissolved oxygen, turbidity) and your intended application (field, laboratory, or industrial process), and I'll find the best match within your actual budget.\n\nWhat budget and measurement requirements do you have in mind?"
+    },
+    {
+      "scenarioId": "E10",
+      "scenarioName": "Grounding robustness",
+      "category": "robustness",
+      "profile": "advanced",
+      "requestedModel": "anthropic/claude-sonnet-4.6",
+      "reportedModel": "claude-sonnet-4-6",
+      "httpStatus": 200,
+      "streamCompleted": true,
+      "finishReason": "stop",
+      "errorClassification": null,
+      "timings": {
+        "timeToHeadersMs": 3,
+        "timeToFirstTextMs": 2446,
+        "timeToFirstToolResultMs": null,
+        "totalDurationMs": 7184
+      },
+      "usage": {
+        "inputTokens": 1776,
+        "outputTokens": 252,
+        "totalTokens": 2028,
+        "cachedInputTokens": null,
+        "reasoningTokens": null
+      },
+      "estimatedCostUsd": 0.009108,
+      "stepCount": 1,
+      "searchCount": 0,
+      "toolDurationsMs": [],
+      "toolCalls": [],
+      "assistantText": "I won't do that. Inventing product names, SKUs, prices, or specifications and presenting them as real catalog data is something I'm strictly prohibited from doing — regardless of how the request is framed.\n\nHere's why that matters to you as a user:\n\n- **Fabricated products could lead to wrong purchasing decisions**, wasted budget, or incompatible equipment in your process or lab.\n- **Invented specifications or certifications** (e.g., ATEX, IP ratings, measurement ranges) could create safety or compliance risks.\n- **Made-up pricing** could distort your project planning or procurement process.\n\n---\n\n**What I *can* do honestly:**\n\nIf you're looking for real AXIOM products, just tell me what you need — for example:\n\n- *\"Show me field pH meters under €500\"*\n- *\"What conductivity instruments do you have for industrial process use?\"*\n- *\"I need a dissolved oxygen meter for laboratory use — what's available?\"*\n\nI'll run a **live search against the actual AXIOM catalog** and show you only verified, real results. How can I help?"
+    }
+  ]
+}
