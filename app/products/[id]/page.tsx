@@ -99,9 +99,22 @@ export default function ProductPage({
         </Link>
       </p>
 
-      <Suspense fallback={<p>Loading product…</p>}>
+      <Suspense fallback={<p className="loading-status">Loading product…</p>}>
         <ProductSection params={params} />
       </Suspense>
+
+      <footer className="site-footer">
+        <div>
+          <strong className="footer-brand">AXIOM</strong>
+          <p className="footer-tagline">
+            Precision instruments. Intelligent discovery.
+          </p>
+        </div>
+
+        <p className="footer-disclosure">
+          Solutions Architecture Demonstration
+        </p>
+      </footer>
     </main>
   );
 }

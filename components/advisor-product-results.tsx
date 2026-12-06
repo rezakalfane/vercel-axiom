@@ -225,11 +225,26 @@ export default function AdvisorProductResults(
                   </p>
                 )}
 
-                <p className={styles.toolCardStock}>
+                <p
+                  className={
+                    product.statusLabel === "In stock"
+                      ? `${styles.toolCardStock} ${styles.toolCardStockPositive}`
+                      : styles.toolCardStock
+                  }
+                >
                   {product.statusLabel}
                   {" · "}
-                  {product.quantityLabel}
+                  <span className={styles.toolCardQty}>
+                    {product.quantityLabel}
+                  </span>
                 </p>
+
+                <Link
+                  href={product.productUrl}
+                  className={styles.toolCardLink}
+                >
+                  View details
+                </Link>
               </div>
             </article>
           );

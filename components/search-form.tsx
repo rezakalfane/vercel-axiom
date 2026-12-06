@@ -25,24 +25,34 @@ export default async function SearchForm({
 
   return (
     <form action="/" method="get" className="search-form">
-      <input
-        name="q"
-        defaultValue={query}
-        placeholder="Search instruments, parameters, or SKU..."
-        aria-label="Search instruments"
-        className="search-input"
-      />
+      <div className="search-field search-field-query">
+        <label htmlFor="catalog-query" className="field-label">
+          Search instruments
+        </label>
+        <input
+          id="catalog-query"
+          name="q"
+          defaultValue={query}
+          placeholder="Instrument, parameter or SKU"
+          className="search-input"
+        />
+      </div>
 
-      <input
-        type="number"
-        name="maxPrice"
-        defaultValue={maxPrice}
-        placeholder="Max price (€)"
-        aria-label="Maximum price in euros"
-        min="0"
-        step="0.01"
-        className="price-input"
-      />
+      <div className="search-field search-field-price">
+        <label htmlFor="catalog-max-price" className="field-label">
+          Max price (€)
+        </label>
+        <input
+          id="catalog-max-price"
+          type="number"
+          name="maxPrice"
+          defaultValue={maxPrice}
+          placeholder="No maximum"
+          min="0"
+          step="0.01"
+          className="price-input"
+        />
+      </div>
 
       <label className="stock-filter">
         <input
@@ -64,7 +74,10 @@ export default async function SearchForm({
           />
         ))
       )}
-      <button type="submit">Search</button>
+
+      <button type="submit" className="btn-primary">
+        Search
+      </button>
     </form>
   );
 }

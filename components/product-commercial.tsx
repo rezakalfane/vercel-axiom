@@ -28,8 +28,19 @@ export function ProductCommercialSummary({
         </p>
       )}
 
-      <p>{inventory.statusLabel}</p>
-      <p>{inventory.quantityLabel}</p>
+      <p
+        className={
+          inventory.statusLabel === "In stock"
+            ? "stock-positive"
+            : undefined
+        }
+      >
+        {inventory.statusLabel}
+        {" · "}
+        <span className="quantity-muted">
+          {inventory.quantityLabel}
+        </span>
+      </p>
     </div>
   );
 }
@@ -41,12 +52,16 @@ export function ProductVariants({
 }) {
   return (
     <section className="variants">
-      <h2>Product variants</h2>
+      <h2>Available configurations</h2>
 
       {commercial.variants.edges.length === 0 ? (
         <p>No separate variants available.</p>
       ) : (
-        <div className="variant-list" role="table" aria-label="Product configurations">
+        <div
+          className="variant-list"
+          role="table"
+          aria-label="Available product configurations"
+        >
           <div className="variant-row variant-header" role="row">
             <span role="columnheader">Configuration SKU</span>
             <span role="columnheader">Price</span>
@@ -63,12 +78,28 @@ export function ProductVariants({
                 role="row"
                 key={node.entityId}
               >
-                <strong role="cell">{node.sku}</strong>
+                <strong role="cell" data-label="Configuration SKU">
+                  {node.sku}
+                </strong>
 
-                <span role="cell">{formatMoney(node.prices?.price)}</span>
+                <span role="cell" data-label="Price">
+                  {formatMoney(node.prices?.price)}
+                </span>
 
-                <span role="cell">{inventory.statusLabel}</span>
-                <span role="cell">{inventory.quantityLabel}</span>
+                <span
+                  role="cell"
+                  data-label="Availability"
+                  className={
+                    inventory.statusLabel === "In stock"
+                      ? "stock-positive"
+                      : undefined
+                  }
+                >
+                  {inventory.statusLabel}
+                </span>
+                <span role="cell" data-label="Quantity">
+                  {inventory.quantityLabel}
+                </span>
               </div>
             );
           })}

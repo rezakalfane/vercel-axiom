@@ -56,13 +56,26 @@ export default function ProductCard({
           </p>
         )}
 
-        <p className="product-stock">
+        <p
+          className={
+            inventory.statusLabel === "In stock"
+              ? "product-stock stock-positive"
+              : "product-stock"
+          }
+        >
           {inventory.statusLabel}
+          {" · "}
+          <span className="product-quantity-inline">
+            {inventory.quantityLabel}
+          </span>
         </p>
 
-        <p className="product-quantity">
-          {inventory.quantityLabel}
-        </p>
+        <Link
+          href={`/products/${product.entityId}`}
+          className="card-details-link"
+        >
+          View details
+        </Link>
       </div>
     </article>
   );

@@ -1,4 +1,5 @@
 import { Suspense } from "react";
+import Link from "next/link";
 
 import type {
   ProductContent,
@@ -12,6 +13,37 @@ import {
   CommercialVariantsFallback,
 } from "./product-commercial";
 
+function getEvidenceChips(
+  fields: ProductContent["customFields"]["edges"]
+): string[] {
+  const chips: string[] = [];
+  const preferredNames = [
+    "Measurement parameter",
+    "Environment",
+    "Protection rating",
+  ];
+
+  for (const target of preferredNames) {
+    const matches = fields.filter(
+      ({ node }) => node.name === target && node.value.trim().length > 0
+    );
+
+    for (const match of matches) {
+      if (target === "Measurement parameter") {
+        const parts = match.node.value
+          .split(",")
+          .map((part) => part.trim())
+          .filter((part) => part.length > 0 && part.length <= 36);
+        chips.push(...parts);
+      } else if (match.node.value.trim().length <= 36) {
+        chips.push(match.node.value.trim());
+      }
+    }
+  }
+
+  return [...new Set(chips)];
+}
+
 export default function ProductDetailView({
   product,
   commercialPromise,
@@ -24,6 +56,10 @@ export default function ProductDetailView({
     .filter(
       (image) => image.url !== product.defaultImage?.url
     );
+
+  const evidenceChips = getEvidenceChips(
+    product.customFields.edges
+  );
 
   return (
     <article className="product-detail">
@@ -81,13 +117,33 @@ export default function ProductDetailView({
 
           <h1>{product.name}</h1>
 
-          <p>{product.description}</p>
+          {evidenceChips.length > 0 && (
+            <div
+              className="evidence-chips"
+              aria-label="Key product attributes"
+            >
+              {evidenceChips.map((chip) => (
+                <span key={chip} className="evidence-chip">
+                  {chip}
+                </span>
+              ))}
+            </div>
+          )}
+
+          <p className="product-description">{product.description}</p>
 
           <Suspense fallback={<CommercialSummaryFallback />}>
             <CommercialSummary
               commercialPromise={commercialPromise}
             />
           </Suspense>
+
+          <div className="advisor-help-box">
+            <strong>Need help selecting an instrument?</strong>
+            <Link href="/advisor" className="text-action-link">
+              Open AXIOM Advisor
+            </Link>
+          </div>
         </div>
       </div>
 
