@@ -1,6 +1,7 @@
 import type { ProductFacet } from "@/lib/products";
 
 import {
+  createPageUrl,
   FACET_FIELDS,
   getValues,
   type SearchParams,
@@ -17,7 +18,7 @@ export default function FacetSidebar({
     <aside className="facet-sidebar">
       <h3>Filters</h3>
 
-      <form action="/" method="get">
+      <form key={createPageUrl(params)} action="/" method="get">
         {/* Preserve the main search constraints. */}
 
         {typeof params.q === "string" && (
